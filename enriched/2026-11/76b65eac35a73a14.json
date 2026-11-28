@@ -1,0 +1,44 @@
+{
+ "doc_id": "76b65eac35a73a14",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.4th.kr/news/articleView.html?idxno=2122878",
+ "title": "K뷰티 넘어 웰니스로..올리브영, 1억9000만건 구매 분석",
+ "summary": "포쓰저널 성은숙 기자 /CJ올리브영 화장품 소비 트렌드가 피부 관리와 메이크업을 넘어 건강관리와... 겨울철 피부 보습과 연말 메이크업을 위한 '윈터 글로우' 기획전을 비롯해 올해 출시 된 신상품 할인 행사, 반값...",
+ "published_at": "2026-11-29T06:00:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "CJ올리브영"
+  ],
+  "keywords": [
+   "웰니스",
+   "건강관리",
+   "겨울 보습"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "올리브영의 화장품 소비 흐름이 피부 관리와 메이크업을 넘어 건강관리로 넓어지고 있다.",
+  "key_fact_quote": "CJ올리브영 화장품 소비 트렌드가 피부 관리와 메이크업을 넘어 건강관리와",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-28T21:27:56+00:00",
+ "had_body": false
+}

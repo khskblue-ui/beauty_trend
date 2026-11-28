@@ -1,0 +1,45 @@
+{
+ "doc_id": "00f23469687b2e1b",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://news.mtn.co.kr/article/2026112821180532416",
+ "title": "블프 타고 치솟은 화장품 ETF…주간 수익률 1위",
+ "summary": "이 밖에도 미래에셋자산운용의 'TIGER 화장품'과 NH아문디자산운용의 'HANARO K - 뷰티 '도 각각 8.31%, 7.16% 올라... 올해 1~10월 대중 화장품 수출 액은 16억6000만달러로 전년 동기 대비 2.9% 늘어 4년 만에 증가세로 돌아섰다....",
+ "published_at": "2026-11-29T06:02:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR",
+   "CN"
+  ],
+  "brands": [],
+  "companies": [
+   "미래에셋자산운용",
+   "NH아문디자산운용"
+  ],
+  "keywords": [
+   "화장품 ETF",
+   "대중국 화장품 수출"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "블랙프라이데이 효과로 화장품 ETF가 주간 수익률 선두에 올랐다.",
+  "key_fact_quote": "블프 타고 치솟은 화장품 ETF…주간 수익률 1위",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-28T21:27:56+00:00",
+ "had_body": false
+}

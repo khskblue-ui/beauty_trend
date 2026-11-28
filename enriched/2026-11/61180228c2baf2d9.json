@@ -1,0 +1,97 @@
+{
+ "doc_id": "61180228c2baf2d9",
+ "source": "cosmorning",
+ "source_name": "코스모닝",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.cosmorning.com/news/article.html?no=54062",
+ "title": "['제2신']역대 최다 포스터 발표…199편 중 우수작 7편 선정·시상",
+ "summary": "대한화장품학회 2026년 추계학술대회 대한화장품학회(회장 황재성· www.scsk.or.kr )의 제6차 정기총회·추계학술대회(11월 27일·용산드래곤시티 한라홀) 초청강연에 이어 오후 세션에서는 한라홀(2+3) 강연장 A와 한라홀(1) 강연장 B에서 각 전문 분과 발표를 동시에 진행했다. lt;초청강연…",
+ "published_at": "2026-11-28T10:19:21+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "ingredient",
+  "event_type": "event",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "LG생활건강",
+   "한국콜마",
+   "코스맥스",
+   "삼양KCI",
+   "선진뷰티사이언스"
+  ],
+  "keywords": [
+   "자외선 차단 기술",
+   "경피 전달 기술",
+   "화장품 소재 연구"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "대한화장품학회 추계학술대회에서 역대 최다 포스터 발표가 이뤄졌다.",
+  "key_fact_quote": "이번 학술대회에서는 구두 발표와는 별도로 모두 199편의 포스터 발표가 이뤄졌다.",
+  "events": [
+   {
+    "name": "제6차 정기총회·추계학술대회",
+    "start_date": "2026-11-27",
+    "end_date": null,
+    "place": "용산드래곤시티 한라홀",
+    "quote": "대한화장품학회(회장 황재성· www.scsk.or.kr )의 제6차 정기총회·추계학술대회(11월 27일·용산드래곤시티 한라홀) 초청강연에 이어 오후 세션에서는 한라홀(2+3) 강연장 A와 한라홀(1) 강연장 B에서 각 전문 분과 발표를 동시에 진행했다."
+   }
+  ],
+  "ingredients": [
+   {
+    "name": "PDRN",
+    "quote": "△ 플라즈마 기술을 활용한 나노 PDRN·엑소좀 표면 중성화 연구(아주대학교 빈범호)"
+   },
+   {
+    "name": "엑소좀",
+    "quote": "△ 플라즈마 기술을 활용한 나노 PDRN·엑소좀 표면 중성화 연구(아주대학교 빈범호)"
+   },
+   {
+    "name": "트랜스퍼좀",
+    "quote": "△ 이온 결합 트랜스퍼좀을 통한 NAD+ 경피 전달 연구(LG생활건강 구본일)"
+   },
+   {
+    "name": "NAD+",
+    "quote": "△ 이온 결합 트랜스퍼좀을 통한 NAD+ 경피 전달 연구(LG생활건강 구본일)"
+   },
+   {
+    "name": "산화아연",
+    "quote": "△ 산화아연(ZnO)·세리사이트 복합체를 활용한 고효율 무기 자외선 차단 파우더 개발 연구(한국콜마 조영훈)"
+   },
+   {
+    "name": "세리사이트",
+    "quote": "△ 산화아연(ZnO)·세리사이트 복합체를 활용한 고효율 무기 자외선 차단 파우더 개발 연구(한국콜마 조영훈)"
+   },
+   {
+    "name": "이산화티타늄",
+    "quote": "△ 이산화티타늄(TiO₂) 자외선 차단제의 동역학 안정성과 광학 효율을 다중 스케일 분석 기법으로 규명한 연구성과(코스맥스 이서윤)"
+   },
+   {
+    "name": "스핑고지질",
+    "quote": "△ 스핑고지질 나노전달체를 활용한 레티놀 안정화·피부 전달 기술(삼양KCI 김기현)"
+   },
+   {
+    "name": "레티놀",
+    "quote": "△ 스핑고지질 나노전달체를 활용한 레티놀 안정화·피부 전달 기술(삼양KCI 김기현)"
+   },
+   {
+    "name": "세라마이드",
+    "quote": "△ 세라마이드 기반 다층 액정 압전 에멀전 연구(코스맥스 노민주)"
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-28T21:27:56+00:00",
+ "had_body": true
+}

@@ -1,0 +1,46 @@
+{
+ "doc_id": "207dce6e8e1be356",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065581530005768",
+ "title": "미샤, 일본 진출 20년…쿠션 흥행 앞세워 현지 시장 공략 강화",
+ "summary": "에이블씨엔씨의 화장품 브랜드 미샤가 일본 진출 20주년을 맞아 현지 시장에서 성장세를 이어가고 있다. 기존 주력 제품인 쿠션 파운데이션의 판매 호조에 신제품 흥행이 더해지면서 일본 사업의 성장 기반을 확대하는...",
+ "published_at": "2026-11-28T11:58:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "makeup",
+  "event_type": "business",
+  "countries": [
+   "KR",
+   "JP"
+  ],
+  "brands": [
+   "미샤"
+  ],
+  "companies": [
+   "에이블씨엔씨"
+  ],
+  "keywords": [
+   "쿠션 파운데이션",
+   "일본 시장 진출"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "미샤가 쿠션 파운데이션 판매 호조와 신제품 흥행으로 일본 시장에서 성장세를 이어가고 있다.",
+  "key_fact_quote": "에이블씨엔씨의 화장품 브랜드 미샤가 일본 진출 20주년을 맞아 현지 시장에서 성장세를 이어가고 있다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-28T21:27:56+00:00",
+ "had_body": false
+}

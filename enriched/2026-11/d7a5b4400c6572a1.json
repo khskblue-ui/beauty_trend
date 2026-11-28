@@ -1,0 +1,53 @@
+{
+ "doc_id": "d7a5b4400c6572a1",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://sports.khan.co.kr/article/202611290425003?pt=nv",
+ "title": "한의원 전용 더마 코스메틱 브랜드 레이시올로지가 귀 혈자리에 부착해...",
+ "summary": "SEED)’를 출시 하고 홈케어 제품군 확대에 나섰다. 레이시올로지는 26일 이어시드를 기존 스킨케어 6종에 이은 첫 비 화장품 제품으로 선보였다고 밝혔다. 한의학적 원리를 일상에서 활용할 수 있도록 기획한 것이...",
+ "published_at": "2026-11-29T04:26:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "레이시올로지"
+  ],
+  "companies": [],
+  "keywords": [
+   "더마 코스메틱",
+   "홈케어 제품"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "이어시드",
+    "brand": "레이시올로지",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "레이시올로지는 26일 이어시드를 기존 스킨케어 6종에 이은 첫 비 화장품 제품으로 선보였다고 밝혔다.",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "한의원 전용 더마 코스메틱 브랜드 레이시올로지가 첫 비화장품 홈케어 제품 이어시드를 선보였다.",
+  "key_fact_quote": "레이시올로지는 26일 이어시드를 기존 스킨케어 6종에 이은 첫 비 화장품 제품으로 선보였다고 밝혔다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-28T21:27:56+00:00",
+ "had_body": false
+}

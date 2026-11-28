@@ -1,0 +1,82 @@
+{
+ "doc_id": "35b0921e7f460ae0",
+ "source": "cosinkorea",
+ "source_name": "코스인코리아",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "http://www.cosinkorea.com/news/article.html?no=58824",
+ "title": "역대 최다 포스터 196편 출품... 우수포스터 수상자 7명 시상",
+ "summary": "[코스인코리아닷컴 권태흥 기자]사단법인 대한화장품학회 추계학술대회의 마지막 순서는 우수 포스터 상 시상식이었다. 분과별 오후 세션이 마무리되고 연단에는 황재성 대한화장품학회장 및 수상자들이 자리했다. 이번 학술대회에서는 구두 발표와 별도로 196편의 포스터 발표가 출품됐다. 원래 199편…",
+ "published_at": "2026-11-28T13:22:36+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "ingredient",
+  "event_type": "event",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "대한화장품학회",
+   "한국콜마",
+   "코스맥스",
+   "트리앤바이오",
+   "선진뷰티사이언스",
+   "코스메카코리아",
+   "엘지생활건강",
+   "대봉엘에스",
+   "더가든오브내추럴"
+  ],
+  "keywords": [
+   "화장품 학술대회",
+   "자외선 차단 소재",
+   "피부 전달체",
+   "천연물 효능"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "대한화장품학회 추계학술대회에 역대 가장 많은 포스터가 출품돼 우수 포스터 수상작이 선정됐다.",
+  "key_fact_quote": "이번 학술대회에서는 구두 발표와 별도로 196편의 포스터 발표가 출품됐다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "Quercetin",
+    "quote": "소재분과에서 ▲ 공소연 (한국콜마) ‘Breaking SPF Limits via Synergistic UV Protection through the Spatial Confinement of Quercetin and BEMT’ ▲ 임상진 (코스맥스) ‘쌀 부산물 발효 기반 유화 안정화 소재 개발과 파일럿 제조 제형의 구조·피부 개선 평가’ 등이 받았다."
+   },
+   {
+    "name": "BEMT",
+    "quote": "소재분과에서 ▲ 공소연 (한국콜마) ‘Breaking SPF Limits via Synergistic UV Protection through the Spatial Confinement of Quercetin and BEMT’ ▲ 임상진 (코스맥스) ‘쌀 부산물 발효 기반 유화 안정화 소재 개발과 파일럿 제조 제형의 구조·피부 개선 평가’ 등이 받았다."
+   },
+   {
+    "name": "쌀 부산물",
+    "quote": "소재분과에서 ▲ 공소연 (한국콜마) ‘Breaking SPF Limits via Synergistic UV Protection through the Spatial Confinement of Quercetin and BEMT’ ▲ 임상진 (코스맥스) ‘쌀 부산물 발효 기반 유화 안정화 소재 개발과 파일럿 제조 제형의 구조·피부 개선 평가’ 등이 받았다."
+   },
+   {
+    "name": "Bioconverted Blueberry Extract",
+    "quote": "피부 & 천연물 효능기전 분과는 ▲ 이재영 (경희대) ‘SIRT2-Mediated FOXO1 Deacetylation Regulates Rab27a Expression and Melanosome Transport in Melanocytes’ ▲ 신정언 (건국대) ‘Bioconverted Blueberry Extract Enhances Angiogenic Activity and Endothelial Function in Human Dermal Microvascular Endothelial Cells Under Oxidative Stress’ 등이 수상했다."
+   },
+   {
+    "name": "올레오좀",
+    "quote": "제형 분과는 ▲ 석인수 (트리앤바이오) ‘올레오좀과 올레오리포좀 복합 구조를 가진 하이브리드 전달체의 피부 개선 평가 연구’ ▲ 방철수 (한국콜마) ‘저흡유능 실리카를 포함한 젤리 제형 화장료 조성물의 제형 안정성·사용감 평가’ 등이 받았다."
+   },
+   {
+    "name": "올레오리포좀",
+    "quote": "제형 분과는 ▲ 석인수 (트리앤바이오) ‘올레오좀과 올레오리포좀 복합 구조를 가진 하이브리드 전달체의 피부 개선 평가 연구’ ▲ 방철수 (한국콜마) ‘저흡유능 실리카를 포함한 젤리 제형 화장료 조성물의 제형 안정성·사용감 평가’ 등이 받았다."
+   },
+   {
+    "name": "저흡유능 실리카",
+    "quote": "제형 분과는 ▲ 석인수 (트리앤바이오) ‘올레오좀과 올레오리포좀 복합 구조를 가진 하이브리드 전달체의 피부 개선 평가 연구’ ▲ 방철수 (한국콜마) ‘저흡유능 실리카를 포함한 젤리 제형 화장료 조성물의 제형 안정성·사용감 평가’ 등이 받았다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-28T21:27:56+00:00",
+ "had_body": true
+}

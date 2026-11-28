@@ -1,0 +1,53 @@
+{
+ "doc_id": "f434fab8d4b3f9f9",
+ "source": "thebk",
+ "source_name": "뷰티경제",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.thebk.co.kr/news/articleView.html?idxno=312965",
+ "title": "K-Beauty Export Big Data Report (5): Face Powder Exports Rise 6.1%, but Dependence on Japan Remains High",
+ "summary": "South Korea\\'s face powder exports returned to growth in October, reflecting steady overseas demand for K-Beauty base makeup products.According to Korea Customs Service trade data, exports of face powder products reached $4.2 million in October 2026, up 6.1% from $4.0 million in the same month last y",
+ "published_at": "2026-11-28T11:45:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "makeup",
+  "event_type": "market_trend",
+  "countries": [
+   "KR",
+   "JP",
+   "US",
+   "CN",
+   "VN",
+   "HK",
+   "TH",
+   "TW",
+   "DE",
+   "RU",
+   "ID"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "페이스 파우더",
+   "베이스 메이크업",
+   "K-뷰티 수출",
+   "동남아 시장"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "한국 페이스 파우더 수출이 증가세로 돌아섰지만 일본 의존도가 여전히 높다.",
+  "key_fact_quote": "South Korea's face powder exports returned to growth in October, reflecting steady overseas demand for K-Beauty base makeup products.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-28T21:27:56+00:00",
+ "had_body": true
+}

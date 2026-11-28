@@ -1,0 +1,55 @@
+{
+ "doc_id": "4403a816e231ffe5",
+ "source": "thebk",
+ "source_name": "뷰티경제",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.thebk.co.kr/news/articleView.html?idxno=313057",
+ "title": "Amorepacific Expands AI Transformation Through ‘Vibe Coding’ and Employee-Led Innovation",
+ "summary": "South Korean beauty giant Amorepacific is accelerating its company-wide artificial intelligence (AI) transformation, using a new approach known as “vibe coding” to enable employees across the organization to develop AI-powered solutions without formal programming experience.The initiative reflects a",
+ "published_at": "2026-11-28T11:40:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "Hera"
+  ],
+  "companies": [
+   "Amorepacific"
+  ],
+  "keywords": [
+   "AI 전환",
+   "바이브 코딩",
+   "피지컬 AI",
+   "맞춤형 뷰티 서비스"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "아모레퍼시픽이 바이브 코딩 방식을 도입해 전사 AI 전환을 넓히고 있다.",
+  "key_fact_quote": "Amorepacific has adopted this approach as part of its broader AI transformation strategy.",
+  "events": [
+   {
+    "name": "Vibe Coding Hackathon",
+    "start_date": "2026-11-26",
+    "end_date": null,
+    "place": "Seoul headquarters",
+    "quote": "During the company’s third Vibe Coding Hackathon, held at its Seoul headquarters on November 26, employees submitted 56 projects spanning sales, e-commerce, quality management, research, manufacturing, and corporate functions."
+   }
+  ],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-28T21:27:56+00:00",
+ "had_body": true
+}

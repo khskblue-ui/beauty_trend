@@ -1,0 +1,56 @@
+{
+ "doc_id": "fdf1722986669077",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.thepowernews.co.kr/view.php?ud=2026112716013121309aeda69934_7",
+ "title": "밈즈, ‘브이로그 에어 커버 쿠션’ 기획세트 첫선...올영세일서 공개",
+ "summary": "메이크업 브랜드 밈즈(MIMZ)가 ‘브이로그 에어 커버 쿠션’의 올리브영 단독 기획세트를 출시 하고, 오는 11월... 밈즈는 국내 색조 화장품 시장의 구매 추이와 소비 패턴 변화를 지속적으로 분석해 중장기 사업 전략 수립에...",
+ "published_at": "2026-11-28T09:02:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "makeup",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "밈즈"
+  ],
+  "companies": [
+   "올리브영"
+  ],
+  "keywords": [
+   "쿠션 파운데이션",
+   "단독 기획세트",
+   "색조 화장품"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "브이로그 에어 커버 쿠션",
+    "brand": "밈즈",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "메이크업 브랜드 밈즈(MIMZ)가 ‘브이로그 에어 커버 쿠션’의 올리브영 단독 기획세트를 출시 하고, 오는 11월",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "밈즈가 브이로그 에어 커버 쿠션의 올리브영 단독 기획세트를 출시했다.",
+  "key_fact_quote": "메이크업 브랜드 밈즈(MIMZ)가 ‘브이로그 에어 커버 쿠션’의 올리브영 단독 기획세트를 출시 하고, 오는 11월",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-28T21:27:56+00:00",
+ "had_body": false
+}

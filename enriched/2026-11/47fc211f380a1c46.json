@@ -1,0 +1,45 @@
+{
+ "doc_id": "47fc211f380a1c46",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.sportsseoul.com/news/read/1652837?ref=naver",
+ "title": "에스컴퍼니 정서경 대표, 제18회 서울 석세스 대상 ‘코스메틱대상’ 수...",
+ "summary": "에스컴퍼니는 앞으로 기존 홈쇼핑 중심의 판매 전략에서 벗어나 수출 과 신규 카테고리 확대를 통한 사업... 접목하고, 기능성 화장품과 글로벌 K - 뷰티 시장을 중심으로 지속적인 성장 기반을 마련해 나갈 것으로 기대된다.",
+ "published_at": "2026-11-28T16:37:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "에스컴퍼니"
+  ],
+  "keywords": [
+   "기능성 화장품",
+   "홈쇼핑 판매",
+   "수출 확대",
+   "K뷰티"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "에스컴퍼니는 홈쇼핑 중심 판매에서 벗어나 수출과 신규 카테고리 확대에 나설 계획이다.",
+  "key_fact_quote": "에스컴퍼니는 앞으로 기존 홈쇼핑 중심의 판매 전략에서 벗어나 수출 과 신규 카테고리 확대를 통한 사업",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-28T21:27:56+00:00",
+ "had_body": false
+}
