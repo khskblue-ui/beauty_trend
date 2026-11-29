@@ -1,0 +1,45 @@
+{
+ "doc_id": "04bd7531de95f337",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509287",
+ "title": "화장품 ODM 넘어 용기 업체까지…펌텍코리아·부국티엔씨 주목",
+ "summary": "K뷰티의 글로벌 인기가 국내 화장품 제조자개발생산(ODM) 업체들의 실적 성장으로 이어지는 가운데... K뷰티 브랜드들의 해외 판매 확대와 신제품 출시가 이어지면서 스킨케어와 자외선 차단제 등을 중심으로 생산 주문이...",
+ "published_at": "2026-11-29T13:14:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "펌텍코리아",
+   "부국티엔씨"
+  ],
+  "keywords": [
+   "화장품 ODM",
+   "화장품 용기",
+   "자외선 차단제"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "K뷰티 인기가 ODM 업체에 이어 화장품 용기 업체의 실적 기대로 이어지고 있다.",
+  "key_fact_quote": "K뷰티의 글로벌 인기가 국내 화장품 제조자개발생산(ODM) 업체들의 실적 성장으로 이어지는 가운데...",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-29T21:29:02+00:00",
+ "had_body": false
+}

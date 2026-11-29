@@ -1,0 +1,71 @@
+{
+ "doc_id": "05e9404343b24712",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.ekn.kr/web/view.php?key=20261129021385818",
+ "title": "한미약품·녹십자도 ‘픽’한 ‘아젤라산’… 화장품 해외 직구도 확산",
+ "summary": "한미약품도 이달 아젤라산 성분의 일반의약품 '아젤클린크림'을 출시 했다. 두 제품 모두 아젤리아크림과... 아젤라산에 대한 관심은 의약품을 넘어 화장품 시장으로도 확장되고 있다. 아누아는 아젤라산 10%를 함유한...",
+ "published_at": "2026-11-29T16:30:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "ingredient",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "아누아"
+  ],
+  "companies": [
+   "한미약품",
+   "녹십자"
+  ],
+  "keywords": [
+   "아젤라산",
+   "해외 직구",
+   "성분 화장품"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "아젤클린크림",
+    "brand": "한미약품",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "한미약품도 이달 아젤라산 성분의 일반의약품 '아젤클린크림'을 출시 했다.",
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "아젤리아크림",
+    "brand": null,
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "아젤라산에 대한 관심이 의약품을 넘어 화장품 시장으로 확장되고 있다.",
+  "key_fact_quote": "아젤라산에 대한 관심은 의약품을 넘어 화장품 시장으로도 확장되고 있다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "아젤라산",
+    "quote": "한미약품도 이달 아젤라산 성분의 일반의약품 '아젤클린크림'을 출시 했다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-29T21:29:02+00:00",
+ "had_body": false
+}

@@ -7134,5 +7134,29 @@
  "fdf1722986669077|launch|밈즈|브이로그 에어 커버 쿠션|": {
   "kept": false,
   "reason": "entailment:uncertain"
+ },
+ "80d21ed4d440b3c1|launch||어드벤트 캘린더|": {
+  "kept": false,
+  "reason": "no_brand"
+ },
+ "80d21ed4d440b3c1|launch||아이 팔레트|": {
+  "kept": false,
+  "reason": "no_brand"
+ },
+ "05e9404343b24712|launch|한미약품|아젤클린크림|": {
+  "kept": true,
+  "reason": null
+ },
+ "7bee55050660f6a3|launch|RXme|RXme 레티포어 40000|": {
+  "kept": false,
+  "reason": "entailment:uncertain"
+ },
+ "7f6e0f5cb06cf804|launch|타베누|풀차지 아이패치|": {
+  "kept": false,
+  "reason": "entailment:not_supported"
+ },
+ "7f6e0f5cb06cf804|launch|타베누|풀차지 하이드로겔 마스크|": {
+  "kept": false,
+  "reason": "entailment:not_supported"
  }
 }

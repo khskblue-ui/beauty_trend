@@ -1,0 +1,49 @@
+{
+ "doc_id": "cc31eeaed5834fbd",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=95872",
+ "title": "화장품 용기에서 인조잔디까지…CJ제일제당, 생분해 소재 'PHA' 생태계 넓...",
+ "summary": "이번 행사는 소비자들이 매일 접하는 친숙한 화장품 용기를 매개로 생분해 플라스틱 소재의 인지도와... 제품으로 출시 할 방침이다. 현장에서는 원료 무게 맞히기 코너와 일반 석유계 플라스틱 및 생분해 소재 식기류의...",
+ "published_at": "2026-11-29T08:54:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "ingredient",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "CJ제일제당"
+  ],
+  "keywords": [
+   "생분해 플라스틱",
+   "친환경 화장품 용기",
+   "바이오 소재"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "CJ제일제당이 화장품 용기 등으로 생분해 소재 PHA의 활용 범위를 넓히고 있다.",
+  "key_fact_quote": "화장품 용기에서 인조잔디까지…CJ제일제당, 생분해 소재 'PHA' 생태계 넓...",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "PHA",
+    "quote": "화장품 용기에서 인조잔디까지…CJ제일제당, 생분해 소재 'PHA' 생태계 넓..."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-29T21:29:02+00:00",
+ "had_body": false
+}

@@ -1,0 +1,81 @@
+{
+ "doc_id": "d4c865f008145964",
+ "source": "cosinkorea",
+ "source_name": "코스인코리아",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "http://www.cosinkorea.com/news/article.html?no=58827",
+ "title": "대한화장품협회, 제2차 ‘점프업 K-코스메틱 CEO 간담회’서 2027 K-뷰티 승부처 제시",
+ "summary": "[코스인코리아닷컴 길태윤 기자] 대한화장품협회는 25일 오전 10시 서울 중구 로얄호텔서울 제이드룸에서 ‘2026년 점프업 K-코스메틱 CEO 간담회(2차)’를 열고 2027년 K-뷰티 수출을 이끌 시장과 품목, AI 시대의 브랜드 차별화 전략을 짚었다. 이날 간담회에는 ▲ 유승우 일진화장품 대표 ▲ 이진…",
+ "published_at": "2026-11-29T15:24:54+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "event",
+  "countries": [
+   "KR",
+   "US",
+   "BR",
+   "MX"
+  ],
+  "brands": [],
+  "companies": [
+   "대한화장품협회",
+   "일진화장품",
+   "블리스팩",
+   "에코바이오의학연구소",
+   "센트공방",
+   "CAC무역",
+   "에코먼트",
+   "오아시스글로벌",
+   "이안코리아",
+   "라파스",
+   "하나증권",
+   "실리콘투",
+   "시하기획",
+   "세스코",
+   "오픈서베이",
+   "프레인글로벌"
+  ],
+  "keywords": [
+   "더마 화장품",
+   "헤어케어",
+   "두피 케어",
+   "중남미 수출",
+   "AI 브랜드 전략"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "대한화장품협회가 CEO 간담회를 열어 다음 해 K뷰티 수출 유망 시장과 품목, AI 시대 브랜드 전략을 공유했다.",
+  "key_fact_quote": "대한화장품협회는 25일 오전 10시 서울 중구 로얄호텔서울 제이드룸에서 ‘2026년 점프업 K-코스메틱 CEO 간담회(2차)’를 열고 2027년 K-뷰티 수출을 이끌 시장과 품목, AI 시대의 브랜드 차별화 전략을 짚었다.",
+  "events": [
+   {
+    "name": "2026년 점프업 K-코스메틱 CEO 간담회(2차)",
+    "start_date": "2026-11-25",
+    "end_date": null,
+    "place": "서울 중구 로얄호텔서울 제이드룸",
+    "quote": "대한화장품협회는 25일 오전 10시 서울 중구 로얄호텔서울 제이드룸에서 ‘2026년 점프업 K-코스메틱 CEO 간담회(2차)’를 열고 2027년 K-뷰티 수출을 이끌 시장과 품목, AI 시대의 브랜드 차별화 전략을 짚었다."
+   }
+  ],
+  "ingredients": [
+   {
+    "name": "세라마이드",
+    "quote": "더마 화장품은 세라마이드와 병풀 등 성분을 앞세운 제품에서 피부과 시술이나 미용기기와 연계한 제품으로 범위를 넓히고 있다."
+   },
+   {
+    "name": "병풀",
+    "quote": "더마 화장품은 세라마이드와 병풀 등 성분을 앞세운 제품에서 피부과 시술이나 미용기기와 연계한 제품으로 범위를 넓히고 있다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-29T21:29:02+00:00",
+ "had_body": true
+}

@@ -1,0 +1,46 @@
+{
+ "doc_id": "e72777a2cdebac98",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261129010011119",
+ "title": "뷰티 넘어 패션까지…쿠팡 알럭스, 올데이 프로젝트 발탁",
+ "summary": "LUX)가 5인조 혼성 그룹 '올데이 프로젝트'를 앞세워 브랜드 마케팅에 변화를 준다. 럭셔리 뷰티 시장에서... 지난 27일 티저 영상 공개를 시작으로 12월 초 프리 론칭 영상과 중순 본편 영상을 순차적으로 선보인다. 유튜브...",
+ "published_at": "2026-11-29T13:42:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "뷰티 브랜드 론칭",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "알럭스"
+  ],
+  "companies": [
+   "쿠팡"
+  ],
+  "keywords": [
+   "럭셔리 뷰티",
+   "아이돌 모델 마케팅",
+   "뷰티 플랫폼"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "쿠팡 알럭스가 혼성 그룹 올데이 프로젝트를 앞세워 브랜드 마케팅을 바꾼다.",
+  "key_fact_quote": "LUX)가 5인조 혼성 그룹 '올데이 프로젝트'를 앞세워 브랜드 마케팅에 변화를 준다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-29T21:29:02+00:00",
+ "had_body": false
+}

@@ -1,0 +1,55 @@
+{
+ "doc_id": "c59870eaa1b6e56a",
+ "source": "cosmorning",
+ "source_name": "코스모닝",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.cosmorning.com/news/article.html?no=54067",
+ "title": "콜마그룹, 국가품질경영대회 8관왕 위업",
+ "summary": "콜마그룹이 국가품질경영대회에서 8관왕에 오르며 화장품·건강기능식품 제조 분야의 품질경영 역량을 인정받았다. 한국콜마와 콜마비앤에이치는 ‘제52회 국가품질경영대회’(11월 25일·서울 코엑스)에서 국무총리표창·산업통상부 장관표창과 품질분임조 부문 금상 2개·은상 3개·동상 1개 등 모…",
+ "published_at": "2026-11-30T05:59:39+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "콜마그룹",
+   "한국콜마",
+   "콜마비앤에이치",
+   "콜마홀딩스"
+  ],
+  "keywords": [
+   "품질경영",
+   "AI 생산관리",
+   "화장품 제조"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "한국콜마와 콜마비앤에이치가 국가품질경영대회에서 여러 상을 받아 품질경영 역량을 인정받았다.",
+  "key_fact_quote": "콜마그룹 이 국가품질경영대회 에서 8관왕 에 오르며 화장품·건강기능식품 제조 분야의 품질경영 역량을 인정받았다.",
+  "events": [
+   {
+    "name": "제52회 국가품질경영대회",
+    "start_date": "2026-11-25",
+    "end_date": null,
+    "place": "서울 코엑스",
+    "quote": "한국콜마와 콜마비앤에이치는 ‘제52회 국가품질경영대회’(11월 25일·서울 코엑스)에서 국무총리표창·산업통상부 장관표창과 품질분임조 부문 금상 2개·은상 3개·동상 1개 등 모두 8개의 상 을 수상했다."
+   }
+  ],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-29T21:29:02+00:00",
+ "had_body": true
+}

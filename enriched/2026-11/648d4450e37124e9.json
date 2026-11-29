@@ -1,0 +1,52 @@
+{
+ "doc_id": "648d4450e37124e9",
+ "source": "cosinkorea",
+ "source_name": "코스인코리아",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "http://www.cosinkorea.com/news/article.html?no=58826",
+ "title": "코스모코스, 하버드대·성균관대와 차세대 피부장벽 신소재 개발 추진",
+ "summary": "[코스인코리아닷컴 길태윤 기자] KTamp;G 계열사 코스모코스(대표 이정훈)가 미국 하버드대학교 데이비드 A. 웨이츠(David A. Weitz) 교수와 기술자문 업무협약(MOU)을 체결하고 성균관대학교 김진웅 교수 연구팀과 차세대 피부장벽 신소재 개발을 위한 공동연구를 추진한다고 밝혔다. 이…",
+ "published_at": "2026-11-29T14:37:05+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "ingredient",
+  "event_type": "ingredient",
+  "countries": [
+   "KR",
+   "US"
+  ],
+  "brands": [],
+  "companies": [
+   "코스모코스",
+   "KT&G"
+  ],
+  "keywords": [
+   "피부장벽 소재",
+   "구조 모사 기술",
+   "더마코스메틱",
+   "화장품 ODM"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "코스모코스가 하버드대 교수와 자문 협약을 맺고 성균관대 연구팀과 피부장벽 신소재를 공동 개발한다.",
+  "key_fact_quote": "[코스인코리아닷컴 길태윤 기자] KT&G 계열사 코스모코스(대표 이정훈)가 미국 하버드대학교 데이비드 A. 웨이츠(David A. Weitz) 교수와 기술자문 업무협약(MOU)을 체결하고 성균관대학교 김진웅 교수 연구팀과 차세대 피부장벽 신소재 개발을 위한 공동연구를 추진한다고 밝혔다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "세라마이드",
+    "quote": "기존 세라마이드 등 보습 성분을 보충하는 방식과 달리 피부장벽과 유사한 구조 자체를 정밀하게 설계해 기능을 구현하는 접근법을 채택했다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-29T21:29:02+00:00",
+ "had_body": true
+}

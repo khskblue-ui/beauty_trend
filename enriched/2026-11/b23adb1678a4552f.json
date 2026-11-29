@@ -1,0 +1,44 @@
+{
+ "doc_id": "b23adb1678a4552f",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509286",
+ "title": "화장품 수출 넘어 현지 생산으로…코스맥스 해외 사업 재평가",
+ "summary": "한국 법인은 스킨케어 고객사의 수출 호조와 색조 화장품 신제품 출시 효과에 힘입어 매출이 6161억원으로 60.7% 증가했다. 주요 고객사들이 온라인 마케팅을 강화하고 해외 유통망을 확대하면서 제품 생산 주문이 늘어난...",
+ "published_at": "2026-11-29T13:10:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "코스맥스"
+  ],
+  "keywords": [
+   "화장품 ODM",
+   "해외 현지 생산",
+   "색조 화장품"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "코스맥스 한국 법인이 고객사 수출 호조와 색조 신제품 효과로 매출을 크게 늘렸다.",
+  "key_fact_quote": "한국 법인은 스킨케어 고객사의 수출 호조와 색조 화장품 신제품 출시 효과에 힘입어 매출이 6161억원으로 60.7% 증가했다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-29T21:29:02+00:00",
+ "had_body": false
+}

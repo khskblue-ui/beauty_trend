@@ -1,0 +1,46 @@
+{
+ "doc_id": "4381d490abb6d7d9",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.g-enews.com/view.php?ud=202611292046178620fda4f5ab74_1",
+ "title": "프랑스 제친 K - 뷰티 , 전용 상장지수펀드로 미국 증시 입성",
+ "summary": "미국 내 판매액 3조 7000억 원대 성장 시장조사업체 닐슨아이큐(Nielsen IQ)가 2026년 5월 낸 보고서를 보면 한국 뷰티 제품의 대미 수출 은 2020년부터 2024년까지 197% 늘었다. 세계 시장 판매액은 전년보다 53% 증가했고 2년...",
+ "published_at": "2026-11-30T05:02:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR",
+   "US",
+   "FR"
+  ],
+  "brands": [],
+  "companies": [
+   "닐슨아이큐(Nielsen IQ)"
+  ],
+  "keywords": [
+   "K뷰티 ETF",
+   "미국 시장",
+   "K뷰티 수출"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "K뷰티 전용 상장지수펀드가 미국 증시에 등장했다.",
+  "key_fact_quote": "프랑스 제친 K - 뷰티 , 전용 상장지수펀드로 미국 증시 입성",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-29T21:29:02+00:00",
+ "had_body": false
+}

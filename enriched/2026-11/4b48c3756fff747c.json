@@ -1,0 +1,46 @@
+{
+ "doc_id": "4b48c3756fff747c",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2498402",
+ "title": "[ESG시프트] 음식물처리기· 화장품 리필까지···앳홈, '친환경' 전략 ...",
+ "summary": "플렌더'를 출시 했다. 음식물쓰레기의 수분과 부피를 줄여 보관과 배출 부담을 덜도록 설계한 제품이다. '더 플렌더'는 출시 이후 판매 호조를 보이며 건조·분쇄형 음식물처리기 시장 확대에 기여했다. 미닉스 '더 플렌더...",
+ "published_at": "2026-11-29T13:46:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "미닉스"
+  ],
+  "companies": [
+   "앳홈"
+  ],
+  "keywords": [
+   "화장품 리필",
+   "친환경 경영",
+   "ESG"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "앳홈이 음식물처리기와 화장품 리필 등 친환경 전략을 펼치고 있다.",
+  "key_fact_quote": "[ESG시프트] 음식물처리기· 화장품 리필까지···앳홈, '친환경' 전략 ...",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-29T21:29:02+00:00",
+ "had_body": false
+}

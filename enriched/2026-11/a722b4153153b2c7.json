@@ -1,0 +1,45 @@
+{
+ "doc_id": "a722b4153153b2c7",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=303804",
+ "title": "K - 뷰티 수출 30%는 새 얼굴… 5000만달러 이상 기업 31곳",
+ "summary": "한국무역협회 국제무역통상연구원이 29일 발표한 ' K - 뷰티 수출 지형 변화와 주요 시장별 진출 전략' 보고서에 따르면 지난해 화장품 수출기업의 60.3%가 2020년 이후 수출을 시작했다. 수출액 상위 50곳 중에서도 12곳이...",
+ "published_at": "2026-11-29T12:20:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "한국무역협회"
+  ],
+  "keywords": [
+   "K뷰티 수출",
+   "중소 브랜드",
+   "수출 다변화",
+   "신생 브랜드"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "최근 수출을 시작한 기업이 화장품 수출기업의 큰 비중을 차지했다.",
+  "key_fact_quote": "한국무역협회 국제무역통상연구원이 29일 발표한 ' K - 뷰티 수출 지형 변화와 주요 시장별 진출 전략' 보고서에 따르면 지난해 화장품 수출기업의 60.3%가 2020년 이후 수출을 시작했다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-29T21:29:02+00:00",
+ "had_body": false
+}

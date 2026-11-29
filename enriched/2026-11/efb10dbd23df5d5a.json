@@ -1,0 +1,46 @@
+{
+ "doc_id": "efb10dbd23df5d5a",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.etnews.com/20261129000023",
+ "title": "CJ제일제당, 생분해 소재로 뷰티 시장 공략…성수서 첫 팝업",
+ "summary": "CJ제일제당은 화장품 브랜드 바닐라코와 함께 다음달 5일까지 서울 성동구 성수동에서 생분해성 바이오... 해당 용기를 적용한 제품은 향후 판매용으로도 출시 할 예정이다. CJ제일제당과 바닐라코는 지난 2023년...",
+ "published_at": "2026-11-29T09:10:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "event",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "바닐라코"
+  ],
+  "companies": [
+   "CJ제일제당"
+  ],
+  "keywords": [
+   "생분해 소재",
+   "친환경 용기",
+   "팝업스토어"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "CJ제일제당이 바닐라코와 함께 성수동에서 생분해 소재 용기 팝업을 연다.",
+  "key_fact_quote": "CJ제일제당은 화장품 브랜드 바닐라코와 함께 다음달 5일까지 서울 성동구 성수동에서 생분해성 바이오...",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-29T21:29:02+00:00",
+ "had_body": false
+}

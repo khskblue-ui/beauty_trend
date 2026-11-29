@@ -1,0 +1,71 @@
+{
+ "doc_id": "7f6e0f5cb06cf804",
+ "source": "cosmorning",
+ "source_name": "코스모닝",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.cosmorning.com/news/article.html?no=54064",
+ "title": "타베누(TAVENU), 인체적용시험 데이터로 글로벌 시장 공략",
+ "summary": "스킨케어 패치 브랜드 타베누(TAVENU)를 운영하는 리셋랩(대표 강혜원)이 정식 출시를 앞둔 ‘풀차지 아이패치’와 ‘풀차지 하이드로겔 마스크’의 인체적용시험 결과를 공개했다. KC피부임상연구센터에서 수행한 이번 시험에서 두 제품 모두 1회 사용 후 피부 수분과 탄력 개선에 도움을 주는 것으로…",
+ "published_at": "2026-11-29T21:22:49+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "타베누"
+  ],
+  "companies": [
+   "리셋랩"
+  ],
+  "keywords": [
+   "하이드로겔 마스크",
+   "아이패치",
+   "인체적용시험",
+   "B2B 수출"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "풀차지 아이패치",
+    "brand": "타베누",
+    "launch_date": "2026-12",
+    "launch_status": "upcoming",
+    "launch_quote": "리셋랩은 12월 말 두 제품을 정식 출시하고 북미·유럽·중동·동남아시아를 중심으로 B2B 수출을 추진할 계획이다.",
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "풀차지 하이드로겔 마스크",
+    "brand": "타베누",
+    "launch_date": "2026-12",
+    "launch_status": "upcoming",
+    "launch_quote": "리셋랩은 12월 말 두 제품을 정식 출시하고 북미·유럽·중동·동남아시아를 중심으로 B2B 수출을 추진할 계획이다.",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "리셋랩이 출시를 앞둔 타베누 패치 제품의 인체적용시험 결과를 공개하고 해외 바이어 공략에 나섰다.",
+  "key_fact_quote": "스킨케어 패치 브랜드 타베누(TAVENU)를 운영하는 리셋랩(대표 강혜원)이 정식 출시를 앞둔 ‘풀차지 아이패치’와 ‘풀차지 하이드로겔 마스크’의 인체적용시험 결과를 공개했다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "하이드로겔",
+    "quote": "하이드로겔 마스크에 대한 해외 시장의 관심이 높아지는 가운데 인체적용시험 데이터를 브랜드 차별화 요소로 활용하겠다는 구상이다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-29T21:29:02+00:00",
+ "had_body": true
+}

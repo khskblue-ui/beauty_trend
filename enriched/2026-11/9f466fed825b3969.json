@@ -1,0 +1,55 @@
+{
+ "doc_id": "9f466fed825b3969",
+ "source": "thebk",
+ "source_name": "뷰티경제",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.thebk.co.kr/news/articleView.html?idxno=312967",
+ "title": "K-Beauty Export Big Data Report (6): Shampoo Exports Surge 62.9% as U.S. Demand Drives Growth",
+ "summary": "South Korea\\'s shampoo exports posted one of the strongest growth rates among major K-Beauty categories in October, reflecting rising global demand for Korean haircare products.According to Korea Customs Service trade data, shampoo exports reached $21.9 million in October 2026, representing a 62.9% i",
+ "published_at": "2026-11-29T11:15:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "hair",
+  "event_type": "market_trend",
+  "countries": [
+   "KR",
+   "US",
+   "CN",
+   "RU",
+   "UZ",
+   "TW",
+   "HK",
+   "BR",
+   "SG",
+   "JP",
+   "MY"
+  ],
+  "brands": [],
+  "companies": [
+   "Korea Customs Service"
+  ],
+  "keywords": [
+   "헤어케어 수출",
+   "샴푸",
+   "수출 시장 다변화",
+   "K뷰티 수출"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "한국 샴푸 수출이 미국 수요를 중심으로 크게 늘었다.",
+  "key_fact_quote": "According to Korea Customs Service trade data, shampoo exports reached $21.9 million in October 2026, representing a 62.9% increase from $13.4 million in the same month last year.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-29T21:29:02+00:00",
+ "had_body": true
+}

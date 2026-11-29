@@ -1,0 +1,43 @@
+{
+ "doc_id": "8050768049bafd8a",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://biz.chosun.com/industry/business-venture/2026/11/29/AK6XDL5B6FH7FDK2APFQMNTWCY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+ "title": "[스타트UP] K-뷰티 알리려 미스코리아까지 도전…美 시장 공략하는 언마...",
+ "summary": "활용한 신제품 도 개발하고 있다. 내년 상반기 제품 개발과 해외 수출이 목표다. 백 대표는 “해외 소비자들은 한국적인 특징과 이야기가 담긴 제품에 관심을 보인다”며 “강원도의 특산물을 활용한 화장품 을 개발해...",
+ "published_at": "2026-11-29T08:01:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR",
+   "US"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "지역 특산물 화장품",
+   "K-뷰티 스타트업",
+   "미국 시장 진출"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "한 뷰티 스타트업이 강원도 특산물을 활용한 화장품을 개발해 해외 진출을 준비하고 있다.",
+  "key_fact_quote": "백 대표는 “해외 소비자들은 한국적인 특징과 이야기가 담긴 제품에 관심을 보인다”며 “강원도의 특산물을 활용한 화장품 을 개발해",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-29T21:29:02+00:00",
+ "had_body": false
+}
