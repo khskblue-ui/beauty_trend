@@ -1,0 +1,121 @@
+{
+ "doc_id": "13ccaeec3ea73602",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100622",
+ "title": "아누아, ‘2026 올리브영 어워즈’ 3관왕 달성",
+ "summary": "글로벌 브랜드 빌더 기업 더파운더즈가 운영하는 글로벌 뷰티 브랜드 아누아(Anua)가 ‘2026 올리브영 어워즈’에서 3관왕을 달성하며 제품 및 브랜드 경쟁력을 인정받았다.올리브영 어워즈는 연간 고객 구매 빅데이터를 기반으로 우수 상품을 선정하는 K-뷰티 대표 어워드다. 아누아는 주력 스킨케어 라인업인 ‘PDRN 라인’의 인기에 힘입어 ▲에센스/세럼 부문 ▲글로벌 뷰티 부문 ▲토너/미스트 부문에서 총 3개의 상을 받았다.먼저 ‘아누아 PDRN 히알루론산 캡슐 100 세럼’은 에센스/세럼 부문 2위와 글로벌 뷰티 부문을 동시에 수상했",
+ "published_at": "2026-11-30T09:10:22+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "event",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "아누아"
+  ],
+  "companies": [
+   "더파운더즈",
+   "올리브영"
+  ],
+  "keywords": [
+   "PDRN 스킨케어",
+   "뷰티 어워즈",
+   "한정 기획세트",
+   "수분 미스트"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "아누아 PDRN 히알루론산 캡슐 100 세럼",
+    "brand": "아누아",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "아누아 PDRN 히알루론산 수분 캡슐 미스트",
+    "brand": "아누아",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "PDRN 세럼 기획세트",
+    "brand": "아누아",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "아누아는 이번 수상을 기념해 PDRN 라인 어워즈 한정 기획세트 2종을 선보인다.",
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "PDRN 미스트 기획세트",
+    "brand": "아누아",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "아누아는 이번 수상을 기념해 PDRN 라인 어워즈 한정 기획세트 2종을 선보인다.",
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "PDRN 크림",
+    "brand": "아누아",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "PDRN 마스크",
+    "brand": "아누아",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "PDRN 패드",
+    "brand": "아누아",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "아누아가 PDRN 라인 인기에 힘입어 올리브영 어워즈에서 세 부문을 수상했다.",
+  "key_fact_quote": "글로벌 브랜드 빌더 기업 더파운더즈가 운영하는 글로벌 뷰티 브랜드 아누아(Anua)가 ‘2026 올리브영 어워즈’에서 3관왕을 달성하며 제품 및 브랜드 경쟁력을 인정받았다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "PDRN",
+    "quote": "아누아는 주력 스킨케어 라인업인 ‘PDRN 라인’의 인기에 힘입어 ▲에센스/세럼 부문 ▲글로벌 뷰티 부문 ▲토너/미스트 부문에서 총 3개의 상을 받았다."
+   },
+   {
+    "name": "히알루론산",
+    "quote": "먼저 ‘아누아 PDRN 히알루론산 캡슐 100 세럼’은 에센스/세럼 부문 2위와 글로벌 뷰티 부문을 동시에 수상했다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-5",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-30T21:34:45+00:00",
+ "had_body": true
+}

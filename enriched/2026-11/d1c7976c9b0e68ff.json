@@ -1,0 +1,71 @@
+{
+ "doc_id": "d1c7976c9b0e68ff",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.getnews.co.kr/news/articleView.html?idxno=888938",
+ "title": "[오늘의 신상품] 헤라, 누드 립 밤 리뉴얼 출시 外 LG생활건강·하이트진...",
+ "summary": "스틱 신제품 '플라셀 나이트 콜라겐'을 출시 했다고 30일 밝혔다. 생활정원에 따르면 플라셀 나이트 콜라겐은 하루 마지막 일과에 섭취하는 이너 뷰티 제품으로, 1포에 저분자 어린연어콜라겐펩타이드 3000mg을...",
+ "published_at": "2026-11-30T15:52:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "뷰티 신제품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "other",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "헤라",
+   "생활정원"
+  ],
+  "companies": [
+   "LG생활건강"
+  ],
+  "keywords": [
+   "이너 뷰티",
+   "먹는 콜라겐",
+   "립밤 리뉴얼"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "누드 립 밤",
+    "brand": "헤라",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "[오늘의 신상품] 헤라, 누드 립 밤 리뉴얼 출시 外",
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "플라셀 나이트 콜라겐",
+    "brand": "생활정원",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "스틱 신제품 '플라셀 나이트 콜라겐'을 출시 했다고 30일 밝혔다.",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "생활정원이 밤에 섭취하는 콜라겐 스틱 신제품을 출시했다.",
+  "key_fact_quote": "스틱 신제품 '플라셀 나이트 콜라겐'을 출시 했다고 30일 밝혔다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "어린연어콜라겐펩타이드",
+    "quote": "생활정원에 따르면 플라셀 나이트 콜라겐은 하루 마지막 일과에 섭취하는 이너 뷰티 제품으로, 1포에 저분자 어린연어콜라겐펩타이드 3000mg을..."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-30T21:34:45+00:00",
+ "had_body": false
+}

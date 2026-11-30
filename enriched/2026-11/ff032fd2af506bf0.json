@@ -1,0 +1,58 @@
+{
+ "doc_id": "ff032fd2af506bf0",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100611",
+ "title": "연구원, ‘2026 피부특성 정보은행 사업 결과 세미나’ 성료",
+ "summary": "(재)대한화장품산업연구원(원장 조신행, 이하 ‘연구원’)은 지난 11월 20일(금) 서울 강남구 스페이스쉐어 강남센터 주피터홀에서 '2026 피부특성 정보은행 사업 결과 세미나'를 국내 화장품 기업 및 연구소 관계자 등 산업계 관계자 80여 명이 참석한 가운데 성황리에 마쳤다고 밝혔다.이번 세미나는 올해 사업 결과를 공유하고 국내외 피부특성 데이터의 산업적 활용 가능성을 확대하기 위해 마련됐다. 2026년 대상국 필리핀 소비자의 피부특성과 화장품 이용행태, 브라질 뷰티 시장 조사 결과, 생성형 AI 활용 방안, 피부특",
+ "published_at": "2026-11-30T08:42:32+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "event",
+  "countries": [
+   "KR",
+   "PH",
+   "BR"
+  ],
+  "brands": [],
+  "companies": [
+   "대한화장품산업연구원",
+   "더마프로",
+   "피앰아이"
+  ],
+  "keywords": [
+   "피부특성 데이터",
+   "광채 피부",
+   "데일리 선케어",
+   "톤업",
+   "베이스 메이크업 쉐이드"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "대한화장품산업연구원이 피부특성 정보은행 사업 결과 세미나를 열고 필리핀과 브라질 소비자 조사 결과를 공유했다.",
+  "key_fact_quote": "이번 세미나는 올해 사업 결과를 공유하고 국내외 피부특성 데이터의 산업적 활용 가능성을 확대하기 위해 마련됐다.",
+  "events": [
+   {
+    "name": "2026 피부특성 정보은행 사업 결과 세미나",
+    "start_date": "2026-11-20",
+    "end_date": null,
+    "place": "서울 강남구 스페이스쉐어 강남센터 주피터홀",
+    "quote": "(재)대한화장품산업연구원(원장 조신행, 이하 ‘연구원’)은 지난 11월 20일(금) 서울 강남구 스페이스쉐어 강남센터 주피터홀에서 '2026 피부특성 정보은행 사업 결과 세미나'를 국내 화장품 기업 및 연구소 관계자 등 산업계 관계자 80여 명이 참석한 가운데 성황리에 마쳤다고 밝혔다."
+   }
+  ],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-30T21:34:45+00:00",
+ "had_body": true
+}

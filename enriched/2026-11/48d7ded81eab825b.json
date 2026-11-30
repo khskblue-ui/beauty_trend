@@ -1,0 +1,53 @@
+{
+ "doc_id": "48d7ded81eab825b",
+ "source": "thebk",
+ "source_name": "뷰티경제",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.thebk.co.kr/news/articleView.html?idxno=313143",
+ "title": "식약처, 화장품 함량 표시기준… ppm·ppb에 % 병기 권장",
+ "summary": "화장품을 선택할 때 소비자들이 가장 먼저 살펴보는 요소는 성분이다. 최근에는 단순히 어떤 성분이 함유됐는지를 넘어 해당 성분이 얼마나 들어 있는지에 대한 관심도 높아지고 있다.실제로 많은 소비자들은 성분과 함량을 제품 구매의 주요 판단 기준으로 삼고 있다. 예를 들어 미백 기능성 화장품을 고를 때 단순히 ‘나이아신아마이드 함유’라는 표현보다 ‘나이아신아마이드 5% 함유’와 같은 구체적인 함량 정보를 더욱 신뢰하는 경향이 있다. 동일한 성분이라도 함유량에 따라 기대 효과를 가늠할 수 있기 때문이다.이 같은 소비자 인식을 반영하듯 식품",
+ "published_at": "2026-11-30T14:48:43+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "regulation",
+  "event_type": "regulation",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "식품의약품안전처"
+  ],
+  "keywords": [
+   "함량 표시",
+   "화장품 표시·광고",
+   "금지표현"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "식약처가 화장품 원료 함량·농도 표시 기준을 개선한 표시·광고 관리 지침 개정안을 공개했다.",
+  "key_fact_quote": "식품의약품안전처가 화장품 원료의 함량·농도 표시 기준을 개선하는 내용의 화장품 표시·광고 관리 지침 개정안을 공개했다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "나이아신아마이드",
+    "quote": "예를 들어 미백 기능성 화장품을 고를 때 단순히 ‘나이아신아마이드 함유’라는 표현보다 ‘나이아신아마이드 5% 함유’와 같은 구체적인 함량 정보를 더욱 신뢰하는 경향이 있다."
+   },
+   {
+    "name": "ECM",
+    "quote": "▲인체 유래 특정성분 관련 표현(ECM 등)을 금지표현으로 추가했다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-30T21:34:45+00:00",
+ "had_body": true
+}

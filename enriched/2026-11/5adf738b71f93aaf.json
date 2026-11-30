@@ -1,0 +1,53 @@
+{
+ "doc_id": "5adf738b71f93aaf",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://biz.heraldcorp.com/article/10954066?ref=naver",
+ "title": "“유럽에서 먼저 통한 K- 뷰티 ” 이너타이드 앰플, 홈쇼핑 첫방서 ‘안착...",
+ "summary": "이너타이드는 지난 29일 신제품 ‘엑소 텐션 부스팅 앰플’의 론칭 생방송에서 브랜드 최고가 앰플을 합리적 가격에 8개 구성으로 선보였다. 22년차 베테랑 쇼호스트 심스라가 프리랜서 선언 후 처음 진행한 이번...",
+ "published_at": "2026-11-30T14:32:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "뷰티 브랜드 론칭",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "이너타이드"
+  ],
+  "companies": [],
+  "keywords": [
+   "앰플",
+   "홈쇼핑 론칭"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "엑소 텐션 부스팅 앰플",
+    "brand": "이너타이드",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "이너타이드는 지난 29일 신제품 ‘엑소 텐션 부스팅 앰플’의 론칭 생방송에서 브랜드 최고가 앰플을 합리적 가격에 8개 구성으로 선보였다.",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "이너타이드가 신제품 앰플을 홈쇼핑 론칭 방송에서 선보였다.",
+  "key_fact_quote": "이너타이드는 지난 29일 신제품 ‘엑소 텐션 부스팅 앰플’의 론칭 생방송에서 브랜드 최고가 앰플을 합리적 가격에 8개 구성으로 선보였다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-30T21:34:45+00:00",
+ "had_body": false
+}

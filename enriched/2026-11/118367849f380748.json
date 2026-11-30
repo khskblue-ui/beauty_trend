@@ -1,0 +1,47 @@
+{
+ "doc_id": "118367849f380748",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.newsdream.kr/news/articleView.html?idxno=123297",
+ "title": "아모레퍼시픽 헤라, 4세대 '누드 립 밤' 리뉴얼 출시",
+ "summary": "아모레퍼시픽의 뷰티 브랜드 헤라(HERA)가 기존 스테디셀러인 '누드 립 밤(NUDE LIP BALM)'을 4세대 제품으로... 밤'을 출시 한다고 30일 밝혔다. 신제품 에는 스쿠알란 7%와 세라마이드, 펩타이드 성분을 배합해 입술 보습과 볼륨...",
+ "published_at": "2026-11-30T13:46:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "뷰티 신제품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "makeup",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "헤라"
+  ],
+  "companies": [
+   "아모레퍼시픽"
+  ],
+  "keywords": [
+   "립 밤",
+   "리뉴얼 출시",
+   "색상 지속력"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "events": [],
+  "ingredients": [],
+  "key_fact": null,
+  "key_fact_quote": null,
+  "dropped": []
+ },
+ "model": null,
+ "prompt_version": "enrich-v3",
+ "copied_from": "4015e339ac07be9f",
+ "enriched_at": "2026-11-30T21:34:45+00:00",
+ "had_body": false
+}

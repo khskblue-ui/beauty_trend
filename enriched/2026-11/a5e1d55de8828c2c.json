@@ -1,0 +1,42 @@
+{
+ "doc_id": "a5e1d55de8828c2c",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.newsian.co.kr/news/articleView.html?idxno=102273",
+ "title": "K뷰티 , 5000만달러 이상 수출 기업 31곳…올 1~10월 유럽 수출 74%↑",
+ "summary": "30일 한국무역협회 국제무역통상연구원 ' K - 뷰티 수출 지형 변화와 주요 시장별 진출 전략' 보고서에 따르면 2025년 K뷰티 수출 액의 30.2%는 2020년 이후 수출을 시작한 기업에서 나왔다. 세계 화장품 수입시장에서...",
+ "published_at": "2026-11-30T13:38:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "K뷰티 수출",
+   "유럽 시장",
+   "신규 수출 기업"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "K뷰티 수출액의 상당 부분이 최근 수출을 시작한 기업에서 나왔다.",
+  "key_fact_quote": "30일 한국무역협회 국제무역통상연구원 ' K - 뷰티 수출 지형 변화와 주요 시장별 진출 전략' 보고서에 따르면 2025년 K뷰티 수출 액의 30.2%는 2020년 이후 수출을 시작한 기업에서 나왔다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-5",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-30T21:34:45+00:00",
+ "had_body": false
+}

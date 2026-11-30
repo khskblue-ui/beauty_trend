@@ -1,0 +1,74 @@
+{
+ "doc_id": "d8344f1bdd9ab98e",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.bokuennews.com/news/article.html?no=287980",
+ "title": "마녀공장, 12월 올영세일 참여… 신제품 으로 연말 뷰티 시장 공략",
+ "summary": "연말 뷰티 시장 공략에 나선다고 30일 밝혔다. 이번 올영세일에서는 올해 출시 한 주요 신제품 을 연말 할인가로 선보인다. '아줄렌 히알루로닉 2X 수딩 젤리 클렌저', '아줄렌 히알루로닉 2X 세럼 오일 클렌저'를 비롯해...",
+ "published_at": "2026-11-30T14:36:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "뷰티 신제품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "마녀공장"
+  ],
+  "companies": [
+   "마녀공장"
+  ],
+  "keywords": [
+   "연말 할인",
+   "클렌저",
+   "올영세일"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "아줄렌 히알루로닉 2X 수딩 젤리 클렌저",
+    "brand": "마녀공장",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "아줄렌 히알루로닉 2X 세럼 오일 클렌저",
+    "brand": "마녀공장",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "마녀공장이 12월 올영세일에서 올해 출시한 신제품을 연말 할인가로 선보인다.",
+  "key_fact_quote": "이번 올영세일에서는 올해 출시 한 주요 신제품 을 연말 할인가로 선보인다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "아줄렌",
+    "quote": "'아줄렌 히알루로닉 2X 수딩 젤리 클렌저', '아줄렌 히알루로닉 2X 세럼 오일 클렌저'를 비롯해"
+   },
+   {
+    "name": "히알루로닉",
+    "quote": "'아줄렌 히알루로닉 2X 수딩 젤리 클렌저', '아줄렌 히알루로닉 2X 세럼 오일 클렌저'를 비롯해"
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-30T21:34:45+00:00",
+ "had_body": false
+}

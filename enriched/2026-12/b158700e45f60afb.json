@@ -1,0 +1,47 @@
+{
+ "doc_id": "b158700e45f60afb",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.newsis.com/view/NISX20261130_0003889428",
+ "title": "롯데백화점 기획하고 콜마가 만들었다…프리미엄 뷰티 PB '엘트리넬'",
+ "summary": "롯데백화점이 화장품 자체 브랜드 개발에 나섰다. 백화점의 상품 기획 역량과 고객 구매 데이터를... 내년부터는 다양한 스킨케어 상품을 순차적으로 개발· 출시 하며 자체 뷰티 브랜드 경쟁력을 강화할 계획이다....",
+ "published_at": "2026-12-01T06:02:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "엘트리넬"
+  ],
+  "companies": [
+   "롯데백화점",
+   "콜마"
+  ],
+  "keywords": [
+   "자체 브랜드",
+   "프리미엄 뷰티",
+   "스킨케어"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "롯데백화점이 화장품 자체 브랜드 개발에 나섰다.",
+  "key_fact_quote": "롯데백화점이 화장품 자체 브랜드 개발에 나섰다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-30T21:34:45+00:00",
+ "had_body": false
+}

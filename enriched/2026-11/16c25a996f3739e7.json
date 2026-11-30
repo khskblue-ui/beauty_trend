@@ -1,0 +1,65 @@
+{
+ "doc_id": "16c25a996f3739e7",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100647",
+ "title": "에스트라, 한·싱가포르 피부과학 워크숍서 피부장벽·노화 연구 발표",
+ "summary": "아모레퍼시픽의 정통 더마 브랜드 에스트라(AESTURA)가 지난 20일 싱가포르 원 패러 호텔(One Farrer Hotel)에서 열린 ‘2026 한국-싱가포르 피부과학 워크숍(Korea-Singapore Skin Workshop 2026’)에 참가해 피부장벽과 피부 노화에 대한 연구 방향을 발표했다.이번 워크숍은 싱가포르 피부연구학회(SRSS), 대한피부연구학회(KSID), 싱가포르 과학기술연구청 피부연구소(A*STAR Skin Research Labs) 등이 참여하는 국제 피부과학 학술행사다. 올해는 한국과 싱가포르, 일본 등",
+ "published_at": "2026-11-30T11:13:29+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "event",
+  "countries": [
+   "KR",
+   "SG"
+  ],
+  "brands": [
+   "에스트라"
+  ],
+  "companies": [
+   "아모레퍼시픽"
+  ],
+  "keywords": [
+   "피부장벽",
+   "피부 노화",
+   "염증성 노화",
+   "더마 화장품"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "에스트라가 한국 싱가포르 피부과학 워크숍에서 피부장벽 유지 전략을 발표했다.",
+  "key_fact_quote": "아모레퍼시픽의 정통 더마 브랜드 에스트라(AESTURA)가 지난 20일 싱가포르 원 패러 호텔(One Farrer Hotel)에서 열린 ‘2026 한국-싱가포르 피부과학 워크숍(Korea-Singapore Skin Workshop 2026’)에 참가해 피부장벽과 피부 노화에 대한 연구 방향을 발표했다.",
+  "events": [
+   {
+    "name": "2026 한국-싱가포르 피부과학 워크숍",
+    "start_date": "2026-11-20",
+    "end_date": null,
+    "place": "싱가포르 원 패러 호텔",
+    "quote": "아모레퍼시픽의 정통 더마 브랜드 에스트라(AESTURA)가 지난 20일 싱가포르 원 패러 호텔(One Farrer Hotel)에서 열린 ‘2026 한국-싱가포르 피부과학 워크숍(Korea-Singapore Skin Workshop 2026’)에 참가해 피부장벽과 피부 노화에 대한 연구 방향을 발표했다."
+   }
+  ],
+  "ingredients": [
+   {
+    "name": "에피카테친",
+    "quote": "이어 녹차 유래 에피카테친(Epicatechin) 연구 결과를 바탕으로 피부장벽 지표 회복과 환경적 스트레스에 대한 표피 대응력 개선 가능성을 제시하며 장기적인 피부장벽 유지의 중요성을 강조했다."
+   },
+   {
+    "name": "녹차",
+    "quote": "이어 녹차 유래 에피카테친(Epicatechin) 연구 결과를 바탕으로 피부장벽 지표 회복과 환경적 스트레스에 대한 표피 대응력 개선 가능성을 제시하며 장기적인 피부장벽 유지의 중요성을 강조했다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-5",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-30T21:34:45+00:00",
+ "had_body": true
+}

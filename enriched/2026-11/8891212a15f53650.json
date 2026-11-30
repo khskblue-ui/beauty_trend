@@ -1,0 +1,84 @@
+{
+ "doc_id": "8891212a15f53650",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100621",
+ "title": "AHC, ‘풀 너리싱 크림 홀리데이’ CJ온스타일 최초 공개",
+ "summary": "프로페셔널 클리닉 브랜드 AHC가 홀리데이 시즌을 맞아 고영양 크림 ‘풀 너리싱 크림(Full Nourishing Cream)’ 홀리데이 에디션을 출시해, 12월 1일 오전 8시 15분부터 진행되는 CJ온스타일 방송을 통해 최초로 선보인다고 밝혔다.신제품 ‘풀 너리싱 크림’은 풍부한 영양과 탄력 케어를 한 번에 제공해 집에서도 집중적인 나이트 케어를 경험할 수 있도록 개발한 고영양 크림이다.특히, AHC 아이크림에 적용된 인체동일배열 콜라겐과 동일한 성분 및 함량(1,000ppm)을 함유해 피부 탄력 관리에 도움을 준다. 여기에 피",
+ "published_at": "2026-11-30T09:08:44+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "product_launch",
+  "countries": [
+   "KR",
+   "IT"
+  ],
+  "brands": [
+   "AHC"
+  ],
+  "companies": [
+   "CJ온스타일"
+  ],
+  "keywords": [
+   "홀리데이 에디션",
+   "고영양 크림",
+   "PDRN",
+   "홈쇼핑 론칭"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "풀 너리싱 크림 홀리데이 에디션",
+    "brand": "AHC",
+    "launch_date": "2026-12-01",
+    "launch_status": "upcoming",
+    "launch_quote": "AHC는 ‘풀 너리싱 크림 홀리데이 에디션’을 12월 1일 CJ온스타일 방송을 통해 최초로 공개한다.",
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "풀 리프트 아이크림 포 페이스",
+    "brand": "AHC",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "AHC가 고영양 크림의 홀리데이 에디션을 홈쇼핑 방송으로 처음 선보인다.",
+  "key_fact_quote": "프로페셔널 클리닉 브랜드 AHC가 홀리데이 시즌을 맞아 고영양 크림 ‘풀 너리싱 크림(Full Nourishing Cream)’ 홀리데이 에디션을 출시해, 12월 1일 오전 8시 15분부터 진행되는 CJ온스타일 방송을 통해 최초로 선보인다고 밝혔다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "인체동일배열 콜라겐",
+    "quote": "특히, AHC 아이크림에 적용된 인체동일배열 콜라겐과 동일한 성분 및 함량(1,000ppm)을 함유해 피부 탄력 관리에 도움을 준다."
+   },
+   {
+    "name": "엔자임 콤플렉스",
+    "quote": "여기에 피부 턴오버와 리커버를 위한 엔자임 콤플렉스와 뉴로 펩타이드 4종을 결합하여 개발한 최적의 콤플렉스를 적용해 보다 집중적인 피부 케어를 돕는다."
+   },
+   {
+    "name": "뉴로 펩타이드",
+    "quote": "여기에 피부 턴오버와 리커버를 위한 엔자임 콤플렉스와 뉴로 펩타이드 4종을 결합하여 개발한 최적의 콤플렉스를 적용해 보다 집중적인 피부 케어를 돕는다."
+   },
+   {
+    "name": "캐비아 유래 나노 PDRN",
+    "quote": "또한 이탈리아산 프리미엄 등급 캐비아에서 추출한 캐비아 유래 나노 PDRN을 더해 피부 속부터 채워지는 풍부한 영양을 공급한다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-30T21:34:45+00:00",
+ "had_body": true
+}

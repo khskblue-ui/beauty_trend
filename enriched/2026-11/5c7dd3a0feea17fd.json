@@ -1,0 +1,45 @@
+{
+ "doc_id": "5c7dd3a0feea17fd",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.fnnews.com/news/202611301831137693",
+ "title": "미국인들 K뷰티 주식까지 산다",
+ "summary": "최근 미국에서 수입하는 한국 화장품 규모가 급증하면서 월가에서도 이른바 ' K - 뷰티 '로 불리는 한국 미용... 화장품을 수출 하는 국가가 됐다고 전했다. 미국 시장조사업체 닐슨IQ의 지난 5월 보고서에 따르면 한국...",
+ "published_at": "2026-11-30T18:32:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "US",
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "닐슨IQ"
+  ],
+  "keywords": [
+   "K-뷰티",
+   "화장품 수출",
+   "뷰티 투자"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "미국의 한국 화장품 수입이 급증하면서 월가에서도 K-뷰티 관련 투자가 늘고 있다.",
+  "key_fact_quote": "최근 미국에서 수입하는 한국 화장품 규모가 급증하면서 월가에서도 이른바 ' K - 뷰티 '로 불리는 한국 미용",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-30T21:34:45+00:00",
+ "had_body": false
+}

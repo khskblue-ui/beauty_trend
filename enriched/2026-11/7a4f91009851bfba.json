@@ -1,0 +1,56 @@
+{
+ "doc_id": "7a4f91009851bfba",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://sports.hankooki.com/news/articleView.html?idxno=6944430",
+ "title": "에이피알, 뷰티 디바이스 넘어 의료기기로…'메디큐브 맥스트리' 출시",
+ "summary": "ⓒ에이피알 에이피알이 첫 EBD 미용 의료기기 신제품 을 출시하며 메디컬 뷰티 시장에 본격 진출한다. 30일... 에이피알 관계자는 \" 화장품 과 뷰티 디바이스에 이어 미용 의료기기까지 사업 영역을 넓혀 글로벌 뷰티...",
+ "published_at": "2026-11-30T11:12:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "other",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "메디큐브"
+  ],
+  "companies": [
+   "에이피알"
+  ],
+  "keywords": [
+   "미용 의료기기",
+   "EBD",
+   "메디컬 뷰티"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "메디큐브 맥스트리",
+    "brand": "메디큐브",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "에이피알, 뷰티 디바이스 넘어 의료기기로…'메디큐브 맥스트리' 출시",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "에이피알이 첫 EBD 미용 의료기기를 출시하며 메디컬 뷰티 시장에 진출한다.",
+  "key_fact_quote": "에이피알이 첫 EBD 미용 의료기기 신제품 을 출시하며 메디컬 뷰티 시장에 본격 진출한다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-30T21:34:45+00:00",
+ "had_body": false
+}

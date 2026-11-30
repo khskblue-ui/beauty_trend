@@ -1,0 +1,77 @@
+{
+ "doc_id": "2862d6654f838f52",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100646",
+ "title": "LG생활건강 생활정원, “잠들기 전 생기 한 포” ‘플라셀 나이트 콜라겐’",
+ "summary": "LG생활건강의 프리미엄 건강식품 브랜드 ‘생활정원’이 밤 시간대 간편하게 마실 수 있는 액상 콜라겐 스틱 신제품 ‘플라셀 나이트 콜라겐’을 출시했다.플라셀 나이트 콜라겐은 샤워와 스킨케어, 스트레칭 등 하루를 마무리하는 시간에 자신을 돌보는 이너뷰티 루틴을 쉽고 맛있게 더할 수 있도록 기획한 제품이다.플라셀 나이트 콜라겐 1포에는 LG생활건강의 먹는 콜라겐 제품 중 최대 함량인 3,000mg의 저분자 어린연어콜라겐펩타이드를 담았다. 여기에 LG생활건강의 20년 연구로 완성한 독자 돈태반발효추출물 원료 ‘플라셀’도 함유하고 있다. 플",
+ "published_at": "2026-11-30T11:10:59+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "other",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "생활정원"
+  ],
+  "companies": [
+   "LG생활건강"
+  ],
+  "keywords": [
+   "이너뷰티",
+   "액상 콜라겐 스틱",
+   "먹는 콜라겐"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "플라셀 나이트 콜라겐",
+    "brand": "생활정원",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "LG생활건강의 프리미엄 건강식품 브랜드 ‘생활정원’이 밤 시간대 간편하게 마실 수 있는 액상 콜라겐 스틱 신제품 ‘플라셀 나이트 콜라겐’을 출시했다.",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "LG생활건강 생활정원이 자체 원료를 담은 액상 콜라겐 스틱을 출시했다.",
+  "key_fact_quote": "LG생활건강의 프리미엄 건강식품 브랜드 ‘생활정원’이 밤 시간대 간편하게 마실 수 있는 액상 콜라겐 스틱 신제품 ‘플라셀 나이트 콜라겐’을 출시했다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "어린연어콜라겐펩타이드",
+    "quote": "플라셀 나이트 콜라겐 1포에는 LG생활건강의 먹는 콜라겐 제품 중 최대 함량인 3,000mg의 저분자 어린연어콜라겐펩타이드를 담았다."
+   },
+   {
+    "name": "돈태반발효추출물",
+    "quote": "여기에 LG생활건강의 20년 연구로 완성한 독자 돈태반발효추출물 원료 ‘플라셀’도 함유하고 있다."
+   },
+   {
+    "name": "플라셀",
+    "quote": "여기에 LG생활건강의 20년 연구로 완성한 독자 돈태반발효추출물 원료 ‘플라셀’도 함유하고 있다."
+   },
+   {
+    "name": "유리 아미노산",
+    "quote": "플라셀은 필수 아미노산을 포함한 유리 아미노산 18종을 함유하며, 6건의 특허와 국제학술지 ‘뉴트리언츠(Nutrients)’ 등 SCI급 논문 게재로 기술력과 효능을 입증했다."
+   },
+   {
+    "name": "타트체리농축액",
+    "quote": "콜라겐 특유의 비린 맛에 부담을 느끼는 고객을 고려해 새콤달콤한 ‘타트체리농축액’을 더하고, 물 없이 바로 섭취할 수 있는 액상 스틱 형태로 설계해 하루 1포씩 간편하게 즐길 수 있다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-5",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-30T21:34:45+00:00",
+ "had_body": true
+}

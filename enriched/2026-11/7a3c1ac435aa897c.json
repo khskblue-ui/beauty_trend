@@ -1,0 +1,69 @@
+{
+ "doc_id": "7a3c1ac435aa897c",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://hbnpress.com/news/view/1065572487989735",
+ "title": "헤라, '누드 립 밤' 리뉴얼...보습 기능 강화·8가지 컬러 구성",
+ "summary": "뷰티 브랜드 헤라가 보습 기능과 컬러 지속력을 강화한 4세대 ‘누드 립 밤(NUDE LIP BALM)’을 출시 한다고 30일... [사진=아모레퍼시픽] 신제품 은 스쿠알란 7%와 세라마이드, 펩타이드 등을 함유해 입술 보습과 수분 볼륨...",
+ "published_at": "2026-11-30T09:26:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "뷰티 신제품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "makeup",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "헤라"
+  ],
+  "companies": [
+   "아모레퍼시픽"
+  ],
+  "keywords": [
+   "립 밤",
+   "입술 보습",
+   "컬러 지속력"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "누드 립 밤",
+    "brand": "헤라",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "뷰티 브랜드 헤라가 보습 기능과 컬러 지속력을 강화한 4세대 ‘누드 립 밤(NUDE LIP BALM)’을 출시 한다고 30일",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "헤라가 보습 기능과 컬러 지속력을 강화한 누드 립 밤을 리뉴얼해 출시했다.",
+  "key_fact_quote": "뷰티 브랜드 헤라가 보습 기능과 컬러 지속력을 강화한 4세대 ‘누드 립 밤(NUDE LIP BALM)’을 출시 한다고 30일",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "스쿠알란",
+    "quote": "[사진=아모레퍼시픽] 신제품 은 스쿠알란 7%와 세라마이드, 펩타이드 등을 함유해 입술 보습과 수분 볼륨"
+   },
+   {
+    "name": "세라마이드",
+    "quote": "[사진=아모레퍼시픽] 신제품 은 스쿠알란 7%와 세라마이드, 펩타이드 등을 함유해 입술 보습과 수분 볼륨"
+   },
+   {
+    "name": "펩타이드",
+    "quote": "[사진=아모레퍼시픽] 신제품 은 스쿠알란 7%와 세라마이드, 펩타이드 등을 함유해 입술 보습과 수분 볼륨"
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-30T21:34:45+00:00",
+ "had_body": false
+}

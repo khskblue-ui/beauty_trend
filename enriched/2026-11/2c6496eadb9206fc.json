@@ -1,0 +1,80 @@
+{
+ "doc_id": "2c6496eadb9206fc",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100623",
+ "title": "에스쁘아, ‘더마 커버 블레미쉬 밤’ 올영 어워즈 한정 출시",
+ "summary": "메이크업 전문 브랜드 에스쁘아가 베스트셀러 ‘더마 커버 블레미쉬 밤’의 ‘2026 올리브영 어워즈 MD’s Pick’ 수상을 기념해 스페셜 구성의 ‘더마 커버 블레미쉬 밤 어워즈 한정 기획’을 출시한다.‘더마 커버 블레미쉬 밤’은 ‘커버도, 케어도 전문가급으로 설계된 전문 케어 비비’를 콘셉트로 선보인 에스쁘아의 대표 더마 비비크림이다. 86.9%의 스킨케어링 성분과 판테놀 고함량 5% 를 함유해 민감성 피부는 물론 전문 피부 관리 후 자극 받아 예민해진 피부도 편안하게 사용할 수 있으며, SPF50+ PA++++의 강력한 자외선",
+ "published_at": "2026-11-30T09:12:49+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "makeup",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "에스쁘아"
+  ],
+  "companies": [
+   "올리브영"
+  ],
+  "keywords": [
+   "더마 비비크림",
+   "한정 기획",
+   "베이스 메이크업",
+   "올리브영 어워즈"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "더마 커버 블레미쉬 밤 어워즈 한정 기획",
+    "brand": "에스쁘아",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "메이크업 전문 브랜드 에스쁘아가 베스트셀러 ‘더마 커버 블레미쉬 밤’의 ‘2026 올리브영 어워즈 MD’s Pick’ 수상을 기념해 스페셜 구성의 ‘더마 커버 블레미쉬 밤 어워즈 한정 기획’을 출시한다.",
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "더마 커버 블레미쉬 밤",
+    "brand": "에스쁘아",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "이지 블렌딩 컨실러",
+    "brand": "에스쁘아",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "에스쁘아가 올리브영 어워즈 수상을 기념해 더마 커버 블레미쉬 밤 한정 기획을 출시한다.",
+  "key_fact_quote": "메이크업 전문 브랜드 에스쁘아가 베스트셀러 ‘더마 커버 블레미쉬 밤’의 ‘2026 올리브영 어워즈 MD’s Pick’ 수상을 기념해 스페셜 구성의 ‘더마 커버 블레미쉬 밤 어워즈 한정 기획’을 출시한다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "판테놀",
+    "quote": "86.9%의 스킨케어링 성분과 판테놀 고함량 5% 를 함유해 민감성 피부는 물론 전문 피부 관리 후 자극 받아 예민해진 피부도 편안하게 사용할 수 있으며, SPF50+ PA++++의 강력한 자외선 차단 기능까지 갖췄다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-30T21:34:45+00:00",
+ "had_body": true
+}

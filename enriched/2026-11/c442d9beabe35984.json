@@ -1,0 +1,67 @@
+{
+ "doc_id": "c442d9beabe35984",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100636",
+ "title": "코스맥스, 압타머·리포좀 결합 신규 전달체 '압타좀' 기술 개발 나서",
+ "summary": "글로벌 화장품 ODM(연구·개발·생산) 기업 코스맥스는 압타머(Aptamer)와 리포좀(Liposome)을 결합한 신규 화장품 성분 전달체 '압타좀(Aptasome)' 개발에 나선다고 30일 밝혔다.압타머는 특정 물질에만 선택적으로 결합하는 짧은 단일가닥 핵산이다. 리포좀은 인지질 막으로 이뤄진 미세 캡슐로, 화장품 성분을 담아 피부에 전달하는 데 쓰인다. 압타좀은 이 두 기술을 결합한 전달체다. 코스맥스는 기존 리포좀 기술에 압타머의 결합 특성을 더해 피부 고민별 맞춤형 화장품 소재와 제형을 개발하는 데 활용할 계획",
+ "published_at": "2026-11-30T09:48:55+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "ingredient",
+  "event_type": "ingredient",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "코스맥스",
+   "츌립앤사이언스",
+   "유니원팜젠"
+  ],
+  "keywords": [
+   "성분 전달체",
+   "바이오 화장품 소재",
+   "피부 톤 관리"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "코스맥스가 압타머와 리포좀을 결합한 신규 성분 전달체 압타좀 개발에 나선다.",
+  "key_fact_quote": "글로벌 화장품 ODM(연구·개발·생산) 기업 코스맥스는 압타머(Aptamer)와 리포좀(Liposome)을 결합한 신규 화장품 성분 전달체 '압타좀(Aptasome)' 개발에 나선다고 30일 밝혔다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "압타머",
+    "quote": "글로벌 화장품 ODM(연구·개발·생산) 기업 코스맥스는 압타머(Aptamer)와 리포좀(Liposome)을 결합한 신규 화장품 성분 전달체 '압타좀(Aptasome)' 개발에 나선다고 30일 밝혔다."
+   },
+   {
+    "name": "리포좀",
+    "quote": "글로벌 화장품 ODM(연구·개발·생산) 기업 코스맥스는 압타머(Aptamer)와 리포좀(Liposome)을 결합한 신규 화장품 성분 전달체 '압타좀(Aptasome)' 개발에 나선다고 30일 밝혔다."
+   },
+   {
+    "name": "압타좀",
+    "quote": "글로벌 화장품 ODM(연구·개발·생산) 기업 코스맥스는 압타머(Aptamer)와 리포좀(Liposome)을 결합한 신규 화장품 성분 전달체 '압타좀(Aptasome)' 개발에 나선다고 30일 밝혔다."
+   },
+   {
+    "name": "인지질",
+    "quote": "리포좀은 인지질 막으로 이뤄진 미세 캡슐로, 화장품 성분을 담아 피부에 전달하는 데 쓰인다."
+   },
+   {
+    "name": "PDRN",
+    "quote": "코스맥스 관계자는 \"최근 PDRN 등 바이오 기술 기반 화장품 소재에 대한 글로벌 시장의 관심이 높아지고 있다”며"
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-30T21:34:45+00:00",
+ "had_body": true
+}

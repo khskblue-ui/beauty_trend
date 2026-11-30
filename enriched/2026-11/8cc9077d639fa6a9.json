@@ -1,0 +1,55 @@
+{
+ "doc_id": "8cc9077d639fa6a9",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.news1.kr/industry/distribution/6370070",
+ "title": "'1분에 1개 판매' 라부르켓, 립밤 신제품 출시",
+ "summary": "최근 뷰티 업계에서는 입술과 볼에 같은 제품을 발라 손쉬우면서도 색조가 자연스럽게 연결되는 '원 톤 메이크업' 트렌드가 확산되고 있다. 신제품 은 비타민 E를 함유한 오트 오일과 피부와 유사한 구조의 세라마이드를...",
+ "published_at": "2026-11-30T10:00:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "뷰티 신제품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "makeup",
+  "event_type": "product_launch",
+  "countries": [],
+  "brands": [
+   "라부르켓"
+  ],
+  "companies": [],
+  "keywords": [
+   "원 톤 메이크업",
+   "립 앤 치크",
+   "컬러 립밤"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "라부르켓이 입술과 볼에 함께 바르는 립밤 신제품을 출시했다.",
+  "key_fact_quote": "'1분에 1개 판매' 라부르켓, 립밤 신제품 출시",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "비타민 E",
+    "quote": "신제품 은 비타민 E를 함유한 오트 오일과 피부와 유사한 구조의 세라마이드를"
+   },
+   {
+    "name": "오트 오일",
+    "quote": "신제품 은 비타민 E를 함유한 오트 오일과 피부와 유사한 구조의 세라마이드를"
+   },
+   {
+    "name": "세라마이드",
+    "quote": "신제품 은 비타민 E를 함유한 오트 오일과 피부와 유사한 구조의 세라마이드를"
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-30T21:34:45+00:00",
+ "had_body": false
+}

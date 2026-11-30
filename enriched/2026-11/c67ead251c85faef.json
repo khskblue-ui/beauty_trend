@@ -1,0 +1,60 @@
+{
+ "doc_id": "c67ead251c85faef",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100641",
+ "title": "CJ올리브영, ‘2026 올리브영 어워즈’ 공개∙∙∙12월 올영세일 실시",
+ "summary": "올리브영이 한 해의 뷰티·웰니스 트렌드를 총결산하고 풍성한 연말 쇼핑 혜택을 선보인다.CJ올리브영(이하 올리브영)이 ‘2026 올리브영 어워즈(이하 어워즈)’를 발표하고, 올해 마지막 ‘올영세일’을 시작으로 12월 한 달간 어워즈와 연계한 다양한 프로모션을 전개한다고 29일 밝혔다.올리브영 어워즈는 고객 구매 데이터를 기반으로 한 해 동안 가장 사랑받은 상품을 선정해 발표한다. 올해로 12회를 맞은 어워즈는 카테고리별 소비 흐름을 짚고 K뷰티·웰니스의 성장을 이끈 브랜드와 상품을 조명하며 업계의 대표적인 트렌드 지표로 자리 잡았다.",
+ "published_at": "2026-11-30T11:04:34+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "event",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "CJ올리브영"
+  ],
+  "keywords": [
+   "웰니스",
+   "K뷰티",
+   "팝업스토어",
+   "연말 프로모션"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "올리브영이 고객 구매 데이터로 올해의 인기 상품을 뽑은 어워즈를 발표하고 연계 프로모션을 연다.",
+  "key_fact_quote": "CJ올리브영(이하 올리브영)이 ‘2026 올리브영 어워즈(이하 어워즈)’를 발표하고, 올해 마지막 ‘올영세일’을 시작으로 12월 한 달간 어워즈와 연계한 다양한 프로모션을 전개한다고 29일 밝혔다.",
+  "events": [
+   {
+    "name": "트렌드파운틴",
+    "start_date": "2026-12-06",
+    "end_date": "2026-12-28",
+    "place": "올리브영N 성수 1층",
+    "quote": "올리브영N 성수 1층의 트렌드파운틴에서는 12월 6일부터 28일까지, 팝업 전용 공간 트렌드팟에서는 12월 1일부터 27일까지 카테고리별 수상 상품을 만나볼 수 있다."
+   },
+   {
+    "name": "트렌드팟",
+    "start_date": "2026-12-01",
+    "end_date": "2026-12-27",
+    "place": "올리브영N 성수",
+    "quote": "올리브영N 성수 1층의 트렌드파운틴에서는 12월 6일부터 28일까지, 팝업 전용 공간 트렌드팟에서는 12월 1일부터 27일까지 카테고리별 수상 상품을 만나볼 수 있다."
+   }
+  ],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-30T21:34:45+00:00",
+ "had_body": true
+}

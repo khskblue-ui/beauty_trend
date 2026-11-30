@@ -1,0 +1,102 @@
+{
+ "doc_id": "3d29c630aa64e3b0",
+ "source": "cosmorning",
+ "source_name": "코스모닝",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.cosmorning.com/news/article.html?no=54076",
+ "title": "어댑트, 中 티몰 광군절 찢었다",
+ "summary": "어댑트(대표 박정하)가 중국 광군절에서 세자릿수 매출 증가율을 기록했다. 광군절은 티몰이 10월 20일부터 11월 13일까지 진행한 대규모 할인 행사다. 이번 행사에는 어댑트 풀리(FULLY), 오브제(OBgE), 에이페(epais) 등 3개 브랜드가 참여했다. 이들 브랜드의 매출은 행사 직전 같은 기간보다 4…",
+ "published_at": "2026-11-30T18:38:19+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "market_trend",
+  "countries": [
+   "CN",
+   "KR"
+  ],
+  "brands": [
+   "풀리",
+   "오브제",
+   "에이페"
+  ],
+  "companies": [
+   "어댑트",
+   "티몰"
+  ],
+  "keywords": [
+   "광군절",
+   "중국 이커머스",
+   "두피 케어",
+   "라이브 커머스"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "그린토마토",
+    "brand": "풀리",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "레드토마토 팩",
+    "brand": "풀리",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "포어 펩타이드 피지 멜팅 크림 투 오일",
+    "brand": "풀리",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "내추럴 커버 파운데이션 PRO",
+    "brand": "오브제",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "스칼프 부스팅 앰플",
+    "brand": "에이페",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "어댑트의 브랜드들이 중국 티몰 광군절 행사에서 큰 폭의 매출 증가를 기록했다.",
+  "key_fact_quote": "어댑트(대표 박정하)가 중국 광군절에서 세자릿수 매출 증가율을 기록했다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "펩타이드",
+    "quote": "이번 광군절에선 ‘포어 펩타이드 피지 멜팅 크림 투 오일’이 눈에 띄는 성과를 거뒀다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-30T21:34:45+00:00",
+ "had_body": true
+}

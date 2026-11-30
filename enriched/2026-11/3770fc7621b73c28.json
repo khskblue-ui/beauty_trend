@@ -1,0 +1,52 @@
+{
+ "doc_id": "3770fc7621b73c28",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.newsmap.co.kr/news/articleView.html?idxno=6013",
+ "title": "1분에 1개 팔리는 '딱풀 립밤'의 진화… 라부르켓, 컬러 입혔다",
+ "summary": "전 세계에서 1분에 1개씩 판매되는 라부르켓의 대표 립밤이 색조 화장품 으로 진화했다. 기존 제품의... 이번 신제품 은 글로벌 시장에서 인기를 얻고 있는 시그니처 립밤의 경쟁력을 메이크업 영역으로 확장한...",
+ "published_at": "2026-11-30T16:36:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "makeup",
+  "event_type": "product_launch",
+  "countries": [],
+  "brands": [
+   "라부르켓"
+  ],
+  "companies": [],
+  "keywords": [
+   "컬러 립밤",
+   "립 케어",
+   "색조 확장"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "딱풀 립밤",
+    "brand": "라부르켓",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "라부르켓이 대표 립밤에 컬러를 더해 색조 화장품으로 확장했다.",
+  "key_fact_quote": "전 세계에서 1분에 1개씩 판매되는 라부르켓의 대표 립밤이 색조 화장품 으로 진화했다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-30T21:34:45+00:00",
+ "had_body": false
+}

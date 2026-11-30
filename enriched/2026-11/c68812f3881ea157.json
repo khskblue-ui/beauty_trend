@@ -1,0 +1,57 @@
+{
+ "doc_id": "c68812f3881ea157",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.srtimes.kr/news/articleView.html?idxno=218971",
+ "title": "아모레, 헤라 '누드 립 밤' 리뉴얼·에스트라 '최신 노화 연구' 공유",
+ "summary": "헤라, 컬러 지속력·수분 볼륨 강화 4세대 '누드 립 밤' 선보여 아모레퍼시픽이 주요 K- 뷰티 브랜드 헤라·에스트라를 앞세워 각각 신제품 출시 와 피부장벽·노화 연구 발표 등을 통해 브랜드 경쟁력·전문성을...",
+ "published_at": "2026-11-30T10:06:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "뷰티 신제품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "makeup",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "헤라",
+   "에스트라"
+  ],
+  "companies": [
+   "아모레퍼시픽"
+  ],
+  "keywords": [
+   "립 밤",
+   "피부장벽 연구",
+   "노화 연구"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "누드 립 밤",
+    "brand": "헤라",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "헤라, 컬러 지속력·수분 볼륨 강화 4세대 '누드 립 밤' 선보여",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "아모레퍼시픽이 헤라 누드 립 밤을 리뉴얼해 선보이고 에스트라의 노화 연구를 공유했다.",
+  "key_fact_quote": "헤라, 컬러 지속력·수분 볼륨 강화 4세대 '누드 립 밤' 선보여",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-30T21:34:45+00:00",
+ "had_body": false
+}

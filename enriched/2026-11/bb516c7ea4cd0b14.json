@@ -1,0 +1,97 @@
+{
+ "doc_id": "bb516c7ea4cd0b14",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100624",
+ "title": "AGE20’S, 국내 파운데이션 부문 12년 연속 1위",
+ "summary": "스킨 퍼스트 메이크업 브랜드 ‘AGE20’S(에이지투웨니스)’가 글로벌 소비자패널 전문 마케팅 리서치 기업 ‘월드패널 바이 뉴머레이터(Worldpanel by Numerator)’가 발표한 국내 파운데이션 부문에서 12년 연속 1위를 달성했다고 30일 밝혔다.AGE20’S는 지난해 6월부터 올해 6월까지 국내 15~65세 여성 약 1,450명을 대상으로 진행한 파운데이션 구매량 조사에서 1위를 기록했다. 이로써 2014년부터 2026년까지 12년 연속 국내 파운데이션 부문 1위라는 성과를 이어갔다. 해당 조사에 참여한 누적 소비자",
+ "published_at": "2026-11-30T09:14:52+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "makeup",
+  "event_type": "market_trend",
+  "countries": [
+   "KR",
+   "US",
+   "JP",
+   "CN",
+   "VN"
+  ],
+  "brands": [
+   "AGE20’S"
+  ],
+  "companies": [
+   "애경산업",
+   "월드패널 바이 뉴머레이터"
+  ],
+  "keywords": [
+   "스킨케어링 메이크업",
+   "쿠션 파운데이션",
+   "국가별 맞춤 제품"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "에센스 팩트",
+    "brand": "AGE20’S",
+    "launch_date": "2013-09",
+    "launch_status": "unknown",
+    "launch_quote": "실제로 2013년 9월 출시된 이후 2026년 6월까지 단일 품목 기준 누적 판매량 2억 5천만개를 돌파하며 대한민국 No.1 파운데이션의 위상을 보여주고 있다.",
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "스킨 퍼스트 히든 프렙 파운데이션 팩트",
+    "brand": "AGE20’S",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "최근 국내에는 들뜸과 건조함에 대한 부담을 줄이고 얇고 정교한 피부 표현을 돕는 ‘스킨 퍼스트 히든 프렙 파운데이션 팩트’를 선보였으며",
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "AGE20’S 베일 누디 에센스 팩트 글로우",
+    "brand": "AGE20’S",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "일본에서는 현지 컨설팅을 바탕으로 일본 소비자들이 선호하는 성분인 99% 순수 비타민C 유도체를 담은 ‘AGE20’S 베일 누디 에센스 팩트 글로우’를 출시했다.",
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "AGE20’S 오리지널 에센스 팩트 EX",
+    "brand": "AGE20’S",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "AGE20’S가 국내 파운데이션 부문에서 연속 1위를 이어갔다.",
+  "key_fact_quote": "스킨 퍼스트 메이크업 브랜드 ‘AGE20’S(에이지투웨니스)’가 글로벌 소비자패널 전문 마케팅 리서치 기업 ‘월드패널 바이 뉴머레이터(Worldpanel by Numerator)’가 발표한 국내 파운데이션 부문에서 12년 연속 1위를 달성했다고 30일 밝혔다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "비타민C 유도체",
+    "quote": "일본에서는 현지 컨설팅을 바탕으로 일본 소비자들이 선호하는 성분인 99% 순수 비타민C 유도체를 담은 ‘AGE20’S 베일 누디 에센스 팩트 글로우’를 출시했다."
+   },
+   {
+    "name": "세라마이드",
+    "quote": "이와 함께 피부를 섬세하게 커버하고 자연스러운 톤 보정을 돕는 ‘파운데이션 라떼 아트 기술’, 피부 친화성과 보습 지속력을 높이는 ‘세라마이드 코팅 파우더 기술’ 등을 적용해 제품 완성도를 높였다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-30T21:34:45+00:00",
+ "had_body": true
+}

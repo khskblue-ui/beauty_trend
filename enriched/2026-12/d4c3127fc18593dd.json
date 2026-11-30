@@ -1,0 +1,46 @@
+{
+ "doc_id": "d4c3127fc18593dd",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.etoday.co.kr/news/view/2654877",
+ "title": "롯데百, 화장품 직접 만든다⋯자체 뷰티 브랜드 ‘엘트리넬’ 선봬",
+ "summary": "자체 화장품 브랜드를 내놓고 프리미엄 뷰티 시장에 뛰어든다. 백화점에서 축적한 고객 구매 데이터와... 내년부터는 스킨케어 신제품 도 순차적으로 출시한다. 정수연 롯데백화점 뷰티&액세서리부문장은 “고객...",
+ "published_at": "2026-12-01T06:00:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "엘트리넬"
+  ],
+  "companies": [
+   "롯데백화점"
+  ],
+  "keywords": [
+   "자체 브랜드",
+   "프리미엄 뷰티",
+   "스킨케어"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "롯데백화점이 자체 화장품 브랜드를 내놓고 프리미엄 뷰티 시장에 진출한다.",
+  "key_fact_quote": "자체 화장품 브랜드를 내놓고 프리미엄 뷰티 시장에 뛰어든다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-30T21:34:45+00:00",
+ "had_body": false
+}

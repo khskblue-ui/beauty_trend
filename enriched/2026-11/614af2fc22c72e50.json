@@ -1,0 +1,60 @@
+{
+ "doc_id": "614af2fc22c72e50",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611301019430380153",
+ "title": "[뷰티톡톡] 헤라ㆍ에스트라ㆍ생활정원ㆍ알럭스ㆍAGE20‘Sㆍ아누아",
+ "summary": "1위를 이끈 제품은 2013년 9월 출시 한 ‘에센스 팩트’로, 파운데이션에 기초 화장품 에센스를 결합했다. 출시 초 60%였던 에센스 함량을 77%까지 끌어올렸다. 애경산업에 따르면 올해 6월까지 누적 판매량이 2억5000만...",
+ "published_at": "2026-11-30T10:42:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "makeup",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "헤라",
+   "에스트라",
+   "생활정원",
+   "알럭스",
+   "AGE20‘S",
+   "아누아"
+  ],
+  "companies": [
+   "애경산업"
+  ],
+  "keywords": [
+   "에센스 팩트",
+   "하이브리드 메이크업"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "에센스 팩트",
+    "brand": null,
+    "launch_date": "2013-09",
+    "launch_status": "unknown",
+    "launch_quote": "1위를 이끈 제품은 2013년 9월 출시 한 ‘에센스 팩트’로, 파운데이션에 기초 화장품 에센스를 결합했다.",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "파운데이션에 기초 화장품 에센스를 결합한 에센스 팩트가 1위를 이끌었다.",
+  "key_fact_quote": "1위를 이끈 제품은 2013년 9월 출시 한 ‘에센스 팩트’로, 파운데이션에 기초 화장품 에센스를 결합했다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-30T21:34:45+00:00",
+ "had_body": false
+}

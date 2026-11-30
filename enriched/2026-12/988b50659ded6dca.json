@@ -1,0 +1,47 @@
+{
+ "doc_id": "988b50659ded6dca",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://view.asiae.co.kr/article/2026113021232138065",
+ "title": "롯데百, 프리미엄 뷰티 브랜드 '엘트리넬' 론칭…홈 에스테틱 시장 공략",
+ "summary": "기능성 화장품 이다. 크림 제형과 랩핑 시트를 적용해 보습력과 피부 밀착력을 높였다. 가격은 4개입(20g... 2027년부터는 다양한 스킨케어 제품을 순차적으로 출시 해 상품군을 넓힌다. 정수연 롯데백화점 뷰티...",
+ "published_at": "2026-12-01T06:00:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "엘트리넬"
+  ],
+  "companies": [
+   "롯데백화점"
+  ],
+  "keywords": [
+   "프리미엄 뷰티",
+   "홈 에스테틱",
+   "자체 브랜드",
+   "랩핑 시트 마스크"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "롯데백화점이 홈 에스테틱 시장을 겨냥해 프리미엄 뷰티 브랜드 엘트리넬을 론칭했다.",
+  "key_fact_quote": "롯데百, 프리미엄 뷰티 브랜드 '엘트리넬' 론칭…홈 에스테틱 시장 공략",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-30T21:34:45+00:00",
+ "had_body": false
+}

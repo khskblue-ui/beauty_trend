@@ -1,0 +1,63 @@
+{
+ "doc_id": "49cbee2d6801a183",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.bokuennews.com/news/article.html?no=287977",
+ "title": "세포랩, '에코 프로젝트'로 공병 10만개 회수… '지속가능 뷰티' 앞장",
+ "summary": "세포랩의 히어로 제품인 바이오제닉 에센스는 희귀 미생물 세리포리아 락세라타의 배양액 '클렙스(CLEPS)'와 부원료 4가지만을 담아 전성분을 5개로 줄였으며, 화학방부제·인공색소·인공 향료 를 일절 배제했다. 제조...",
+ "published_at": "2026-11-30T14:24:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "향료",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "other",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "세포랩"
+  ],
+  "companies": [],
+  "keywords": [
+   "지속가능 뷰티",
+   "공병 회수",
+   "저자극 처방"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "바이오제닉 에센스",
+    "brand": "세포랩",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "세포랩이 에코 프로젝트로 공병을 회수하며 지속가능 뷰티에 나섰다.",
+  "key_fact_quote": "세포랩의 히어로 제품인 바이오제닉 에센스는 희귀 미생물 세리포리아 락세라타의 배양액 '클렙스(CLEPS)'와 부원료 4가지만을 담아 전성분을 5개로 줄였으며, 화학방부제·인공색소·인공 향료 를 일절 배제했다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "세리포리아 락세라타",
+    "quote": "세포랩의 히어로 제품인 바이오제닉 에센스는 희귀 미생물 세리포리아 락세라타의 배양액 '클렙스(CLEPS)'와 부원료 4가지만을 담아 전성분을 5개로 줄였으며, 화학방부제·인공색소·인공 향료 를 일절 배제했다."
+   },
+   {
+    "name": "클렙스(CLEPS)",
+    "quote": "세포랩의 히어로 제품인 바이오제닉 에센스는 희귀 미생물 세리포리아 락세라타의 배양액 '클렙스(CLEPS)'와 부원료 4가지만을 담아 전성분을 5개로 줄였으며, 화학방부제·인공색소·인공 향료 를 일절 배제했다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-30T21:34:45+00:00",
+ "had_body": false
+}

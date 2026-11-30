@@ -1,0 +1,69 @@
+{
+ "doc_id": "5c8db54ea3432bf8",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100645",
+ "title": "헤라, ‘누드 립 밤’ 리뉴얼 출시",
+ "summary": "아모레퍼시픽 컨템포러리 서울 뷰티 브랜드 헤라(HERA)가 베스트셀러 립 제품인 ‘누드 립 밤(NUDE LIP BALM)’을 리뉴얼 출시한다.새롭게 선보이는 4세대 ‘누드 립 밤’은 기존 제품의 보습 기능에 컬러 지속력과 입술 수분 볼륨 효과를 강화한 제품이다. 스쿠알란 7%와 세라마이드, 펩타이드 등을 함유해 촉촉하고 볼륨감 있는 입술을 연출하며, 3일 사용 후 입술 각질과 탄력, 수분량 개선 효과를 확인했다.컬러는 입술 본연의 혈색처럼 맑고 자연스럽게 발색되는 총 8가지로 구성했다. 모든 컬러에 틴팅 기능을 적용해 24시간 지속",
+ "published_at": "2026-11-30T11:09:30+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "makeup",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "헤라"
+  ],
+  "companies": [
+   "아모레퍼시픽"
+  ],
+  "keywords": [
+   "립밤",
+   "틴티드 립",
+   "리뉴얼"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "누드 립 밤",
+    "brand": "헤라",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "아모레퍼시픽 컨템포러리 서울 뷰티 브랜드 헤라(HERA)가 베스트셀러 립 제품인 ‘누드 립 밤(NUDE LIP BALM)’을 리뉴얼 출시한다.",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "헤라가 컬러 지속력과 입술 볼륨 효과를 강화한 누드 립 밤을 리뉴얼 출시했다.",
+  "key_fact_quote": "새롭게 선보이는 4세대 ‘누드 립 밤’은 기존 제품의 보습 기능에 컬러 지속력과 입술 수분 볼륨 효과를 강화한 제품이다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "스쿠알란",
+    "quote": "스쿠알란 7%와 세라마이드, 펩타이드 등을 함유해 촉촉하고 볼륨감 있는 입술을 연출하며, 3일 사용 후 입술 각질과 탄력, 수분량 개선 효과를 확인했다."
+   },
+   {
+    "name": "세라마이드",
+    "quote": "스쿠알란 7%와 세라마이드, 펩타이드 등을 함유해 촉촉하고 볼륨감 있는 입술을 연출하며, 3일 사용 후 입술 각질과 탄력, 수분량 개선 효과를 확인했다."
+   },
+   {
+    "name": "펩타이드",
+    "quote": "스쿠알란 7%와 세라마이드, 펩타이드 등을 함유해 촉촉하고 볼륨감 있는 입술을 연출하며, 3일 사용 후 입술 각질과 탄력, 수분량 개선 효과를 확인했다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-30T21:34:45+00:00",
+ "had_body": true
+}

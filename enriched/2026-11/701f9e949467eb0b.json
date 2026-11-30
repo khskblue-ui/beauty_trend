@@ -1,0 +1,47 @@
+{
+ "doc_id": "701f9e949467eb0b",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.cnbnews.com/news/articleView.html?idxno=1025924",
+ "title": "휴젤 웰라쥬, '올리브영 어워즈' 에센스·세럼 부문 2년 연속 수상",
+ "summary": "올리브영 어워즈는 한 해 동안의 소비자 데이터와 MD 전략을 종합해 수상 제품을 선정하는 국내 대표 뷰티 ... 반영한 신제품 을 꾸준히 선보여 포트폴리오를 넓히고, 수분 케어 대표 브랜드로서 입지를 강화하겠다\"고...",
+ "published_at": "2026-11-30T17:14:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "뷰티 신제품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "웰라쥬"
+  ],
+  "companies": [
+   "휴젤"
+  ],
+  "keywords": [
+   "에센스",
+   "세럼",
+   "뷰티 어워즈"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "events": [],
+  "ingredients": [],
+  "key_fact": null,
+  "key_fact_quote": null,
+  "dropped": []
+ },
+ "model": null,
+ "prompt_version": "enrich-v3",
+ "copied_from": "abf0de98542159b7",
+ "enriched_at": "2026-11-30T21:34:45+00:00",
+ "had_body": false
+}

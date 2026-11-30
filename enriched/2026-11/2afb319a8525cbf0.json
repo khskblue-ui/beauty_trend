@@ -1,0 +1,69 @@
+{
+ "doc_id": "2afb319a8525cbf0",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100613",
+ "title": "라곰, 베스트 셀러 클렌저 2종 12월 올영세일 특별 할인 프로모션",
+ "summary": "건강한 피부 밸런스를 선사하는 헬시 뷰티케어 브랜드 라곰(LAGOM)이 12월 올리브영 세일을 맞아 겨울철에도 건조함 없이 촉촉한 클렌징이 가능한 ‘라곰 셀럽 젤 투 워터 클렌저’와 ‘라곰 셀럽 마이크로 폼 클렌저’ 2종을 각각 특별 할인가로 선보인다.겨울철에는 건조한 날씨와 실내외 온도 차이로 피부가 쉽게 건조해지는 만큼, 세안 후에도 수분감을 유지할 수 있는 클렌징 습관이 필수적이다. 특히 아침과 저녁은 피부 상태와 세안 목적이 다른 만큼, 시간대에 적합한 제품을 선택해 피부 부담을 줄이고 편안한 피부 컨디션을 유지하는 것이 중",
+ "published_at": "2026-11-30T08:49:51+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "other",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "라곰"
+  ],
+  "companies": [],
+  "keywords": [
+   "클렌저",
+   "보습 클렌징",
+   "저자극",
+   "올영세일"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "라곰 셀럽 젤 투 워터 클렌저",
+    "brand": "라곰",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "라곰 셀럽 마이크로 폼 클렌저",
+    "brand": "라곰",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "라곰이 12월 올리브영 세일에 맞춰 베스트셀러 클렌저 두 종을 할인 판매한다.",
+  "key_fact_quote": "이에 발맞춰 라곰은 오는 11월 29일부터 12월 5일까지 진행되는 올영세일에 참여해 겨울철 피부 부담을 덜어주는 ‘라곰 셀럽 젤 투 워터 클렌저’와 ‘라곰 셀럽 마이크로 폼 클렌저’를 합리적인 가격으로 경험할 수 있는 특별 할인 프로모션을 마련했다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "아쿠아리시아",
+    "quote": "두 제품 모두 피부 수분 통로인 아쿠아포린 3(Aquaporin Protein 3)을 활성화하는 핵심 성분 아쿠아리시아(AQUALICIA®)를 함유해 세정 후에도 피부의 수분감을 유지하는 데 도움을 준다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-30T21:34:45+00:00",
+ "had_body": true
+}

@@ -1,0 +1,42 @@
+{
+ "doc_id": "106133594edbede4",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.donga.com/news/Economy/article/all/20261130/135115731/1",
+ "title": "기초화장품으로 세계 홀린 K뷰티 …이번엔 색조 시장 공략",
+ "summary": "K뷰티 의 색조 시장 공략이 이제 막 시작된 가운데 업계에서는 글로벌 색조 시장의 성장 잠재력을 높게 본다. 현재 국내 색조화장품 수출 액은 올 1~9월 기준 11억1000만 달러로, 기초화장품(87억2000만 달러)의 8분의 1 수준에...",
+ "published_at": "2026-11-30T16:47:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "makeup",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "색조 화장품",
+   "K뷰티 수출",
+   "기초화장품"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "기초화장품으로 성장한 K뷰티가 색조 시장 공략에 나서고 있다.",
+  "key_fact_quote": "K뷰티 의 색조 시장 공략이 이제 막 시작된 가운데 업계에서는 글로벌 색조 시장의 성장 잠재력을 높게 본다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-30T21:34:45+00:00",
+ "had_body": false
+}

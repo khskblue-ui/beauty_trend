@@ -1,0 +1,55 @@
+{
+ "doc_id": "f238e840ef7bc577",
+ "source": "cosinkorea",
+ "source_name": "코스인코리아",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "http://www.cosinkorea.com/news/article.html?no=58833",
+ "title": "성장 잠재력 큰 동남아·중동은 한국산 화장품 점유율 상승 예상",
+ "summary": "[코스인코리아닷컴 김민석 기자]K-화장품산업의 특징은 ▲ 해외시장 기반 성장 ▲ 기획·생산·유통 단계별 분업구조로 전문기업 성장 ▲ 산업 전반의 수출 기반 강화로 나타났다. 국제무역통상연구원에 따르면 “이처럼 K-화장품의 수출 기반이 확대되고 신규 진입이 활발해졌지만, 초기 수출 중단도…",
+ "published_at": "2026-11-30T14:07:45+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR",
+   "US",
+   "CN",
+   "JP",
+   "ID",
+   "VN",
+   "SA",
+   "AE"
+  ],
+  "brands": [],
+  "companies": [
+   "국제무역통상연구원",
+   "에이피알",
+   "실리콘투",
+   "올리브영"
+  ],
+  "keywords": [
+   "K-뷰티 수출",
+   "ODM",
+   "할랄 인증",
+   "역직구"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "K-화장품 수출 기반은 넓어졌지만 기업들의 지속적인 시장 안착이 과제로 꼽혔다.",
+  "key_fact_quote": "국제무역통상연구원에 따르면 “이처럼 K-화장품의 수출 기반이 확대되고 신규 진입이 활발해졌지만, 초기 수출 중단도 빈번해짐에 따라 기업들의 지속적인 시장 안착이 여전히 과제”라고 짚었다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-30T21:34:45+00:00",
+ "had_body": true
+}

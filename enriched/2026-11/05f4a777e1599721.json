@@ -1,0 +1,45 @@
+{
+ "doc_id": "05f4a777e1599721",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://coinreaders.com/274548",
+ "title": "K - 뷰티 열풍, 미국 ETF 시장까지 상륙...결국 라부부와 같은 길 밟는다?",
+ "summary": "닐슨IQ에 따르면 K - 뷰티 제품의 대미 수출 은 2020~2024년 197% 급증했고, 미국 소비자들은 3월 21일까지 52주 동안 K - 뷰티 제품에 28억 달러를 써 1년 전보다 48% 늘었다. 전 세계 K - 뷰티 매출도 1년 전보다 53%, 2년 전보다 131...",
+ "published_at": "2026-11-30T18:02:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR",
+   "US"
+  ],
+  "brands": [],
+  "companies": [
+   "닐슨IQ"
+  ],
+  "keywords": [
+   "K-뷰티",
+   "미국 수출",
+   "뷰티 ETF"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "K-뷰티 열풍이 미국 ETF 시장까지 번지며 대미 수출과 현지 소비가 크게 늘었다.",
+  "key_fact_quote": "K - 뷰티 열풍, 미국 ETF 시장까지 상륙...결국 라부부와 같은 길 밟는다?",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-30T21:34:45+00:00",
+ "had_body": false
+}

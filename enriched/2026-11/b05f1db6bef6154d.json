@@ -1,0 +1,42 @@
+{
+ "doc_id": "b05f1db6bef6154d",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.metroseoul.co.kr/article/20261130500552",
+ "title": "K뷰티, '색조 전쟁'...수출 10%대 새 승부처",
+ "summary": "올해 1~9월 기준 기초 화장품 수출은 87억 2000만 달러를 기록, 색조 화장품 은 그 8분의 1 수준인 11억 1000만... 한국법인 역시 사상 최초 분기 매출 6000억원대에 진입한 가운데, 이러한 호실적에는 색조 신제품 효과가 힘을...",
+ "published_at": "2026-11-30T16:08:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "makeup",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "색조 화장품",
+   "K뷰티 수출",
+   "기초 화장품"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "K뷰티 색조 화장품 수출은 기초 화장품보다 훨씬 작아 새로운 승부처로 꼽힌다.",
+  "key_fact_quote": "올해 1~9월 기준 기초 화장품 수출은 87억 2000만 달러를 기록, 색조 화장품 은 그 8분의 1 수준인 11억 1000만",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-5",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-30T21:34:45+00:00",
+ "had_body": false
+}

@@ -1,0 +1,46 @@
+{
+ "doc_id": "f381c278448ee2f3",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.koreastocknews.com/news/articleView.html?idxno=122567",
+ "title": "휴젤 화장품 브랜드 웰라쥬, '올리브영 어워즈' 올해도 선정",
+ "summary": "휴젤 지승욱 사업총괄 부사장은 \"2년 연속 수상은 제품 경쟁력과 소비자 신뢰를 확인한 결과\"라며 \"소비자들의 스킨케어 수요를 반영한 신제품 을 지속 선보이며 포트폴리오를 넓혀가겠다\"고 말했다.",
+ "published_at": "2026-11-30T16:34:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "웰라쥬"
+  ],
+  "companies": [
+   "휴젤",
+   "올리브영"
+  ],
+  "keywords": [
+   "스킨케어",
+   "올리브영 어워즈"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "휴젤의 화장품 브랜드 웰라쥬가 올리브영 어워즈에 다시 선정됐다.",
+  "key_fact_quote": "휴젤 화장품 브랜드 웰라쥬, '올리브영 어워즈' 올해도 선정",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-30T21:34:45+00:00",
+ "had_body": false
+}

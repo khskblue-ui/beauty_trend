@@ -1,0 +1,82 @@
+{
+ "doc_id": "338d472d662d784e",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100642",
+ "title": "토코보, 12월 올영세일 참여… 인기 제품 최대 39% 할인 혜택",
+ "summary": "넥스트 더마 비건 코스메틱 토코보(TOCOBO)가 11월 29일부터 12월 5일까지 7일간 진행되는 ‘12월 올영세일’에 참여해 신제품부터 베스트셀러까지 다양한 라인업을 최대 39% 할인된 가격으로 선보인다.이번 올영세일에서는 새롭게 출시된 ▲프레쉬 베일 핸드 선 세럼을 28% 할인된 가격으로 만나볼 수 있다. 자외선 차단은 물론 손 피부까지 산뜻하게 케어할 수 있는 제품으로, 일상 속 간편한 핸드 선케어 루틴을 제안한다.겨울철 건조한 입술을 위한 토코보의 베스트셀러 ▲립마스크 4종도 24% 할인 혜택으로 제공한다. 입술 피부 컨디",
+ "published_at": "2026-11-30T11:05:52+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "other",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "토코보"
+  ],
+  "companies": [],
+  "keywords": [
+   "비건 뷰티",
+   "핸드 선케어",
+   "올영세일",
+   "립 케어"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "프레쉬 베일 핸드 선 세럼",
+    "brand": "토코보",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "이번 올영세일에서는 새롭게 출시된 ▲프레쉬 베일 핸드 선 세럼을 28% 할인된 가격으로 만나볼 수 있다.",
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "립마스크",
+    "brand": "토코보",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "애플 듀이 핏 쿠션",
+    "brand": "토코보",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "코튼 소프트 선스틱",
+    "brand": "토코보",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "토코보가 12월 올영세일에 참여해 신제품 핸드 선 세럼과 베스트셀러를 할인 판매한다.",
+  "key_fact_quote": "넥스트 더마 비건 코스메틱 토코보(TOCOBO)가 11월 29일부터 12월 5일까지 7일간 진행되는 ‘12월 올영세일’에 참여해 신제품부터 베스트셀러까지 다양한 라인업을 최대 39% 할인된 가격으로 선보인다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-30T21:34:45+00:00",
+ "had_body": true
+}

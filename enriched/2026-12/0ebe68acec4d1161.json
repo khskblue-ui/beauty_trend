@@ -1,0 +1,47 @@
+{
+ "doc_id": "0ebe68acec4d1161",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089243",
+ "title": "[월간유통모니터] 홈플러스 '최소인력 체제'…신세계몰 독립 출범",
+ "summary": "에이피알은 이번 신제품 출시를 기점으로 기존 화장품 과 홈뷰티 기기에 이어 미용 의료기기까지 사업영역을 확대한다. 삼일PwC경영연구원에 따르면 글로벌 EBD 시장은 2025년부터 2034년까지 연평균 17.9% 성장할 전망이다....",
+ "published_at": "2026-12-01T05:00:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "에이피알",
+   "홈플러스",
+   "신세계몰",
+   "삼일PwC경영연구원"
+  ],
+  "keywords": [
+   "미용 의료기기",
+   "홈뷰티 기기",
+   "유통 동향"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "에이피알이 신제품 출시를 계기로 미용 의료기기까지 사업 영역을 넓힌다.",
+  "key_fact_quote": "에이피알은 이번 신제품 출시를 기점으로 기존 화장품 과 홈뷰티 기기에 이어 미용 의료기기까지 사업영역을 확대한다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-30T21:34:45+00:00",
+ "had_body": false
+}

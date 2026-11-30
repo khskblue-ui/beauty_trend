@@ -1,0 +1,56 @@
+{
+ "doc_id": "a167d98bdf668adb",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.newsis.com/view/NISX20261130_0003888298",
+ "title": "홈뷰티 넘어 병·의원으로…에이피알, 첫 3등급 미용 의료기기 출시",
+ "summary": "에이피알은 다음 달 1일 에너지 기반 미용 의료기기(EBD) 신제품 '메디큐브 맥스트리(medicube MAXTRI)'를 공식... 가정용 미용기기와 화장품 뿐만 아니라 스킨부스터까지 해외 사업 영역을 넓히고 있다.",
+ "published_at": "2026-11-30T10:18:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "other",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "메디큐브"
+  ],
+  "companies": [
+   "에이피알"
+  ],
+  "keywords": [
+   "미용 의료기기",
+   "에너지 기반 미용기기",
+   "스킨부스터"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "메디큐브 맥스트리",
+    "brand": "메디큐브",
+    "launch_date": null,
+    "launch_status": "upcoming",
+    "launch_quote": "에이피알은 다음 달 1일 에너지 기반 미용 의료기기(EBD) 신제품 '메디큐브 맥스트리(medicube MAXTRI)'를 공식...",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "에이피알이 첫 3등급 미용 의료기기를 내놓으며 병의원 시장으로 넓힌다.",
+  "key_fact_quote": "에이피알은 다음 달 1일 에너지 기반 미용 의료기기(EBD) 신제품 '메디큐브 맥스트리(medicube MAXTRI)'를 공식...",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-30T21:34:45+00:00",
+ "had_body": false
+}

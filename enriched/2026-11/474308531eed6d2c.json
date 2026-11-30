@@ -1,0 +1,112 @@
+{
+ "doc_id": "474308531eed6d2c",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100620",
+ "title": "프롬랩스, 올영 매출 36배↑… 12월 올영세일·라이브 출격",
+ "summary": "글로벌 브랜드 빌더 기업 더파운더즈가 운영하는 더마 헤어케어 브랜드 프롬랩스(FROM LABS)가 11월 29일부터 12월 5일까지 진행되는 ‘12월 올영세일’에 참가한다.프롬랩스는 고기능성 손상모 케어 제품력을 앞세워 올리브영에 입점한 이후 가파른 성장세를 이어가고 있다. 특히 지난 8월 올영픽 행사에서 주력 제품 ‘단백질 흡착 트리트먼트’가 큰 인기를 얻은 데 힘입어, 8월 올리브영 매출이 올해 1월 대비 36배 급증하는 성과를 거뒀다.프롬랩스는 이러한 고객 성원에 보답하고자 이번 12월 올영세일에서 다양한 기획세트와 할인 혜택",
+ "published_at": "2026-11-30T09:06:44+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "hair",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "프롬랩스"
+  ],
+  "companies": [
+   "더파운더즈",
+   "올리브영"
+  ],
+  "keywords": [
+   "더마 헤어케어",
+   "손상모 케어",
+   "올영세일",
+   "라이브 커머스"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "단백질 흡착 트리트먼트",
+    "brand": "프롬랩스",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "트리트먼트 더블 + 여행용 오일 기획세트",
+    "brand": "프롬랩스",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "단백질 헤어 오일",
+    "brand": "프롬랩스",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "단백질 부스터 파우더",
+    "brand": "프롬랩스",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "핑크 헤어팩",
+    "brand": "프롬랩스",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "단백질 흡착 샴푸",
+    "brand": "프롬랩스",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "노워시 단백질 트리트먼트 스프레이",
+    "brand": "프롬랩스",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "프롬랩스가 올리브영 매출 성장세를 바탕으로 12월 올영세일과 올영라이브에 참여한다.",
+  "key_fact_quote": "글로벌 브랜드 빌더 기업 더파운더즈가 운영하는 더마 헤어케어 브랜드 프롬랩스(FROM LABS)가 11월 29일부터 12월 5일까지 진행되는 ‘12월 올영세일’에 참가한다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-30T21:34:45+00:00",
+ "had_body": true
+}

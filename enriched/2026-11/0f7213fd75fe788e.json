@@ -1,0 +1,59 @@
+{
+ "doc_id": "0f7213fd75fe788e",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://magazine.hankyung.com/business/article/202611300048b",
+ "title": "백화점 VIP 대신 2030 고객…럭셔리 뷰티 가 무신사 찾는 까닭",
+ "summary": "무신사를 통해 신제품 을 선보이는 럭셔리 브랜드도 늘었다. 아모레퍼시픽 설화수는 신상품 ‘틴티드... 맥은 지난 2일 ‘컬러 스트럭 블러쉬’ 신규 색상 8종을 무신사 뷰티 에서 가장 먼저 공개했다. 국내 정식 출시 ...",
+ "published_at": "2026-11-30T18:33:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "뷰티 신제품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "설화수",
+   "맥"
+  ],
+  "companies": [
+   "무신사",
+   "아모레퍼시픽"
+  ],
+  "keywords": [
+   "럭셔리 뷰티",
+   "패션 플랫폼",
+   "2030 고객",
+   "온라인 단독 선공개"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "컬러 스트럭 블러쉬",
+    "brand": "맥",
+    "launch_date": "2026-11-02",
+    "launch_status": "launched",
+    "launch_quote": "맥은 지난 2일 ‘컬러 스트럭 블러쉬’ 신규 색상 8종을 무신사 뷰티 에서 가장 먼저 공개했다.",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "럭셔리 뷰티 브랜드들이 2030 고객을 잡기 위해 무신사에서 신제품을 먼저 선보이고 있다.",
+  "key_fact_quote": "무신사를 통해 신제품 을 선보이는 럭셔리 브랜드도 늘었다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-30T21:34:45+00:00",
+ "had_body": false
+}

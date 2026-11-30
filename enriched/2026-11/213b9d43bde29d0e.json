@@ -1,0 +1,44 @@
+{
+ "doc_id": "213b9d43bde29d0e",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.meconomynews.com/news/articleView.html?idxno=204325",
+ "title": "국내 화장품 업계, 연구개발에서 경쟁무기 찾는다",
+ "summary": "국내 화장품 관련 기업들이 차별화된 기술 경쟁력 확보를 위한 연구개발에 속도를 내고 있다. 기존 피부... 동국제약은 지난 24일 서울 강남구 청담동 본사에서 시지메드텍과 동종진피 기반 인체조직 ECM 제품 출시 를...",
+ "published_at": "2026-11-30T20:04:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "동국제약",
+   "시지메드텍"
+  ],
+  "keywords": [
+   "화장품 연구개발",
+   "기술 경쟁력"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "국내 화장품 기업들이 기술 경쟁력 확보를 위한 연구개발에 속도를 내고 있다.",
+  "key_fact_quote": "국내 화장품 관련 기업들이 차별화된 기술 경쟁력 확보를 위한 연구개발에 속도를 내고 있다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-5",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-30T21:34:45+00:00",
+ "had_body": false
+}

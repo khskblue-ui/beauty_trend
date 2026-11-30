@@ -1,0 +1,44 @@
+{
+ "doc_id": "486797784cc3853c",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=335920",
+ "title": "푸이그, 2개 틈새 향수 보유기업 지분 75% 인수",
+ "summary": "푸이그의 마르크 푸이그 이사회 의장은 “수익성 좋은 성장에 힘입은 인상적인 실적과 선망성(desirability)이 결합된 특출한 향수 브랜드 들이 ‘퍼퓸 드 말리’와 ‘이니시오 퍼퓸 프리베’라 할 수 있을 것”이라면서...",
+ "published_at": "2026-12-01T06:00:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "향수 브랜드",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "fragrance",
+  "event_type": "business",
+  "countries": [],
+  "brands": [
+   "퍼퓸 드 말리",
+   "이니시오 퍼퓸 프리베"
+  ],
+  "companies": [
+   "푸이그"
+  ],
+  "keywords": [
+   "니치 향수",
+   "향수 브랜드 인수"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "푸이그가 니치 향수 브랜드를 보유한 두 기업의 지분을 인수했다.",
+  "key_fact_quote": "푸이그의 마르크 푸이그 이사회 의장은 “수익성 좋은 성장에 힘입은 인상적인 실적과 선망성(desirability)이 결합된 특출한 향수 브랜드 들이 ‘퍼퓸 드 말리’와 ‘이니시오 퍼퓸 프리베’라 할 수 있을 것”이라면서...",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-30T21:34:45+00:00",
+ "had_body": false
+}

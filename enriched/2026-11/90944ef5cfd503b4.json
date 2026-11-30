@@ -1,0 +1,44 @@
+{
+ "doc_id": "90944ef5cfd503b4",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://edu.donga.com/news/articleView.html?idxno=114170",
+ "title": "뷰덕, 화장품 사진 배경 바꾸는 AI 편집기 공개…제품 원본 보존에 초점",
+ "summary": "공간형은 손에 든 립스틱이나 비스듬한 각도로 촬영한 향수 병처럼 제품 뒤로 일정한 공간이 보이는 사진에... 회사는 리뷰의 신뢰도를 높이기 위해 브랜드 나 판매사로부터 무상으로 제공받은 제품에 대한 후기와 사업자의...",
+ "published_at": "2026-11-30T16:34:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "향수 브랜드",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "other",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "뷰덕"
+  ],
+  "keywords": [
+   "AI 이미지 편집",
+   "제품 사진",
+   "리뷰 신뢰도"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "뷰덕이 제품 원본을 보존하면서 화장품 사진 배경을 바꾸는 AI 편집기를 공개했다.",
+  "key_fact_quote": "뷰덕, 화장품 사진 배경 바꾸는 AI 편집기 공개…제품 원본 보존에 초점",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-30T21:34:45+00:00",
+ "had_body": false
+}

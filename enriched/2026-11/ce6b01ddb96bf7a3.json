@@ -1,0 +1,67 @@
+{
+ "doc_id": "ce6b01ddb96bf7a3",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100644",
+ "title": "닥터포헤어, 올리브영 어워즈 샴푸 부문 8년 연속 수상",
+ "summary": "글로벌 두피케어 브랜드 닥터포헤어(Dr.FORHAIR, ㈜와이어트)가 2026년 올리브영 어워즈 샴푸 부문에서 8년 연속 수상하며 국내 탈모샴푸 시장에서의 독보적 경쟁력을 다시 한번 입증했다.올리브영 어워즈는 한 해 동안 실제 소비자 구매 데이터를 바탕으로 각 부문에서 소비자들에게 가장 많은 사랑을 받은 베스트 제품을 선정하는 뷰티 시상식이다. 닥터포헤어는 치열한 기능성 샴푸 시장 속에서도 8년 연속 수상 명단에 이름을 올리며 대한민국 대표 두피 케어 브랜드로서의 입지를 더욱 공고히 했다. 또한, 서바이벌 뷰티 부문에서 에어로 쿨링",
+ "published_at": "2026-11-30T11:08:13+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "hair",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "닥터포헤어"
+  ],
+  "companies": [
+   "와이어트",
+   "올리브영"
+  ],
+  "keywords": [
+   "탈모 샴푸",
+   "두피 케어",
+   "기능성 샴푸",
+   "뷰티 어워즈"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "에어로 쿨링 스프레이",
+    "brand": "닥터포헤어",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "폴리젠 씨크닝 샴푸",
+    "brand": "닥터포헤어",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "닥터포헤어가 올리브영 어워즈 샴푸 부문에서 연속 수상했다.",
+  "key_fact_quote": "글로벌 두피케어 브랜드 닥터포헤어(Dr.FORHAIR, ㈜와이어트)가 2026년 올리브영 어워즈 샴푸 부문에서 8년 연속 수상하며 국내 탈모샴푸 시장에서의 독보적 경쟁력을 다시 한번 입증했다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-5",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-30T21:34:45+00:00",
+ "had_body": true
+}

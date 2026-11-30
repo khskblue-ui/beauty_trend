@@ -1,0 +1,45 @@
+{
+ "doc_id": "d949b0701b4221e0",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.kjdaily.com/article.php?aid=1796051311693876276",
+ "title": "美 첫 K - 뷰티 ETF 등장…한류 열풍, 장기투자로 이어질까",
+ "summary": "미국 경제전문매체 CNBC는 29일(현지시간) K - 뷰티 수출 확대와 미국 상장지수펀드(ETF) 출시를 계기로 관련 산업의 투자 가능성에 대한 관심이 커지고 있다고 보도했다. 미국 자산운용사 기네스 앳킨슨은 이달 미국 최초의...",
+ "published_at": "2026-12-01T00:12:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "US",
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "기네스 앳킨슨"
+  ],
+  "keywords": [
+   "K-뷰티",
+   "상장지수펀드",
+   "화장품 수출"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "미국에서 첫 K-뷰티 상장지수펀드가 나오며 관련 산업 투자에 대한 관심이 커지고 있다.",
+  "key_fact_quote": "미국 경제전문매체 CNBC는 29일(현지시간) K - 뷰티 수출 확대와 미국 상장지수펀드(ETF) 출시를 계기로 관련 산업의 투자 가능성에 대한 관심이 커지고 있다고 보도했다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-30T21:34:45+00:00",
+ "had_body": false
+}

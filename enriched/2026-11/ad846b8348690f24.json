@@ -1,0 +1,38 @@
+{
+ "doc_id": "ad846b8348690f24",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.news1.kr/local/sejong-chungbuk/6370398",
+ "title": "' 향수 의 시인 정지용' 옥천 묘목과 밥상 브랜드 화 시동",
+ "summary": "시 ' 향수 '의 고향 충북 옥천이 정지용의 이름을 지역 상품 브랜드 로 키운다. 30일 충북도립대학교에 따르면 옥천군과 연계해 정지용의 문학 자산을 지역 상품과 연결하는 정지용 브랜드 시범사업을 추진한다. 이 지역 출신...",
+ "published_at": "2026-11-30T12:06:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "향수 브랜드",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": false,
+  "category": "other",
+  "event_type": "other",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "충북도립대학교가 옥천군과 함께 정지용의 이름을 지역 상품 브랜드로 키우는 시범사업을 추진한다.",
+  "key_fact_quote": "30일 충북도립대학교에 따르면 옥천군과 연계해 정지용의 문학 자산을 지역 상품과 연결하는 정지용 브랜드 시범사업을 추진한다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-30T21:34:45+00:00",
+ "had_body": false
+}

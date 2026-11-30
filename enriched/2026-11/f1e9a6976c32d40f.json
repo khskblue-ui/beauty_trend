@@ -1,0 +1,54 @@
+{
+ "doc_id": "f1e9a6976c32d40f",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.edaily.co.kr/News/Read?newsId=02181206645650968&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+ "title": "쿠오카, 신제품 ‘다크 체리럼 오 드 퍼퓸’ 출시",
+ "summary": "파인 프래그런스 하우스 쿠오카(KUOCA)는 새로운 향수 ‘다크 체리럼 오 드 퍼퓸(DARK CHERRY RUM EAU DE PARFUM)’을... 이번 신제품 에는 미식의 경험을 향으로 재해석하는 쿠오카의 브랜드 철학이 담겨 있다. 하나의 요리에서...",
+ "published_at": "2026-11-30T11:18:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "향수 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "fragrance",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "쿠오카"
+  ],
+  "companies": [],
+  "keywords": [
+   "파인 프래그런스",
+   "오 드 퍼퓸",
+   "미식 향수"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "다크 체리럼 오 드 퍼퓸",
+    "brand": "쿠오카",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "쿠오카, 신제품 ‘다크 체리럼 오 드 퍼퓸’ 출시",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "파인 프래그런스 하우스 쿠오카가 미식 경험을 향으로 재해석한 새 향수를 출시했다.",
+  "key_fact_quote": "이번 신제품 에는 미식의 경험을 향으로 재해석하는 쿠오카의 브랜드 철학이 담겨 있다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-30T21:34:45+00:00",
+ "had_body": false
+}

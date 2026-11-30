@@ -1,0 +1,44 @@
+{
+ "doc_id": "1c4e248119315d49",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.apparelnews.co.kr/news/news_view/?idx=229327",
+ "title": "신세계인터, 니치 향수 사업 본격 확대",
+ "summary": "독점 브랜드 확보·온오프라인 유통망 강화 홈 시향·각인 서비스 등 고객 경험 차별화 신세계인터내셔날(코스메틱디비전 대표 허민호)이 니치 향수 사업을 본격 강화한다. 해외 프리미엄 향수 브랜드를 추가 확보하고...",
+ "published_at": "2026-11-30T22:02:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "니치 향수",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "fragrance",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "신세계인터내셔날"
+  ],
+  "keywords": [
+   "니치 향수",
+   "홈 시향 서비스",
+   "각인 서비스"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "신세계인터내셔날이 해외 프리미엄 향수 브랜드를 더 들여와 니치 향수 사업을 강화한다.",
+  "key_fact_quote": "신세계인터내셔날(코스메틱디비전 대표 허민호)이 니치 향수 사업을 본격 강화한다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-11-30T21:34:45+00:00",
+ "had_body": false
+}
