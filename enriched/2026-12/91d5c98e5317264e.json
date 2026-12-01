@@ -1,0 +1,53 @@
+{
+ "doc_id": "91d5c98e5317264e",
+ "source": "dsm_firmenich",
+ "source_name": "dsm-firmenich News",
+ "group": "competitor",
+ "lang": "en",
+ "url": "https://our-company.dsm-firmenich.com/en/our-company/news/trade-news/2026/dsm-firmenich-unveils-the-aqua-splash-fragrance-and-flavor-collections-inspired-by-the-pantone-color-of-the-year-2027.html",
+ "title": "dsm-firmenich unveils the Aqua Splash fragrance and flavor collections inspired by the Pantone Color of the Year 2027",
+ "summary": "",
+ "published_at": "2026-12-01T09:00:00+09:00",
+ "date_source": "page",
+ "evidence_grade": "headline",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "fragrance",
+  "event_type": "product_launch",
+  "countries": [],
+  "brands": [],
+  "companies": [
+   "dsm-firmenich",
+   "Pantone"
+  ],
+  "keywords": [
+   "올해의 색",
+   "향료 컬렉션",
+   "플레이버"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "Aqua Splash",
+    "brand": "dsm-firmenich",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "dsm-firmenich unveils the Aqua Splash fragrance and flavor collections inspired by the Pantone Color of the Year 2027",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "dsm-firmenich가 팬톤 올해의 색에서 영감을 받은 향료와 플레이버 컬렉션을 공개했다.",
+  "key_fact_quote": "dsm-firmenich unveils the Aqua Splash fragrance and flavor collections inspired by the Pantone Color of the Year 2027",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:25+00:00",
+ "had_body": false
+}

@@ -1,0 +1,57 @@
+{
+ "doc_id": "f81e60c252a54c7b",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.allurekorea.com/2026/12/01/%ec%8a%a4%ed%83%80%eb%93%a4%ec%9d%b4-%ec%9d%80%eb%b0%80%ed%95%98%ea%b2%8c-%ea%b3%b5%ea%b0%9c%ed%95%9c-%eb%82%b4%eb%8f%88%eb%82%b4%ec%82%b0-%ea%b2%a8%ec%9a%b8-%ed%96%a5%ec%88%98-%eb%a6%ac%ec%8a%a4/?utm_source=naver&utm_medium=partnership",
+ "title": "‘향따’ 각! 스타들의 내돈내산 겨울 향수 리스트",
+ "summary": "향수 를 알려주고 싶지 않다고 몇 번이나 말하다가 자신의 채널을 통해 결국 공개하게 되었죠. 최애로 꼽은 브랜드 는 메종 프란시스 커정입니다. 입문작은 ‘오드 실크 무드’. 장미와 바닐라의 달콤함에 우드가 무게를...",
+ "published_at": "2026-12-01T10:18:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "향수 브랜드",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "fragrance",
+  "event_type": "market_trend",
+  "countries": [
+   "FR"
+  ],
+  "brands": [
+   "메종 프란시스 커정"
+  ],
+  "companies": [],
+  "keywords": [
+   "겨울 향수",
+   "셀럽 향수"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "오드 실크 무드",
+    "brand": "메종 프란시스 커정",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [
+     "장미",
+     "바닐라",
+     "우드"
+    ],
+    "notes_quote": "장미와 바닐라의 달콤함에 우드가 무게를..."
+   }
+  ],
+  "key_fact": "스타들이 직접 구매해 쓰는 겨울 향수로 메종 프란시스 커정 제품이 소개됐다.",
+  "key_fact_quote": "최애로 꼽은 브랜드 는 메종 프란시스 커정입니다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:25+00:00",
+ "had_body": false
+}

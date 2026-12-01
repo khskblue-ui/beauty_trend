@@ -1,0 +1,68 @@
+{
+ "doc_id": "e467f49896693c02",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=732486",
+ "title": "롯데백화점, 자체 뷰티 브랜드 출범… 프리미엄시장 공략",
+ "summary": "신세계백화점은 2018년 프리미엄 화장품 브랜드 '오노마'의 상표를 출원하고 2020년 브랜드를 선보였다. 현대백화점그룹도 패션 계열사 한섬을 중심으로 2021년 프리미엄 스킨케어 브랜드 '오에라'를 출시 하는 등...",
+ "published_at": "2026-12-01T10:52:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "오노마",
+   "오에라"
+  ],
+  "companies": [
+   "롯데백화점",
+   "신세계백화점",
+   "현대백화점그룹",
+   "한섬"
+  ],
+  "keywords": [
+   "백화점 자체 브랜드",
+   "프리미엄 화장품"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "오노마",
+    "brand": "신세계백화점",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "오에라",
+    "brand": "한섬",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "롯데백화점이 자체 뷰티 브랜드를 출범해 프리미엄 시장을 공략한다.",
+  "key_fact_quote": "롯데백화점, 자체 뷰티 브랜드 출범… 프리미엄시장 공략",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:26+00:00",
+ "had_body": false
+}

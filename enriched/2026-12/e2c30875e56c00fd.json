@@ -1,0 +1,48 @@
+{
+ "doc_id": "e2c30875e56c00fd",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.popcornnews.net/news/articleView.html?idxno=142290",
+ "title": "동국제약 화장품 2종, '2026 올리브영 어워즈' 나란히 이름 올려",
+ "summary": "연간 1억 건 이상의 소비자 구매 데이터를 기반으로 한 해의 인기 화장품 을 가리는 '2026 올리브영 어워즈... 함께 출시 되는 '마데카 크림 타임리버스 기획세트'에는 크림 본품(50ml)과 소용량 제품(15ml), 안티에이징...",
+ "published_at": "2026-12-01T13:16:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "멜라셋"
+  ],
+  "companies": [
+   "동국제약",
+   "올리브영"
+  ],
+  "keywords": [
+   "기미 관리",
+   "외국인 특화 매장",
+   "뷰티 어워즈"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "events": [],
+  "ingredients": [],
+  "key_fact": null,
+  "key_fact_quote": null,
+  "dropped": []
+ },
+ "model": null,
+ "prompt_version": "enrich-v3",
+ "copied_from": "895f747785cd5819",
+ "enriched_at": "2026-12-01T21:35:26+00:00",
+ "had_body": false
+}

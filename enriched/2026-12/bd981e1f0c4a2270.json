@@ -1,0 +1,46 @@
+{
+ "doc_id": "bd981e1f0c4a2270",
+ "source": "cosinkorea",
+ "source_name": "코스인코리아",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "http://www.cosinkorea.com/news/article.html?no=58848",
+ "title": "11월 화장품 수출, 전년比 52.8% 증가…11월 누적 수출액 139억 달러 달성",
+ "summary": "[코스인코리아닷컴 김세화 기자]11월 화장품 수출액이 13개월 연속 증가세를 기록하며 11월 기준 역대 최대 실적을 달성했다. 지역별로는 미국과 유럽연합(EU)향 수출이 세 자릿수 증가하며 성장을 견인했다. 전체 수출액 역시반도체의 선전에 힘입어 또다시 사상 최대치를 경신했다. 올해 누적 수출액…",
+ "published_at": "2026-12-01T11:39:51+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR",
+   "US",
+   "CN"
+  ],
+  "brands": [],
+  "companies": [
+   "산업통상부"
+  ],
+  "keywords": [
+   "화장품 수출",
+   "미국 수출",
+   "EU 수출"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "화장품 수출이 증가세를 이어가며 11월 기준 역대 최대 실적을 냈다.",
+  "key_fact_quote": "11월 화장품 수출액이 13개월 연속 증가세를 기록하며 11월 기준 역대 최대 실적을 달성했다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:26+00:00",
+ "had_body": true
+}

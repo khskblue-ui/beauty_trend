@@ -1,0 +1,77 @@
+{
+ "doc_id": "aa563170559d86d5",
+ "source": "thebk",
+ "source_name": "뷰티경제",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.thebk.co.kr/news/articleView.html?idxno=313153",
+ "title": "광군제 이후 티몰 화장품 시장 냉각…중국 브랜드 강세 지속",
+ "summary": "10월 광군제(双11) 사전 프로모션과 예약판매 영향으로 급증했던 티몰 화장품 시장은 11월 들어 본행사 종료와 함께 판매량이 큰 폭으로 감소했다. 다만 광군제 본행사와 후속 프로모션 효과가 이어지면서 판매 규모는 평시 대비 높은 수준을 유지했다.티몰 8개 품목 TOP10 총 판매량은 10월 706만 개 이상에서 11월 283만 개 이상으로 약 59.9% 감소했다. 한국 브랜드 가운데서는 베이스 부문의 라네즈와 쿠션 부문의 에이지투웨니스가 전체 TOP10에 이름을 올렸다.마스크팩 부문에서는 라로슈포제가 9만 개 이상 판매되며 1위를",
+ "published_at": "2026-12-01T10:15:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "market_trend",
+  "countries": [
+   "CN",
+   "KR"
+  ],
+  "brands": [
+   "라네즈",
+   "에이지투웨니스",
+   "라로슈포제",
+   "로레알",
+   "메디힐",
+   "Mistine",
+   "궁중비책",
+   "ELL",
+   "bodorme",
+   "토리든",
+   "지본",
+   "BUV",
+   "더마펌",
+   "마오거핑",
+   "HBN",
+   "毕生之研",
+   "곡우",
+   "미구하라",
+   "린칭쉔",
+   "가복미"
+  ],
+  "companies": [
+   "티몰"
+  ],
+  "keywords": [
+   "광군제",
+   "중국 로컬 브랜드",
+   "이커머스 판매 순위",
+   "C뷰티"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "Mistine 선크림",
+    "brand": "Mistine",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "광군제가 끝나면서 티몰 화장품 판매가 크게 줄었지만 글로벌 브랜드와 중국 로컬 브랜드가 상위권을 지켰다.",
+  "key_fact_quote": "11월 티몰 화장품 시장은 광군제 종료 영향으로 전 품목에서 판매량이 감소한 가운데, 글로벌 브랜드와 중국 로컬 브랜드가 상위권을 유지했다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-5",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:25+00:00",
+ "had_body": true
+}

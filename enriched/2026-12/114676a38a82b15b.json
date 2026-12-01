@@ -1,0 +1,52 @@
+{
+ "doc_id": "114676a38a82b15b",
+ "source": "thebk",
+ "source_name": "뷰티경제",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.thebk.co.kr/news/articleView.html?idxno=312969",
+ "title": "K-Beauty Export Big Data Report (8): Children's Cosmetics Exports More Than Double as China Dominates Demand",
+ "summary": "South Korea\\'s children\\'s cosmetics exports recorded the fastest growth among major K-Beauty categories in October, more than doubling from a year earlier.According to Korea Customs Service trade data, exports of children\\'s cosmetic products reached $4.0 million in October 2026, representing a 104.8%",
+ "published_at": "2026-12-01T10:40:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR",
+   "CN",
+   "VN",
+   "IN",
+   "ID",
+   "AU",
+   "MY",
+   "HK",
+   "TH",
+   "PH",
+   "MN"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "어린이 화장품",
+   "K뷰티 수출",
+   "수출 집중도"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "한국 어린이 화장품 수출이 크게 늘었고 중국 의존도가 높다.",
+  "key_fact_quote": "South Korea's children's cosmetics exports recorded the fastest growth among major K-Beauty categories in October, more than doubling from a year earlier.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:25+00:00",
+ "had_body": true
+}

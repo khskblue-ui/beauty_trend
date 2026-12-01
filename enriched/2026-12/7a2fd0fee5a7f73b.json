@@ -1,0 +1,63 @@
+{
+ "doc_id": "7a2fd0fee5a7f73b",
+ "source": "premiumbeautynews",
+ "source_name": "Premium Beauty News",
+ "group": "global_trade",
+ "lang": "en",
+ "url": "https://www.premiumbeautynews.com/en/the-optimization-era-how-skincare,28628",
+ "title": "The Optimization Era: How skincare is moving beyond traditional beauty",
+ "summary": "The US skincare market is entering a new phase of transformation, combining strong commercial momentum with accelerating innovation. Prestige skincare sales grew by 9% in the first half of 2026, according to Circana, highlighting the category's remarkable dynamism. Fueled by the convergence of beauty, health, wellness and technology, consumers are embracing increasingly sophisticated approaches to skin performance, longevity and self-optimization. In its latest report, Beauty Amplified -... - Markets & trends",
+ "published_at": "2026-12-01T08:20:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "market_trend",
+  "countries": [
+   "US",
+   "KR"
+  ],
+  "brands": [
+   "Olive Young"
+  ],
+  "companies": [
+   "Circana",
+   "Spate",
+   "Olive Young"
+  ],
+  "keywords": [
+   "롱제비티 스킨케어",
+   "에스테틱 메디신",
+   "뉴로코스메틱",
+   "감각적 제형"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "미국 스킨케어 시장이 피부 최적화를 추구하는 새 단계로 들어서고 있다.",
+  "key_fact_quote": "The US skincare market is entering a new phase of transformation, combining strong commercial momentum with accelerating innovation.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "PDRN",
+    "quote": "Ingredients such as PDRN, exosomes and advanced peptides are gaining visibility, alongside increasingly sophisticated delivery technologies."
+   },
+   {
+    "name": "exosomes",
+    "quote": "Ingredients such as PDRN, exosomes and advanced peptides are gaining visibility, alongside increasingly sophisticated delivery technologies."
+   },
+   {
+    "name": "peptides",
+    "quote": "Ingredients such as PDRN, exosomes and advanced peptides are gaining visibility, alongside increasingly sophisticated delivery technologies."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:25+00:00",
+ "had_body": true
+}

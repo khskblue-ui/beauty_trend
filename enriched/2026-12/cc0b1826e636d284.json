@@ -1,0 +1,68 @@
+{
+ "doc_id": "cc0b1826e636d284",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100663",
+ "title": "톰·더마몰 공동 주최 ‘K-BEAUTY MEDICAL SUMMIT 2027’ 성료",
+ "summary": "홈 라이프스타일 솔루션 기업 앳홈(대표 양정호)이 전개하는 프라이빗 에스테틱 브랜드 톰(THOME)이 약국 채널에서 넓혀온 해외 소비자 접점을 바탕으로 피부 전문가들과 협력해 방한객 대상 홈케어 사업 확대에 속도를 낸다.톰은 지난달 29일 서울 송파구 롯데월드타워 31층 SKY31에서 피부 전문가 100여 명을 초청해 ‘K-BEAUTY MEDICAL SUMMIT 2027’을 성황리에 마쳤다고 1일 밝혔다. 톰과 피부전문기관 대상 B2B 유통 플랫폼 더마몰이 공동 주최한 이번 행사는 글로벌 미용의료 관광 시장의 변화를 공유하고 협업",
+ "published_at": "2026-12-01T10:31:16+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "event",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "톰",
+   "THOME",
+   "더마몰"
+  ],
+  "companies": [
+   "앳홈",
+   "뉴셀파마코리아",
+   "클리닉브릿지"
+  ],
+  "keywords": [
+   "뷰티 디바이스",
+   "홈케어",
+   "미용의료 관광"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "더 글로우",
+    "brand": "톰",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "톰과 더마몰이 피부 전문가를 초청해 방한객 홈케어 협업을 논의하는 서밋을 열었다.",
+  "key_fact_quote": "톰은 지난달 29일 서울 송파구 롯데월드타워 31층 SKY31에서 피부 전문가 100여 명을 초청해 ‘K-BEAUTY MEDICAL SUMMIT 2027’을 성황리에 마쳤다고 1일 밝혔다.",
+  "events": [
+   {
+    "name": "K-BEAUTY MEDICAL SUMMIT 2027",
+    "start_date": "2026-11-29",
+    "end_date": null,
+    "place": "서울 송파구 롯데월드타워 31층 SKY31",
+    "quote": "톰은 지난달 29일 서울 송파구 롯데월드타워 31층 SKY31에서 피부 전문가 100여 명을 초청해 ‘K-BEAUTY MEDICAL SUMMIT 2027’을 성황리에 마쳤다고 1일 밝혔다."
+   }
+  ],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:25+00:00",
+ "had_body": true
+}

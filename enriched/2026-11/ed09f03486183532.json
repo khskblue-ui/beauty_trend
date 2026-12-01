@@ -1,0 +1,69 @@
+{
+ "doc_id": "ed09f03486183532",
+ "source": "premiumbeautynews",
+ "source_name": "Premium Beauty News",
+ "group": "global_trade",
+ "lang": "en",
+ "url": "https://www.premiumbeautynews.com/en/croisette-calling-beyond-tfwa-why,28617",
+ "title": "Croisette calling: Beyond TFWA, why the fragrance industry rushes to Cannes?",
+ "summary": "From September 27 to October 1, TFWA World Exhibition & Conference 2026 brought together 482 exhibiting companies, including many of the world's leading travel retail brands, and welcomed a record 8,011 visitors from 185 countries. Yet these figures tell only part of the story. Alongside the official exhibition, an extensive parallel event has developed across Cannes, with hotels, private apartments and yachts along the Boulevard de la Croisette hosting a multitude of brands and industry... - Markets & trends",
+ "published_at": "2026-11-30T19:20:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "fragrance",
+  "event_type": "event",
+  "countries": [
+   "FR",
+   "CH",
+   "TH",
+   "US",
+   "IT"
+  ],
+  "brands": [
+   "Thomas De Monaco Parfums",
+   "Dusita",
+   "Ulrich Lang New York",
+   "Xerjoff",
+   "Jusbox Perfumes",
+   "Jacques Fath",
+   "Isabey",
+   "Issikae",
+   "Panouge",
+   "Granado"
+  ],
+  "companies": [
+   "Panouge Group",
+   "Luzi",
+   "Tax Free World Association"
+  ],
+  "keywords": [
+   "니치 향수",
+   "트래블 리테일",
+   "향수 전시회"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "TFWA 기간 칸 곳곳에서 향수 브랜드의 독립 행사가 열리며 허브와 위성 형태의 전시 모델이 자리 잡았다.",
+  "key_fact_quote": "The growing network of independent presentations throughout Cannes reinforces a hub-and-satellite model already established at Esxence in Milan and Pitti Fragranze in Florence .",
+  "events": [
+   {
+    "name": "TFWA World Exhibition & Conference 2026",
+    "start_date": "2026-09-27",
+    "end_date": "2026-10-01",
+    "place": "Cannes",
+    "quote": "From September 27 to October 1, TFWA World Exhibition & Conference 2026 brought together 482 exhibiting companies"
+   }
+  ],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:25+00:00",
+ "had_body": true
+}

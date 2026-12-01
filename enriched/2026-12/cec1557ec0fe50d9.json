@@ -1,0 +1,42 @@
+{
+ "doc_id": "cec1557ec0fe50d9",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.smedaily.co.kr/news/articleView.html?idxno=366847",
+ "title": "K뷰티 타고 날개 단 역직구…중소기업 새 수출 길로",
+ "summary": "올해 1~10월 전체 역직구 수출 에서 뷰티 제품이 차지하는 비중은 74.7%로 전년 동기(62.4%)보다 확대됐다. 기초화장품 수출 액은 11억7000만달러로 91.6% 증가했다. 건강기능식품과 가공식품 등 조제 식료품 수출 도 58.0...",
+ "published_at": "2026-12-01T11:04:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "역직구",
+   "기초화장품 수출",
+   "중소기업 수출"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "역직구 수출에서 뷰티 제품이 차지하는 비중이 커졌다.",
+  "key_fact_quote": "올해 1~10월 전체 역직구 수출 에서 뷰티 제품이 차지하는 비중은 74.7%로 전년 동기(62.4%)보다 확대됐다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:26+00:00",
+ "had_body": false
+}

@@ -1,0 +1,51 @@
+{
+ "doc_id": "f2a35a4856cd68a6",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509977",
+ "title": "프롬바이오 상한가·에이피알 짙은 花色… K-뷰티 수출 확대에 화장품 주...",
+ "summary": "글로벌 브랜드의 신제품 출시와 제품군 확대가 이어지면 관련 부자재 업체들의 공급 기회도 늘어날 수 있다. 바이오·기능성 화장품 및 피부 관련 기술 분야에서는 엘앤씨바이오와 에이에스텍, 아이큐어, 강스템바이오텍...",
+ "published_at": "2026-12-01T13:52:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "에이피알"
+  ],
+  "companies": [
+   "프롬바이오",
+   "에이피알",
+   "엘앤씨바이오",
+   "에이에스텍",
+   "아이큐어",
+   "강스템바이오텍"
+  ],
+  "keywords": [
+   "화장품 주식",
+   "K뷰티 수출",
+   "부자재"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "K뷰티 수출 확대로 화장품 관련 주가가 올랐다.",
+  "key_fact_quote": "글로벌 브랜드의 신제품 출시와 제품군 확대가 이어지면 관련 부자재 업체들의 공급 기회도 늘어날 수 있다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:26+00:00",
+ "had_body": false
+}

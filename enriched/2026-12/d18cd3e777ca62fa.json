@@ -1,0 +1,53 @@
+{
+ "doc_id": "d18cd3e777ca62fa",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100657",
+ "title": "K-뷰티 수출 136.5억 달러 34.6%↑ 역대 최대",
+ "summary": "올해 1월 1일부터 11월 19일까지 K-뷰티 수출이 136.5억 달러를 기록하며 같은 기간 기준 역대 최대치를 경신했다. 지난해 같은 기간보다 34.6% 늘어난 수치로, 이미 지난해 연간 실적(116.1억 달러)을 넘어섰으며 같은 기간 기준 4년 연속 성장세를 이어갔다.관세청이 25일 발표한 수출 1조 달러 달성 시점 기준 K-소비재 수출 집계에 따르면, K-뷰티 수출 증가율(34.6%)은 지난해 연간 증가율(11.5%)을 크게 웃돌았다. K-뷰티 증가액(+35.1억 달러)은 전체 K-소비재 수출 증가액(+50.7억 달러)의 69",
+ "published_at": "2026-12-01T10:08:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR",
+   "US",
+   "CN",
+   "JP",
+   "GB",
+   "NL",
+   "RU",
+   "PL",
+   "TW"
+  ],
+  "brands": [],
+  "companies": [
+   "관세청"
+  ],
+  "keywords": [
+   "K-뷰티 수출",
+   "기초화장품",
+   "향수 수출",
+   "유럽 시장 확대"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "K-뷰티 수출이 같은 기간 기준 역대 최대치를 경신했다.",
+  "key_fact_quote": "올해 1월 1일부터 11월 19일까지 K-뷰티 수출이 136.5억 달러를 기록하며 같은 기간 기준 역대 최대치를 경신했다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-5",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:25+00:00",
+ "had_body": true
+}

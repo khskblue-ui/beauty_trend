@@ -1,0 +1,50 @@
+{
+ "doc_id": "f0d9ba07e6cd9de1",
+ "source": "ifra_news",
+ "source_name": "IFRA News",
+ "group": "regulation",
+ "lang": "en",
+ "url": "https://ifrafragrance.org/latest-updates/ifra-news/twelve-notes-of-christmas-build-a-festive-fragrance-accord-with-ifra",
+ "title": "Twelve notes of Christmas: build a festive fragrance accord with IFRA",
+ "summary": "Every weekday from 1 to 16 December, unwrap a present on one fragrance ingredient and build a festive accord, from the first top note to the base.",
+ "published_at": "2026-12-01T09:00:00+09:00",
+ "date_source": "page",
+ "evidence_grade": "headline",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "fragrance",
+  "event_type": "event",
+  "countries": [],
+  "brands": [],
+  "companies": [
+   "IFRA"
+  ],
+  "keywords": [
+   "향료 원료 교육",
+   "어코드",
+   "홀리데이 향"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "IFRA가 평일마다 향료 원료 하나씩을 소개하며 연말 어코드를 완성하는 캠페인을 진행한다.",
+  "key_fact_quote": "Every weekday from 1 to 16 December, unwrap a present on one fragrance ingredient and build a festive accord, from the first top note to the base.",
+  "events": [
+   {
+    "name": "Twelve notes of Christmas",
+    "start_date": "2026-12-01",
+    "end_date": "2026-12-16",
+    "place": null,
+    "quote": "Every weekday from 1 to 16 December, unwrap a present on one fragrance ingredient and build a festive accord, from the first top note to the base."
+   }
+  ],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:25+00:00",
+ "had_body": false
+}

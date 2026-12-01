@@ -1,0 +1,58 @@
+{
+ "doc_id": "73cde9eb7b4daa9c",
+ "source": "cosinkorea",
+ "source_name": "코스인코리아",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "http://www.cosinkorea.com/news/article.html?no=58849",
+ "title": "디엠코스메틱스, ‘2026 코스모프로프 아시아 홍콩에서 글로벌 시장 공략",
+ "summary": "[코스인코리아닷컴 길태윤 기자]화장품 전문 제조기업 ㈜디엠코스메틱스(DM COSMETICS)가 지난달 11월 10일부터 13일까지 홍콩에서 열린 ‘2026 코스모프로프 아시아 홍콩(Cosmoprof Asia Hong Kong 2026)’을 참관하며 글로벌 시장 확대를 위한 행보에 나섰다. 제29회를 맞은…",
+ "published_at": "2026-12-01T12:02:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "event",
+  "countries": [
+   "KR",
+   "HK"
+  ],
+  "brands": [
+   "나어릴때",
+   "NAEORILTTAE"
+  ],
+  "companies": [
+   "디엠코스메틱스",
+   "DM COSMETICS"
+  ],
+  "keywords": [
+   "화장품 OEM·ODM",
+   "뷰티 박람회",
+   "중앙아시아 시장",
+   "프라이빗 라벨"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "디엠코스메틱스가 코스모프로프 아시아 홍콩을 참관하며 신규 고객사 확보와 해외 판로 개척에 나섰다.",
+  "key_fact_quote": "[코스인코리아닷컴 길태윤 기자] 화장품 전문 제조기업 ㈜디엠코스메틱스(DM COSMETICS)가 지난달 11월 10일부터 13일까지 홍콩에서 열린 ‘2026 코스모프로프 아시아 홍콩(Cosmoprof Asia Hong Kong 2026)’을 참관하며 글로벌 시장 확대를 위한 행보에 나섰다.",
+  "events": [
+   {
+    "name": "2026 코스모프로프 아시아 홍콩(Cosmoprof Asia Hong Kong 2026)",
+    "start_date": "2026-11-10",
+    "end_date": "2026-11-13",
+    "place": "홍콩",
+    "quote": "[코스인코리아닷컴 길태윤 기자] 화장품 전문 제조기업 ㈜디엠코스메틱스(DM COSMETICS)가 지난달 11월 10일부터 13일까지 홍콩에서 열린 ‘2026 코스모프로프 아시아 홍콩(Cosmoprof Asia Hong Kong 2026)’을 참관하며 글로벌 시장 확대를 위한 행보에 나섰다."
+   }
+  ],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:26+00:00",
+ "had_body": true
+}

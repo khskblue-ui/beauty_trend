@@ -1,0 +1,41 @@
+{
+ "doc_id": "7f698bbe31c6d86e",
+ "source": "mfds_press",
+ "source_name": "식약처 보도자료",
+ "group": "regulation",
+ "lang": "ko",
+ "url": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50555",
+ "title": "화장품이 막힌 코를 뻥 화장품 부당광고 속지마세요",
+ "summary": "",
+ "published_at": "2026-12-01T08:18:46+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "regulation",
+  "event_type": "regulation",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "부당광고",
+   "화장품 광고 규제"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "화장품 부당광고에 속지 말라는 당국의 안내가 나왔다.",
+  "key_fact_quote": "화장품이 막힌 코를 뻥 화장품 부당광고 속지마세요",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:25+00:00",
+ "had_body": false
+}

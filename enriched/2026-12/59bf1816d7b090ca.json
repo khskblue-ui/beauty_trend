@@ -1,0 +1,66 @@
+{
+ "doc_id": "59bf1816d7b090ca",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.sedaily.com/article/20121069?ref=naver",
+ "title": "롯데백화점, 자체 브랜드 ‘엘트리넬’ 출시 ...프리미엄 뷰티 시장 공략",
+ "summary": "롯데백화점은 자체 프리미엄 뷰티 브랜드 ‘엘트리넬’을 출시 한다고 1일 밝혔다. 그동안 쌓아온 고객... 첫 상품은 미백과 주름 개선 기능성을 갖춘 2중 기능성 화장품 인 ‘NAD+ PDRN 럭스 글로우 리프팅 크림 마스크’...",
+ "published_at": "2026-12-01T10:07:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "엘트리넬"
+  ],
+  "companies": [
+   "롯데백화점"
+  ],
+  "keywords": [
+   "자체 브랜드",
+   "프리미엄 뷰티",
+   "미백 주름 개선 기능성",
+   "크림 마스크"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "NAD+ PDRN 럭스 글로우 리프팅 크림 마스크",
+    "brand": "엘트리넬",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "첫 상품은 미백과 주름 개선 기능성을 갖춘 2중 기능성 화장품 인 ‘NAD+ PDRN 럭스 글로우 리프팅 크림 마스크’",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "롯데백화점이 자체 프리미엄 뷰티 브랜드 엘트리넬을 출시하고 미백과 주름 개선 기능성 크림 마스크를 첫 상품으로 내놨다.",
+  "key_fact_quote": "롯데백화점은 자체 프리미엄 뷰티 브랜드 ‘엘트리넬’을 출시 한다고 1일 밝혔다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "NAD+",
+    "quote": "첫 상품은 미백과 주름 개선 기능성을 갖춘 2중 기능성 화장품 인 ‘NAD+ PDRN 럭스 글로우 리프팅 크림 마스크’"
+   },
+   {
+    "name": "PDRN",
+    "quote": "첫 상품은 미백과 주름 개선 기능성을 갖춘 2중 기능성 화장품 인 ‘NAD+ PDRN 럭스 글로우 리프팅 크림 마스크’"
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-5",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:25+00:00",
+ "had_body": false
+}

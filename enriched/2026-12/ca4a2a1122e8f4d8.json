@@ -1,0 +1,63 @@
+{
+ "doc_id": "ca4a2a1122e8f4d8",
+ "source": "cosmorning",
+ "source_name": "코스모닝",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.cosmorning.com/news/article.html?no=54087",
+ "title": "코스맥스, 압타머·리포좀 결합한 ‘압타좀’ 개발",
+ "summary": "코스맥스가 화장품 성분 전달체인 ‘압타좀(Aptasome)’ 개발에 나선다. 압타머의 선택적 표적 인식 기능과 리포좀의 성분 전달 기술을 결합해 피부 고민별 맞춤형 화장품 소재를 개발할 전략이다. 압타좀은 압타머(Aptamer)와 리포좀(Liposome)을 결합한 물질을 가리킨다. 압타머는 특정 물…",
+ "published_at": "2026-12-01T10:49:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "ingredient",
+  "event_type": "ingredient",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "코스맥스",
+   "츌립앤사이언스",
+   "유니원팜젠"
+  ],
+  "keywords": [
+   "성분 전달체",
+   "바이오 소재",
+   "맞춤형 화장품"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "코스맥스가 압타머와 리포좀을 결합한 성분 전달체 압타좀 개발에 나선다.",
+  "key_fact_quote": "코스맥스가 화장품 성분 전달체인 ‘압타좀(Aptasome)’ 개발에 나선다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "압타좀",
+    "quote": "코스맥스가 화장품 성분 전달체인 ‘압타좀(Aptasome)’ 개발에 나선다."
+   },
+   {
+    "name": "압타머",
+    "quote": "압타좀은 압타머(Aptamer)와 리포좀(Liposome)을 결합한 물질을 가리킨다."
+   },
+   {
+    "name": "리포좀",
+    "quote": "압타좀은 압타머(Aptamer)와 리포좀(Liposome)을 결합한 물질을 가리킨다."
+   },
+   {
+    "name": "PDRN",
+    "quote": "코스맥스 관계자는 “최근 PDRN 등 바이오 기술 기반 화장품 소재에 대한 글로벌 시장의 관심이 높아지고 있다”며 “코스맥스가 축적해 온 화장품 소재·제형 연구 역량에 외부 전문기업의 노하우를 결합해 차별화한 스킨케어 기술을 개발해 나가겠다”고 말했다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:26+00:00",
+ "had_body": true
+}

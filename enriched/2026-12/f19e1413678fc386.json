@@ -1,0 +1,44 @@
+{
+ "doc_id": "f19e1413678fc386",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.aitimes.kr/news/articleView.html?idxno=42979",
+ "title": "K - 뷰티 수출 , AI가 돕는다…복지부, 화장품 수출 통합정보 플랫폼 '코스...",
+ "summary": "규제와 수출 절차, 시장 동향을 인공지능(AI)으로 분석하고 관련 업무까지 지원받을 수 있게 됐다. 보건복지부(장관 정은경)는 중소 화장품 기업의 해외시장 진출을 지원하기 위한 AI 기반 수출 통합정보 플랫폼...",
+ "published_at": "2026-12-01T19:38:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "보건복지부"
+  ],
+  "keywords": [
+   "화장품 수출 지원",
+   "AI 플랫폼",
+   "중소 화장품 기업"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "보건복지부가 중소 화장품 기업을 위한 AI 기반 수출 정보 플랫폼을 내놓았다.",
+  "key_fact_quote": "규제와 수출 절차, 시장 동향을 인공지능(AI)으로 분석하고 관련 업무까지 지원받을 수 있게 됐다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:26+00:00",
+ "had_body": false
+}

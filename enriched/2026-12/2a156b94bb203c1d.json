@@ -1,0 +1,45 @@
+{
+ "doc_id": "2a156b94bb203c1d",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=370933",
+ "title": "롯데온, '2026 뷰티어워즈' 진행…베스트셀러·라이징 브랜드 소개",
+ "summary": "베스트셀러와 브랜드 별 특별 혜택을 소개한다고 1일 밝혔다. 이번 행사는 실제 고객 구매 데이터를 통해 올... 바디케어 부문은 록시땅의 아몬드 샤워오일, 향수 부문은 디올의 미스 디올 블루밍 부케 오 드 뚜왈렛이...",
+ "published_at": "2026-12-01T09:10:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "향수 브랜드",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "롯데온"
+  ],
+  "keywords": [
+   "뷰티 어워즈",
+   "온라인 뷰티 프로모션",
+   "베스트셀러"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "events": [],
+  "ingredients": [],
+  "key_fact": null,
+  "key_fact_quote": null,
+  "dropped": []
+ },
+ "model": null,
+ "prompt_version": "enrich-v3",
+ "copied_from": "4e124df7ebce974f",
+ "enriched_at": "2026-12-01T21:35:26+00:00",
+ "had_body": false
+}

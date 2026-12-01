@@ -1,0 +1,55 @@
+{
+ "doc_id": "3911aecdf51feddb",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100654",
+ "title": "K-뷰티 수출 지형 변화…5천만불 이상 수출기업 수 10년 새 4배",
+ "summary": "우리나라가 사상 처음으로 연간 수출 1조 달러 시대를 연 가운데, 올해 역대 최대 수출실적을 경신한 K-뷰티는 신규 기업들이 주요 수출 주체로 떠오르고, 수출시장이 다변화되는 등 수출 지형이 크게 개선되고 있다는 분석이 나왔다.한국무역협회(KITA, 회장 윤진식) 국제무역통상연구원이 29일(일) 발표한 ‘K-뷰티 수출 지형 변화와 주요 시장별 진출 전략’ 보고서에 따르면, 2025년 화장품 수출기업의 60.3%는 2020년 이후 처음 수출을 시작한 기업으로, 이들이 전체 수출액의 30.2%를 차지했다. 수출 상위 50개사 중에서도",
+ "published_at": "2026-12-01T09:36:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR",
+   "US",
+   "CN",
+   "HK",
+   "JP",
+   "RU",
+   "PL",
+   "AE",
+   "VN",
+   "ID",
+   "SA"
+  ],
+  "brands": [],
+  "companies": [
+   "한국무역협회"
+  ],
+  "keywords": [
+   "K-뷰티 수출",
+   "수출시장 다변화",
+   "신규 수출기업",
+   "온라인 판매"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "신규 기업이 K-뷰티 수출의 주요 주체로 떠오르고 수출시장이 다변화됐다는 분석이 나왔다.",
+  "key_fact_quote": "우리나라가 사상 처음으로 연간 수출 1조 달러 시대를 연 가운데, 올해 역대 최대 수출실적을 경신한 K-뷰티는 신규 기업들이 주요 수출 주체로 떠오르고, 수출시장이 다변화되는 등 수출 지형이 크게 개선되고 있다는 분석이 나왔다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:25+00:00",
+ "had_body": true
+}

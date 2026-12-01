@@ -1,0 +1,47 @@
+{
+ "doc_id": "500adede336a03cf",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.smedaily.co.kr/news/articleView.html?idxno=366842",
+ "title": "고객 데이터로 화장품 기획한 롯데百",
+ "summary": "롯데백화점이 프리미엄 뷰티 브랜드 '엘트리넬'을 출시 하면서 백화점 업계의 자체 화장품 사업 경쟁도 다시 주목받고 있다. 롯데백화점은 1일 자체 프리미엄 뷰티 브랜드 엘트리넬(ELTRINEL)을 선보였다. 백화점이 보유한...",
+ "published_at": "2026-12-01T10:52:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "엘트리넬"
+  ],
+  "companies": [
+   "롯데백화점"
+  ],
+  "keywords": [
+   "자체 브랜드",
+   "프리미엄 뷰티",
+   "홈 에스테틱",
+   "백화점 PB"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "롯데백화점이 자체 프리미엄 뷰티 브랜드 엘트리넬을 선보였다.",
+  "key_fact_quote": "롯데백화점은 1일 자체 프리미엄 뷰티 브랜드 엘트리넬(ELTRINEL)을 선보였다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-6",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:26+00:00",
+ "had_body": false
+}

@@ -1,0 +1,48 @@
+{
+ "doc_id": "402c8c69c5c62b13",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.viva100.com/article/20261201500138",
+ "title": "롯데百, 자체 프리미엄 뷰티 브랜드 ‘엘트리넬’ 론칭… 홈 에스테틱 ...",
+ "summary": "고객들이 선호하는 고영양·고기능성 화장품 과 간편한 사용성을 핵심 가치로 삼았다. 백화점 우수... 2027년부터는 스킨케어 상품을 순차적으로 출시 해 브랜드 라인업을 넓힌다는 계획이다. 정수연 롯데백화점...",
+ "published_at": "2026-12-01T08:48:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "엘트리넬"
+  ],
+  "companies": [
+   "롯데백화점"
+  ],
+  "keywords": [
+   "프리미엄 뷰티",
+   "홈 에스테틱",
+   "자체 브랜드",
+   "랩핑 시트 마스크"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "events": [],
+  "ingredients": [],
+  "key_fact": null,
+  "key_fact_quote": null,
+  "dropped": []
+ },
+ "model": null,
+ "prompt_version": "enrich-v3",
+ "copied_from": "988b50659ded6dca",
+ "enriched_at": "2026-12-01T21:30:15+00:00",
+ "had_body": false
+}

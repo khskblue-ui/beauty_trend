@@ -1,0 +1,43 @@
+{
+ "doc_id": "631c4b9a4b129a21",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://weeklytrade.co.kr/news/view.html?section=1&category=3&item=&no=102512",
+ "title": "K - 뷰티 타고 ‘역직구 수출 ’ 질주… 10개월 만에 작년 실적 넘었다",
+ "summary": "올해 1~10월 역직구 수출 에서 K - 뷰티 가 차지한 비중은 74.7%로 전년 동기(62.4%)보다 12.3%포인트 높아졌다. 기초화장품 수출 은 11억7000만 달러로 91.6% 증가했다. 기초화장품과 마스크팩, 세정용 제품, 헤어케어 등 4개...",
+ "published_at": "2026-12-01T11:16:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "역직구 수출",
+   "K뷰티 수출",
+   "기초화장품",
+   "마스크팩"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "역직구 수출에서 K뷰티 비중이 커지며 올해 실적이 작년을 넘었다.",
+  "key_fact_quote": "올해 1~10월 역직구 수출 에서 K - 뷰티 가 차지한 비중은 74.7%로 전년 동기(62.4%)보다 12.3%포인트 높아졌다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-6",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:26+00:00",
+ "had_body": false
+}

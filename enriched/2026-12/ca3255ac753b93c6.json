@@ -1,0 +1,54 @@
+{
+ "doc_id": "ca3255ac753b93c6",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.ppss.kr/news/articleView.html?idxno=324031",
+ "title": "미샤, 화장품 넘어 홈뷰티 기기까지...글로벌 뷰티 디바이스 시장 공략",
+ "summary": "미샤는 이번 신제품 을 시작으로 기존 화장품 중심의 제품군을 미용기기까지 확대하고 글로벌 시장에서 새로운 성장동력을 확보할 계획이다. 가정용 피부관리기인 'RF 써마 프로'는 1.0MHz(메가헤르츠), 0.9MHz, 0.7MHz 등 세...",
+ "published_at": "2026-12-01T10:57:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "미샤"
+  ],
+  "companies": [],
+  "keywords": [
+   "뷰티 디바이스",
+   "홈뷰티",
+   "고주파 기기"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "RF 써마 프로",
+    "brand": "미샤",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "미샤는 이번 신제품 을 시작으로 기존 화장품 중심의 제품군을 미용기기까지 확대하고 글로벌 시장에서 새로운 성장동력을 확보할 계획이다.",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "미샤가 가정용 피부관리기를 시작으로 미용기기까지 제품군을 넓혀 글로벌 시장을 공략한다.",
+  "key_fact_quote": "미샤는 이번 신제품 을 시작으로 기존 화장품 중심의 제품군을 미용기기까지 확대하고 글로벌 시장에서 새로운 성장동력을 확보할 계획이다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:26+00:00",
+ "had_body": false
+}

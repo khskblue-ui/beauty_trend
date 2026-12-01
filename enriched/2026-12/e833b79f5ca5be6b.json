@@ -1,0 +1,67 @@
+{
+ "doc_id": "e833b79f5ca5be6b",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.techm.kr/news/articleView.html?idxno=157944",
+ "title": "12월 '뷰티 대전'...쿠팡·11번가·롯데온, 연말 결산 세일 총력전",
+ "summary": "쿠팡, 71개 브랜드 총출동 '메가뷰티쇼'...주중·주말 최대 반값 공세 쿠팡은 오는 20일까지 약 3주간 연말... 베이스 메이크업 1위 입생로랑 메쉬 핑크 쿠션 구매 고객에게는 향수 리브르 오 드 빠르펭 미니를, 립스틱 1위...",
+ "published_at": "2026-12-01T14:54:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "향수 브랜드",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "입생로랑"
+  ],
+  "companies": [
+   "쿠팡",
+   "11번가",
+   "롯데온"
+  ],
+  "keywords": [
+   "연말 뷰티 세일",
+   "이커머스 할인 행사",
+   "증정 프로모션"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "메쉬 핑크 쿠션",
+    "brand": "입생로랑",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "리브르 오 드 빠르펭",
+    "brand": null,
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "쿠팡과 11번가, 롯데온이 12월 연말 결산 뷰티 세일 경쟁에 나섰다.",
+  "key_fact_quote": "12월 '뷰티 대전'...쿠팡·11번가·롯데온, 연말 결산 세일 총력전",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-5",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:26+00:00",
+ "had_body": false
+}

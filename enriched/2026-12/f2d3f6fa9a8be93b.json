@@ -1,0 +1,46 @@
+{
+ "doc_id": "f2d3f6fa9a8be93b",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.munhwa.com/article/11635372?ref=naver",
+ "title": "미샤도 뷰티 디바이스 출시…26년 업력 살려 미용 기기 시장 진출",
+ "summary": "에이블씨엔씨의 화장품 브랜드 미샤가 미용 기기(뷰티 디바이스) 시장에 진출한다. 에이블씨엔씨는 미샤가... 신유정 에이블씨엔씨 대표는 “이번 신제품 을 통해 미샤가 제안하는 뷰티 경험의 범위를 넓히고 글로벌...",
+ "published_at": "2026-12-01T11:51:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "미샤"
+  ],
+  "companies": [
+   "에이블씨엔씨"
+  ],
+  "keywords": [
+   "뷰티 디바이스",
+   "미용 기기",
+   "사업 확장"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "미샤가 미용 기기 시장에 진출한다.",
+  "key_fact_quote": "에이블씨엔씨의 화장품 브랜드 미샤가 미용 기기(뷰티 디바이스) 시장에 진출한다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:26+00:00",
+ "had_body": false
+}

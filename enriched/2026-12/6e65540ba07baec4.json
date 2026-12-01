@@ -1,0 +1,48 @@
+{
+ "doc_id": "6e65540ba07baec4",
+ "source": "wwd",
+ "source_name": "WWD Beauty",
+ "group": "global_trade",
+ "lang": "en",
+ "url": "https://wwd.com/beauty-industry-news/beauty-features/medical-aesthetics-boom-galderma-zo-acquisitions-1239464031/",
+ "title": "Medical Aesthetics Booms: Galderma’s ZO Skin Health Acquisition Signals Strategic Surge in Science-Backed Skin Care",
+ "summary": "With Galderma’s $1.5 billion acquisition of ZO Skin Health, increased interest from strategics and private equity, and the rise of GLP-1s and peptides, the medical aesthetics and professional skin care space is primed for significant expansion.",
+ "published_at": "2026-12-01T14:00:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "headline",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "business",
+  "countries": [],
+  "brands": [],
+  "companies": [
+   "Galderma",
+   "ZO Skin Health"
+  ],
+  "keywords": [
+   "메디컬 에스테틱",
+   "전문가용 스킨케어",
+   "펩타이드"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "갈더마의 ZO 스킨 헬스 인수로 메디컬 에스테틱과 전문가용 스킨케어 시장이 확대될 전망이다.",
+  "key_fact_quote": "Medical Aesthetics Booms: Galderma’s ZO Skin Health Acquisition Signals Strategic Surge in Science-Backed Skin Care",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "peptides",
+    "quote": "the rise of GLP-1s and peptides, the medical aesthetics and professional skin care space is primed for significant expansion."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:26+00:00",
+ "had_body": false
+}

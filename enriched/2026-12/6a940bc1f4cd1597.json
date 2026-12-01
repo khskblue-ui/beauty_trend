@@ -1,0 +1,51 @@
+{
+ "doc_id": "6a940bc1f4cd1597",
+ "source": "cosinkorea",
+ "source_name": "코스인코리아",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "http://www.cosinkorea.com/news/article.html?no=58844",
+ "title": "대한피부연구학회, ‘2027 34th KSID Annual Meeting’ 개최",
+ "summary": "[코스인코리아닷컴 김민석 기자]대한피부연구학회는 2027년 3월 25일(목)부터 27일(토)까지 부산 웨스틴 조선 부산에서 제34차 KSID 연례학술대회를 개최한다고 밝혔다. 이번 학술대회는 “Riding the New Wave of Skin Science”를 주제로, 국내외 연구자들이 피부과학의 최신 성과…",
+ "published_at": "2026-12-01T10:21:14+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "event",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "대한피부연구학회"
+  ],
+  "keywords": [
+   "피부과학",
+   "학술대회"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "대한피부연구학회가 부산에서 연례학술대회를 열고 초록 접수와 사전등록을 받고 있다.",
+  "key_fact_quote": "[코스인코리아닷컴 김민석 기자] 대한피부연구학회는 2027년 3월 25일(목)부터 27일(토)까지 부산 웨스틴 조선 부산에서 제34차 KSID 연례학술대회를 개최한다고 밝혔다.",
+  "events": [
+   {
+    "name": "제34차 KSID 연례학술대회",
+    "start_date": "2027-03-25",
+    "end_date": "2027-03-27",
+    "place": "웨스틴 조선 부산",
+    "quote": "[코스인코리아닷컴 김민석 기자] 대한피부연구학회는 2027년 3월 25일(목)부터 27일(토)까지 부산 웨스틴 조선 부산에서 제34차 KSID 연례학술대회를 개최한다고 밝혔다."
+   }
+  ],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:25+00:00",
+ "had_body": true
+}

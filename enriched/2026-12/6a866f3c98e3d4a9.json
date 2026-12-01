@@ -1,0 +1,68 @@
+{
+ "doc_id": "6a866f3c98e3d4a9",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.newsis.com/view/NISX20261201_0003889802",
+ "title": "롯데온이 꼽은 올해의 뷰티는…전통의 설화수·SK-II 강세 속 신흥 브랜...",
+ "summary": "퍼스널케어와 향수 부문에서도 주요 브랜드 가 이름을 올렸다. 헤어케어에서는 아베다의 인바티 리터 샴푸, 출산·베이비 케어에서는 비오템의 비오베르제뛰르 튼살 크림이 선정됐다. 바디케어는 록시땅의 아몬드...",
+ "published_at": "2026-12-01T09:20:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "향수 브랜드",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "설화수",
+   "SK-II",
+   "아베다",
+   "비오템",
+   "록시땅"
+  ],
+  "companies": [
+   "롯데온"
+  ],
+  "keywords": [
+   "온라인 뷰티 어워드",
+   "프리미엄 스킨케어"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "인바티 리터 샴푸",
+    "brand": "아베다",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "비오베르제뛰르 튼살 크림",
+    "brand": "비오템",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "롯데온이 꼽은 올해의 뷰티에서 설화수와 SK-II 등 전통 브랜드가 강세를 보였다.",
+  "key_fact_quote": "롯데온이 꼽은 올해의 뷰티는…전통의 설화수·SK-II 강세 속 신흥 브랜...",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:25+00:00",
+ "had_body": false
+}

@@ -1,0 +1,44 @@
+{
+ "doc_id": "ee02281b57a9801d",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.popcornnews.net/news/articleView.html?idxno=142171",
+ "title": "롯데온, 1~10월 판매 데이터 결산 '2026 뷰티어워즈' 진행",
+ "summary": "이번 행사는 스킨케어부터 메이크업, 퍼스널케어, 향수 까지 세부 부문별 1위 제품을 가려내고, 3년 연속 상위권을 지킨 스테디셀러와 신흥 브랜드 를 함께 조망하기 위해 마련됐다. 스킨케어 부문에서는 보습과 기능성...",
+ "published_at": "2026-12-01T07:02:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "향수 브랜드",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "롯데온"
+  ],
+  "keywords": [
+   "뷰티 어워즈",
+   "스테디셀러",
+   "신흥 브랜드"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "롯데온이 판매 데이터로 부문별 1위 제품과 스테디셀러를 가리는 뷰티어워즈를 진행한다.",
+  "key_fact_quote": "이번 행사는 스킨케어부터 메이크업, 퍼스널케어, 향수 까지 세부 부문별 1위 제품을 가려내고, 3년 연속 상위권을 지킨 스테디셀러와 신흥 브랜드 를 함께 조망하기 위해 마련됐다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-5",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:25+00:00",
+ "had_body": false
+}

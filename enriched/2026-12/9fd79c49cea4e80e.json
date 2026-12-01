@@ -1,0 +1,47 @@
+{
+ "doc_id": "9fd79c49cea4e80e",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090153",
+ "title": "아모레퍼시픽 오딧세이 '퍼퓸 바디워시' 출시…중년 남성 체취↓",
+ "summary": "소비자는 로맨틱 라인의 시그니처 향을 적용해 향수 를 사용하지 않아도 시트러스 플로럴 향을 느낄 수 있다. 신제품 은 여드름성 피부를 완화하는 데 도움을 주는 화장품으로 피부 일차자극 및 안자극 테스트를 완료했다....",
+ "published_at": "2026-12-01T17:04:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "향수 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "body",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "오딧세이"
+  ],
+  "companies": [
+   "아모레퍼시픽"
+  ],
+  "keywords": [
+   "퍼퓸 바디워시",
+   "남성 체취 관리",
+   "바디케어"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "events": [],
+  "ingredients": [],
+  "key_fact": null,
+  "key_fact_quote": null,
+  "dropped": []
+ },
+ "model": null,
+ "prompt_version": "enrich-v3",
+ "copied_from": "702757cd39285504",
+ "enriched_at": "2026-12-01T21:35:26+00:00",
+ "had_body": false
+}

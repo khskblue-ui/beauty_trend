@@ -1,0 +1,47 @@
+{
+ "doc_id": "287422710905a4ee",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://theviewers.co.kr/View.aspx?No=4337165",
+ "title": "[유통갤러리] 롯데百, 뷰티 브랜드 ‘엘트리넬’ 론칭 外",
+ "summary": "이번 신제품 은 중년 남성을 비롯한 남성 고객의 일상 속 체취 고민을 고려해 개발한 퍼퓸 바디워시다.... 1996년부터 30년간 사랑받아 온 로맨틱 라인의 시그니처 향을 적용해 별도의 향수 를 사용하지 않아도 은은한...",
+ "published_at": "2026-12-01T09:40:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "향수 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "엘트리넬"
+  ],
+  "companies": [
+   "롯데백화점"
+  ],
+  "keywords": [
+   "홈 에스테틱",
+   "프리미엄 홈케어",
+   "백화점 자체 브랜드"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "events": [],
+  "ingredients": [],
+  "key_fact": null,
+  "key_fact_quote": null,
+  "dropped": []
+ },
+ "model": null,
+ "prompt_version": "enrich-v3",
+ "copied_from": "8f354b12b8c70321",
+ "enriched_at": "2026-12-01T21:35:26+00:00",
+ "had_body": false
+}

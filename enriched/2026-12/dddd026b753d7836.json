@@ -1,0 +1,64 @@
+{
+ "doc_id": "dddd026b753d7836",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://view.asiae.co.kr/article/2026113021324053448",
+ "title": "K뷰티 수출 신기록…올리브영+에이피알 매출 '10조' 눈앞",
+ "summary": "의료기기 신제품 '메디큐브 맥스트리'도 선보일 계획이다. 조선미녀를 키운 구다이글로벌은 티르티르와 서린컴퍼니 등을 인수하며 브랜드 포트폴리오를 넓혔다. 올해는 미국 화장품 유통사 한성USA 지분을...",
+ "published_at": "2026-12-01T08:54:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR",
+   "US"
+  ],
+  "brands": [
+   "메디큐브",
+   "조선미녀",
+   "티르티르"
+  ],
+  "companies": [
+   "올리브영",
+   "에이피알",
+   "구다이글로벌",
+   "티르티르",
+   "서린컴퍼니",
+   "한성USA"
+  ],
+  "keywords": [
+   "K뷰티 수출",
+   "뷰티 디바이스",
+   "브랜드 인수"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "메디큐브 맥스트리",
+    "brand": "메디큐브",
+    "launch_date": null,
+    "launch_status": "upcoming",
+    "launch_quote": "의료기기 신제품 '메디큐브 맥스트리'도 선보일 계획이다.",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "구다이글로벌이 브랜드 인수로 포트폴리오를 넓혔다.",
+  "key_fact_quote": "조선미녀를 키운 구다이글로벌은 티르티르와 서린컴퍼니 등을 인수하며 브랜드 포트폴리오를 넓혔다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:25+00:00",
+ "had_body": false
+}

@@ -1,0 +1,53 @@
+{
+ "doc_id": "ee24dca8e84e78ec",
+ "source": "wwd",
+ "source_name": "WWD Beauty",
+ "group": "global_trade",
+ "lang": "en",
+ "url": "https://wwd.com/beauty-industry-news/hair/shark-beauty-travel-hair-dryer-1239470581/",
+ "title": "Shark Beauty Unveils Travel Hair Dryer",
+ "summary": "The dual-voltage Shark Jet hair dryer delivers full-size power in a smartphone-sized design, launching in six colorways and two configurations.",
+ "published_at": "2026-12-01T22:00:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "headline",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "hair",
+  "event_type": "product_launch",
+  "countries": [],
+  "brands": [
+   "Shark Beauty"
+  ],
+  "companies": [
+   "Shark Beauty"
+  ],
+  "keywords": [
+   "여행용 헤어드라이어",
+   "헤어 기기"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "Shark Jet",
+    "brand": "Shark Beauty",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "Shark Beauty Unveils Travel Hair Dryer",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "샤크 뷰티가 스마트폰 크기의 여행용 헤어드라이어를 선보였다.",
+  "key_fact_quote": "The dual-voltage Shark Jet hair dryer delivers full-size power in a smartphone-sized design, launching in six colorways and two configurations.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:26+00:00",
+ "had_body": false
+}

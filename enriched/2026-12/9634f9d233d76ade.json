@@ -1,0 +1,44 @@
+{
+ "doc_id": "9634f9d233d76ade",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.edaily.co.kr/News/Read?newsId=01958166645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+ "title": "진코스텍, 두바이 뷰티월드 참가…글로벌 고객사 발굴",
+ "summary": "진코스텍은 글로벌 화장품 기업과 유럽 소재 브랜드사 등을 대상으로 불용성 패턴 아이패치와 다양한 포장 형태의 아이패치 개발 상담을 진행했다. 기존 고객사와도 신제품 개발과 추가 발주, 생산 일정 등을...",
+ "published_at": "2026-12-01T08:49:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "event",
+  "countries": [
+   "AE"
+  ],
+  "brands": [],
+  "companies": [
+   "진코스텍"
+  ],
+  "keywords": [
+   "아이패치",
+   "해외 박람회",
+   "화장품 제조 수출"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "진코스텍이 두바이 뷰티월드에 참가해 해외 고객사와 아이패치 개발 상담을 진행했다.",
+  "key_fact_quote": "진코스텍은 글로벌 화장품 기업과 유럽 소재 브랜드사 등을 대상으로 불용성 패턴 아이패치와 다양한 포장 형태의 아이패치 개발 상담을 진행했다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-5",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:25+00:00",
+ "had_body": false
+}

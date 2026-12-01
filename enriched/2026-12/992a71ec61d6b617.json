@@ -1,0 +1,42 @@
+{
+ "doc_id": "992a71ec61d6b617",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.kmaeil.com/news/articleView.html?idxno=660449",
+ "title": "인천 남동구, 화장품 기업 17개사와 산·학·연·관 협력 통해 K-뷰티산...",
+ "summary": "인천 남동구가 남동국가산업단지 화장품 기업과 대학·연구기관의 전문 역량을 연결해 지역 K-뷰티산업의... 연구개발 지원과 사업화 지원을 연계함으로써 기업이 기술개발 이후 제품을 시장에 출시 하는 과정에서 겪는...",
+ "published_at": "2026-12-01T13:16:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "산학연관 협력",
+   "K뷰티 산업 육성",
+   "연구개발 지원"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "인천 남동구가 남동국가산업단지 화장품 기업과 대학, 연구기관을 연결해 지역 K뷰티 산업을 지원한다.",
+  "key_fact_quote": "인천 남동구가 남동국가산업단지 화장품 기업과 대학·연구기관의 전문 역량을 연결해 지역 K-뷰티산업의",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-6",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:26+00:00",
+ "had_body": false
+}

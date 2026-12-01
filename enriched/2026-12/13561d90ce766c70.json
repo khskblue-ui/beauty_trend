@@ -1,0 +1,149 @@
+{
+ "doc_id": "13561d90ce766c70",
+ "source": "premiumbeautynews",
+ "source_name": "Premium Beauty News",
+ "group": "global_trade",
+ "lang": "en",
+ "url": "https://www.premiumbeautynews.com/en/how-the-daily-sun-protection-trend,28627",
+ "title": "How the daily sun protection trend is driving suncare innovation",
+ "summary": "Sun protection is no longer confined to the summer months. The growing adoption of daily UV protection is transforming both skincare and makeup, challenging formulators to combine effective UV filters with the sensory properties consumers expect from cosmetic products. Ingredient suppliers are responding with an increasingly comprehensive range of solutions to meet these evolving needs. Driven by growing awareness of skin cancer and premature skin aging, as well as the influence of social... - Ingredients & formulation",
+ "published_at": "2026-12-01T08:09:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "ingredient",
+  "event_type": "ingredient",
+  "countries": [
+   "US",
+   "CN",
+   "TH"
+  ],
+  "brands": [],
+  "companies": [
+   "BASF",
+   "Inolex",
+   "Circana"
+  ],
+  "keywords": [
+   "데일리 자외선 차단",
+   "유기 자외선 필터",
+   "선케어 원료",
+   "다기능 선케어"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "Uvinul TS Hydro",
+    "brand": "BASF",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "The group recently introduced two organic UV filters designed to support this approach.",
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "Tinosorb A2B",
+    "brand": "BASF",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "The group recently introduced two organic UV filters designed to support this approach.",
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "LexFeel Enhance MB",
+    "brand": "Inolex",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "Launched last June, this complementary ingredient is designed for use with organic filters, including bemotrizinol (BEMT), EHT, and BMMT.",
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "LexFeel SunLight MB",
+    "brand": "Inolex",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "For mineral UV filters , Inolex introduces LexFeel SunLight MB , a multifunctional dispersant of 100% natural origin",
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "SustOleo Embrace",
+    "brand": "Inolex",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "Moisture Touch Tone-up SPF 50 / PA++++",
+    "brand": "BASF",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "매일 쓰는 자외선 차단제 수요가 커지면서 원료 기업들이 사용감을 살리는 새 자외선 필터와 보조 원료를 내놓고 있다.",
+  "key_fact_quote": "Ingredient suppliers are responding with an increasingly comprehensive range of solutions to meet these evolving needs.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "Uvinul TS Hydro",
+    "quote": "The first, Uvinul TS Hydro , is a water-soluble UVA filter that provides UV protection UVA as well as UVB in the aqueous phase, reducing the amount of oil needed in formulations."
+   },
+   {
+    "name": "Uvinul A Plus",
+    "quote": "Used in combination with the oil-soluble filters Uvinul A Plus, Tinosorb S, and Uvinul T 150, it contributes to balanced, photostable UV protection."
+   },
+   {
+    "name": "Tinosorb S",
+    "quote": "Used in combination with the oil-soluble filters Uvinul A Plus, Tinosorb S, and Uvinul T 150, it contributes to balanced, photostable UV protection."
+   },
+   {
+    "name": "Uvinul T 150",
+    "quote": "Used in combination with the oil-soluble filters Uvinul A Plus, Tinosorb S, and Uvinul T 150, it contributes to balanced, photostable UV protection."
+   },
+   {
+    "name": "Tinosorb A2B",
+    "quote": "The second, Tinosorb A2B , is a particulate organic UVB/UVA2 filter dispersed in water, designed to deliver effective protection at low concentrations."
+   },
+   {
+    "name": "LexFeel Enhance MB",
+    "quote": "Our new ingredient, LexFeel Enhance MB , addresses precisely this challenge,"
+   },
+   {
+    "name": "bemotrizinol",
+    "quote": "Launched last June, this complementary ingredient is designed for use with organic filters, including bemotrizinol (BEMT), EHT, and BMMT."
+   },
+   {
+    "name": "EHT",
+    "quote": "Launched last June, this complementary ingredient is designed for use with organic filters, including bemotrizinol (BEMT), EHT, and BMMT."
+   },
+   {
+    "name": "BMMT",
+    "quote": "Launched last June, this complementary ingredient is designed for use with organic filters, including bemotrizinol (BEMT), EHT, and BMMT."
+   },
+   {
+    "name": "LexFeel SunLight MB",
+    "quote": "For mineral UV filters , Inolex introduces LexFeel SunLight MB , a multifunctional dispersant of 100% natural origin"
+   },
+   {
+    "name": "SustOleo Embrace",
+    "quote": "The supplier also offers SustOleo Embrace , a multifunctional coconut-derived amino ester that improves the sensory properties of skincare and suncare products."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-5",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:25+00:00",
+ "had_body": true
+}

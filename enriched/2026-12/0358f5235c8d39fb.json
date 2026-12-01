@@ -1,0 +1,41 @@
+{
+ "doc_id": "0358f5235c8d39fb",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.viva100.com/article/20261201501016",
+ "title": "수출 액 74% 반도체 쏠림⋯ K -항공물류, 이젠 ‘바이오· 뷰티 ’ 날개 편다",
+ "summary": "바이오·의약품과 의료기기, K - 뷰티 등이 대표적이다. 올해 1~10월 인천공항을 통한 의약품·의료기기 수출 액은 총 124억달러에 달했다. K뷰티 열풍에 비누·치약·화장품도 수출 중량 기준 1위(15.3%)에 올랐다. 성장산업의...",
+ "published_at": "2026-12-01T16:24:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "K-뷰티 수출",
+   "항공 물류"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "K뷰티 열풍으로 화장품 등이 항공 수출 중량 기준 선두에 올랐다.",
+  "key_fact_quote": "K뷰티 열풍에 비누·치약·화장품도 수출 중량 기준 1위(15.3%)에 올랐다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:26+00:00",
+ "had_body": false
+}

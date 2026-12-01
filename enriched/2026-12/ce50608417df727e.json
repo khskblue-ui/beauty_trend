@@ -1,0 +1,43 @@
+{
+ "doc_id": "ce50608417df727e",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.hankookilbo.com/news/article/A2026120116220003258?did=NA",
+ "title": "K뷰티 타고 '역직구' 수출 20억 달러 육박… 5년 새 3.6배↑",
+ "summary": "해외 소비자의 장바구니는 K뷰티 가 채웠다. 올해 역직구 수출 에서 화장품 비중은 74.7%로 전년 동기(62.4%)보다 커졌다. 역직구 10대 품목 가운데 4개(기초화장품·마스크팩·세정제품·헤어케어)가 화장품이었다. 1위인...",
+ "published_at": "2026-12-01T17:14:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "역직구 수출",
+   "K뷰티 수출",
+   "기초화장품",
+   "마스크팩"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "역직구 수출에서 화장품 비중이 커졌고 상위 품목 다수를 화장품이 차지했다.",
+  "key_fact_quote": "올해 역직구 수출 에서 화장품 비중은 74.7%로 전년 동기(62.4%)보다 커졌다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-5",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:26+00:00",
+ "had_body": false
+}

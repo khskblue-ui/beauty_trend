@@ -1,0 +1,47 @@
+{
+ "doc_id": "1eeaa7d01a305625",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96054",
+ "title": "연간 460만건 뷰티 빅데이터로 빚어냈다…롯데백화점, 자체 프리미엄 브...",
+ "summary": "선보이며 화장품 시장의 새로운 승부수를 던졌다. 롯데백화점은 프리미엄 홈 에스테틱 브랜드 '엘트리넬... 개발· 출시 해 브랜드 포트폴리오를 본격적으로 확장할 계획이다. 정수연 롯데백화점 뷰티&액세서리부문장은...",
+ "published_at": "2026-12-01T07:32:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "엘트리넬"
+  ],
+  "companies": [
+   "롯데백화점"
+  ],
+  "keywords": [
+   "자체 브랜드",
+   "프리미엄 뷰티",
+   "홈 에스테틱",
+   "뷰티 빅데이터"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "롯데백화점이 뷰티 구매 데이터를 바탕으로 자체 프리미엄 홈 에스테틱 브랜드 엘트리넬을 선보였다.",
+  "key_fact_quote": "롯데백화점은 프리미엄 홈 에스테틱 브랜드 '엘트리넬",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-6",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:25+00:00",
+ "had_body": false
+}

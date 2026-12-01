@@ -1,0 +1,43 @@
+{
+ "doc_id": "ed7aabdeaf32ccbe",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.meconomynews.com/news/articleView.html?idxno=204364",
+ "title": "누적 방문객 53만명 돌파한 뷰티 플레이, 새옷 입고 글로벌 관광객 맞이...",
+ "summary": "중인 K - 뷰티 체험·홍보관 ' 뷰티 플레이(Beauty Play)'가 최근 새단장을 통해 해외 관광객 맞이에 나섰다 특히... 또한 팝업스토어와 라이브커머스 등을 활용해 참여 기업들의 홍보와 수출 을 지원할 계획이다. 해외 바이어와...",
+ "published_at": "2026-12-01T14:38:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "K-뷰티 체험관",
+   "팝업스토어",
+   "라이브커머스",
+   "해외 관광객 마케팅"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "K-뷰티 체험·홍보관 뷰티 플레이가 새단장을 마치고 해외 관광객 맞이에 나섰다.",
+  "key_fact_quote": "' 뷰티 플레이(Beauty Play)'가 최근 새단장을 통해 해외 관광객 맞이에 나섰다",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-5",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:26+00:00",
+ "had_body": false
+}

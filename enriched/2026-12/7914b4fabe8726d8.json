@@ -1,0 +1,44 @@
+{
+ "doc_id": "7914b4fabe8726d8",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.inthenews.co.kr/news/article.html?no=95223",
+ "title": "롯데온, 올해 베스트셀러 담은 ‘2026 뷰티어워즈’ 개최",
+ "summary": "메이크업, 향수 ·헤어·바디케어까지 세부 카테고리별 인기 상품을 선정했습니다. 올해의 베스트셀러뿐 아니라 3년 연속 이름을 올린 스테디셀러와 새롭게 주목받는 브랜드 도 함께 소개합니다. 스킨케어 크림 부문에서는...",
+ "published_at": "2026-12-01T09:20:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "향수 브랜드",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "event",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "롯데온"
+  ],
+  "keywords": [
+   "이커머스 뷰티",
+   "베스트셀러",
+   "스테디셀러"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "롯데온이 올해 베스트셀러를 모은 뷰티어워즈를 열고 카테고리별 인기 상품을 선정했다.",
+  "key_fact_quote": "메이크업, 향수 ·헤어·바디케어까지 세부 카테고리별 인기 상품을 선정했습니다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:25+00:00",
+ "had_body": false
+}

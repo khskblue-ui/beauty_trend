@@ -1,0 +1,48 @@
+{
+ "doc_id": "e0e805bbff75492e",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.mk.co.kr/article/12223025",
+ "title": "'K 뷰티 열풍'에 … 백화점도 화장품 사업 속도",
+ "summary": "롯데, 브랜드 '엘트리넬' 론칭 내년 스킨케어 등 상품 확대 신세계, 자체 편집숍 운영 강화 현대는 9월 더마 편집숍 오픈 백화점이 K 뷰티 열풍에 올라타기 위해 화장품을 판매하는 데서 나아가 자체 브랜드 와 전문 매장을...",
+ "published_at": "2026-12-01T17:30:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "뷰티 브랜드 론칭",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "엘트리넬"
+  ],
+  "companies": [
+   "롯데",
+   "신세계",
+   "현대"
+  ],
+  "keywords": [
+   "백화점 자체 브랜드",
+   "더마 편집숍",
+   "K뷰티"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "백화점들이 자체 브랜드와 전문 매장으로 화장품 사업을 키우고 있다.",
+  "key_fact_quote": "'K 뷰티 열풍'에 … 백화점도 화장품 사업 속도",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:26+00:00",
+ "had_body": false
+}

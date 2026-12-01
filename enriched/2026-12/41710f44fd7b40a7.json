@@ -1,0 +1,43 @@
+{
+ "doc_id": "41710f44fd7b40a7",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.slist.kr/news/articleView.html?idxno=786211",
+ "title": "역직구 수출 10개월 만에 작년치 넘어… K - 뷰티 74.7%",
+ "summary": "K - 뷰티 수출 액은 14억8000만달러였다. 기초화장품은 전년 동기보다 91.6% 늘어난 11억7000만달러로 품목별 1위를 기록했다. 마스크팩과 세정제품, 헤어케어 제품도 수출 상위 10개 품목에 들었다. 건강기능식품과...",
+ "published_at": "2026-12-01T12:00:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "역직구 수출",
+   "K-뷰티 수출",
+   "기초화장품",
+   "마스크팩"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "역직구 수출에서 K-뷰티가 가장 큰 비중을 차지했고 기초화장품이 품목별 선두였다.",
+  "key_fact_quote": "기초화장품은 전년 동기보다 91.6% 늘어난 11억7000만달러로 품목별 1위를 기록했다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-5",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:26+00:00",
+ "had_body": false
+}

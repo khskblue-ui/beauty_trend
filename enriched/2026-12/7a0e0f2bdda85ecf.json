@@ -1,0 +1,47 @@
+{
+ "doc_id": "7a0e0f2bdda85ecf",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://sateconomy.co.kr/news/view/1065605645756591",
+ "title": "롯데백화점, 자체 뷰티브랜드 '엘트리넬' 출시 …외부 유통망 진출 추진",
+ "summary": "[롯데백화점] 롯데백화점이 자체 뷰티브랜드 '엘트리넬'을 출시 하고 화장품 사업을 확대한다. 백화점을 넘어 헬스앤뷰티(H&B) 스토어 등 외부 유통망 진출도 추진한다. 1일 롯데백화점에 따르면 엘트리넬은 롯데쇼핑...",
+ "published_at": "2026-12-01T20:26:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "엘트리넬"
+  ],
+  "companies": [
+   "롯데백화점"
+  ],
+  "keywords": [
+   "자체 브랜드",
+   "데이터 기반 상품 기획",
+   "프리미엄 뷰티"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "events": [],
+  "ingredients": [],
+  "key_fact": null,
+  "key_fact_quote": null,
+  "dropped": []
+ },
+ "model": null,
+ "prompt_version": "enrich-v3",
+ "copied_from": "a810b32c3cc32460",
+ "enriched_at": "2026-12-01T21:35:26+00:00",
+ "had_body": false
+}

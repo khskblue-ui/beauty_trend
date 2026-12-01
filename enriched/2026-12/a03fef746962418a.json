@@ -1,0 +1,51 @@
+{
+ "doc_id": "a03fef746962418a",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2499211",
+ "title": "성분·효능 '부풀리기' 제동···K뷰티 마케팅 관행 바뀌나",
+ "summary": "화장품 시장에서 제품의 효능을 둘러싼 경쟁이 과열되면서 K뷰티의 고질적인 문제로 꼽혀 온 허위·과장... PDRN(폴리데옥시리보뉴클레오티드)과 레티놀이 대표적으로, 시장에서 주목받는 원료를 중심으로 관련 신제품 이...",
+ "published_at": "2026-12-01T14:58:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "regulation",
+  "event_type": "regulation",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "허위·과장 광고",
+   "성분 마케팅",
+   "효능 표시"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "화장품 효능 경쟁이 과열되면서 K뷰티의 성분과 효능 부풀리기 마케팅에 제동이 걸리고 있다.",
+  "key_fact_quote": "성분·효능 '부풀리기' 제동···K뷰티 마케팅 관행 바뀌나",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "PDRN",
+    "quote": "PDRN(폴리데옥시리보뉴클레오티드)과 레티놀이 대표적으로, 시장에서 주목받는 원료를 중심으로 관련 신제품 이"
+   },
+   {
+    "name": "레티놀",
+    "quote": "PDRN(폴리데옥시리보뉴클레오티드)과 레티놀이 대표적으로, 시장에서 주목받는 원료를 중심으로 관련 신제품 이"
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-5",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:26+00:00",
+ "had_body": false
+}

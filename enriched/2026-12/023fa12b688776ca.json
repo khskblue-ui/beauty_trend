@@ -1,0 +1,48 @@
+{
+ "doc_id": "023fa12b688776ca",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.newsdream.kr/news/articleView.html?idxno=123338",
+ "title": "롯데백화점, 한국콜마 손잡고 자체 뷰티 '엘트리넬' 론칭",
+ "summary": "정수연 롯데백화점 뷰티 &액세서리부문장은 \"고객 데이터와 다양한 소비자 조사를 바탕으로 롯데백화점만의 상품 기획 역량을 담은 자체 뷰티 브랜드 를 선보이게 됐다\"며 \"앞으로도 고객의 다양한 취향과 구매...",
+ "published_at": "2026-12-01T08:36:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "뷰티 브랜드 론칭",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "엘트리넬"
+  ],
+  "companies": [
+   "롯데백화점",
+   "한국콜마"
+  ],
+  "keywords": [
+   "백화점 자체 브랜드",
+   "기능성 화장품",
+   "PDRN"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "events": [],
+  "ingredients": [],
+  "key_fact": null,
+  "key_fact_quote": null,
+  "dropped": []
+ },
+ "model": null,
+ "prompt_version": "enrich-v3",
+ "copied_from": "cc7a11fcc87e287b",
+ "enriched_at": "2026-12-01T21:35:26+00:00",
+ "had_body": false
+}

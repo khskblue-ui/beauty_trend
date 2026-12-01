@@ -1,0 +1,44 @@
+{
+ "doc_id": "327262894b9b0ac4",
+ "source": "wwd",
+ "source_name": "WWD Beauty",
+ "group": "global_trade",
+ "lang": "en",
+ "url": "https://wwd.com/beauty-industry-news/beauty-features/top-10-brands-nectars-resonance-index-score-1239462575/",
+ "title": "The Top 10 Brands by Growth on Nectar’s Resonance Index Score",
+ "summary": "A slate of celebrity- and founder-led brands ranked in the top 10, chief among them Hailey Bieber’s Rhode and Cécred by Beyoncé Knowles-Carter, according to Nectar.",
+ "published_at": "2026-12-01T14:28:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "headline",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [],
+  "brands": [
+   "Rhode",
+   "Cécred"
+  ],
+  "companies": [
+   "Nectar"
+  ],
+  "keywords": [
+   "셀러브리티 브랜드",
+   "창업자 브랜드"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "셀러브리티와 창업자가 이끄는 브랜드가 성장 순위 상위에 올랐다.",
+  "key_fact_quote": "A slate of celebrity- and founder-led brands ranked in the top 10, chief among them Hailey Bieber’s Rhode and Cécred by Beyoncé Knowles-Carter, according to Nectar.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:26+00:00",
+ "had_body": false
+}

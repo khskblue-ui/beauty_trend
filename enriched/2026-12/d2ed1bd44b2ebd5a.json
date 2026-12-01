@@ -1,0 +1,42 @@
+{
+ "doc_id": "d2ed1bd44b2ebd5a",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/01/2026120150064.html",
+ "title": "연말 대목 잡아라 … 이커머스업계, '뷰티' 힘준다",
+ "summary": "색조, 향수 까지 연계 구매를 유도하기 용이하기 때문이다. 업계 관계자는 \"뷰티는 상품 특성상 재구매율이 높고 신규 브랜드 나 상품에 대한 소비자 관심도 큰 카테고리\"라며 \"이커머스업체 입장에서는 단순히 가격...",
+ "published_at": "2026-12-01T09:30:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "향수 브랜드",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "이커머스 뷰티",
+   "연말 프로모션",
+   "연계 구매"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "이커머스업계가 재구매율이 높은 뷰티 카테고리를 연말 대목에 강화하고 있다.",
+  "key_fact_quote": "업계 관계자는 \"뷰티는 상품 특성상 재구매율이 높고 신규 브랜드 나 상품에 대한 소비자 관심도 큰 카테고리\"라며 \"이커머스업체 입장에서는 단순히 가격...",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:25+00:00",
+ "had_body": false
+}

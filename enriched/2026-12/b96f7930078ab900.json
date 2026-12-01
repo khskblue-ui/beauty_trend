@@ -1,0 +1,67 @@
+{
+ "doc_id": "b96f7930078ab900",
+ "source": "cosmorning",
+ "source_name": "코스모닝",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.cosmorning.com/news/article.html?no=54086",
+ "title": "“K-뷰티 다음 성장 무대는 글로벌 홈케어”",
+ "summary": "톰(THOME)이 11월 29일 서울 롯데월드타워 SKY31에서 피부 전문가 100여 명을 초청해 ‘K-뷰티 메디컬 서밋 SUMMIT 2027’을 개최했다. ‘K-뷰티 메디컬 서밋 SUMMIT 2027’은 톰과 더마몰이 공동 주최했다. 더마몰을 운영하는 뉴셀파마코리아(대표 정연국)는 의료기관 전문 유통기업이다.…",
+ "published_at": "2026-12-01T10:09:57+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "event",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "톰",
+   "THOME"
+  ],
+  "companies": [
+   "앳홈",
+   "뉴셀파마코리아",
+   "더마몰"
+  ],
+  "keywords": [
+   "홈케어 뷰티 디바이스",
+   "메디컬 에스테틱",
+   "방한객 뷰티"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "더 글로우",
+    "brand": "톰",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "톰이 피부 전문가를 초청해 K-뷰티 메디컬 서밋을 열고 홈케어를 K-뷰티의 다음 성장 무대로 제시했다.",
+  "key_fact_quote": "톰(THOME)이 11월 29일 서울 롯데월드타워 SKY31에서 피부 전문가 100여 명을 초청해 ‘K-뷰티 메디컬 서밋 SUMMIT 2027’을 개최했다.",
+  "events": [
+   {
+    "name": "K-뷰티 메디컬 서밋 SUMMIT 2027",
+    "start_date": "2026-11-29",
+    "end_date": null,
+    "place": "서울 롯데월드타워 SKY31",
+    "quote": "톰(THOME)이 11월 29일 서울 롯데월드타워 SKY31에서 피부 전문가 100여 명을 초청해 ‘K-뷰티 메디컬 서밋 SUMMIT 2027’을 개최했다."
+   }
+  ],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:25+00:00",
+ "had_body": true
+}

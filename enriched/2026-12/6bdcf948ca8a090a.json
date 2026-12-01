@@ -1,0 +1,52 @@
+{
+ "doc_id": "6bdcf948ca8a090a",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://sports.donga.com/region/article/all/20261201/135120555/1",
+ "title": "인천 남동구, 남동산단 K-뷰티 산업에 ‘기술혁신’ 입힌다…산·학·연...",
+ "summary": "오는 3일 산·학·연·관 간담회 참여, 화장품 기업 17개사와 산업 발전 방향 논의 겐트대·마린유겐트코리아... 이러한 협력이 신제품 개발과 품질 향상, 판로 확대로 이어질 경우 지역기업의 성장과 신규 일자리 창출에도...",
+ "published_at": "2026-12-01T10:34:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "마린유겐트코리아"
+  ],
+  "keywords": [
+   "산학연관 협력",
+   "K뷰티 산업 육성",
+   "기술혁신"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "인천 남동구가 화장품 기업들과 산·학·연·관 간담회를 열어 산업 발전 방향을 논의한다.",
+  "key_fact_quote": "오는 3일 산·학·연·관 간담회 참여, 화장품 기업 17개사와 산업 발전 방향 논의",
+  "events": [
+   {
+    "name": "산·학·연·관 간담회",
+    "start_date": "2026-12-03",
+    "end_date": null,
+    "place": null,
+    "quote": "오는 3일 산·학·연·관 간담회 참여, 화장품 기업 17개사와 산업 발전 방향 논의"
+   }
+  ],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-6",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:25+00:00",
+ "had_body": false
+}

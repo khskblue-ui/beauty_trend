@@ -1,0 +1,61 @@
+{
+ "doc_id": "f98358def3f5ce95",
+ "source": "premiumbeautynews",
+ "source_name": "Premium Beauty News",
+ "group": "global_trade",
+ "lang": "en",
+ "url": "https://www.premiumbeautynews.com/en/science-spotlight-biotech-is,28622",
+ "title": "Science spotlight: Biotech is 'reframing' hair science",
+ "summary": "Biotechnology has morphed how the industry approaches hair science, enabling deeper dives with precision care and smart delivery systems. And according to a review published in Trends in Biotechnology, innovation will only continue to evolve as the field scales. The review tracks the changing hair science landscape, spotlighting advances in molecular engineering for precision hair care, the development of biomaterials and renewable biobased materials for keratin care and repair,... - Science, R&D",
+ "published_at": "2026-12-01T07:13:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "hair",
+  "event_type": "ingredient",
+  "countries": [],
+  "brands": [],
+  "companies": [
+   "Gill Westgate Consultancy",
+   "Barbara Brockway Consulting"
+  ],
+  "keywords": [
+   "바이오테크 헤어케어",
+   "케라틴 케어",
+   "바이오 기반 원료",
+   "스킨피케이션"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "리뷰 논문은 바이오테크가 헤어 화장품 과학을 근본적으로 바꾸고 있다고 봤다.",
+  "key_fact_quote": "Overall, the researchers suggest biotechnology is driving a “fundamental transition in hair cosmetic science” .",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "proteins",
+    "quote": "By leveraging proteins, peptides, polysaccharides, lignin-derived materials, responsive delivery systems, and computational design tools"
+   },
+   {
+    "name": "peptides",
+    "quote": "By leveraging proteins, peptides, polysaccharides, lignin-derived materials, responsive delivery systems, and computational design tools"
+   },
+   {
+    "name": "polysaccharides",
+    "quote": "By leveraging proteins, peptides, polysaccharides, lignin-derived materials, responsive delivery systems, and computational design tools"
+   },
+   {
+    "name": "lignin-derived materials",
+    "quote": "By leveraging proteins, peptides, polysaccharides, lignin-derived materials, responsive delivery systems, and computational design tools"
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:25+00:00",
+ "had_body": true
+}

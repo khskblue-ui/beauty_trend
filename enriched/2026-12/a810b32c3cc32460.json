@@ -1,0 +1,46 @@
+{
+ "doc_id": "a810b32c3cc32460",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://kpenews.com/View.aspx?No=4337024",
+ "title": "롯데백화점, 자체 뷰티 브랜드 사업 확대..‘엘트리넬’ 출시",
+ "summary": "com [한국정경신문=나연지 기자] 롯데백화점이 고객 구매 데이터를 활용한 자체 화장품 브랜드 개발로 뷰티 사업 영역을 넓힌다.롯데백화점은 자체 뷰티 브랜드 ‘엘트리넬’을 출시 했다고 1일 밝혔다. 롯데백화점은...",
+ "published_at": "2026-12-01T08:04:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "엘트리넬"
+  ],
+  "companies": [
+   "롯데백화점"
+  ],
+  "keywords": [
+   "자체 브랜드",
+   "데이터 기반 상품 기획",
+   "프리미엄 뷰티"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "롯데백화점이 고객 구매 데이터를 활용한 자체 뷰티 브랜드 엘트리넬을 출시했다.",
+  "key_fact_quote": "롯데백화점은 자체 뷰티 브랜드 ‘엘트리넬’을 출시 했다고 1일 밝혔다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-5",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:25+00:00",
+ "had_body": false
+}

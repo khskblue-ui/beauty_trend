@@ -1,0 +1,56 @@
+{
+ "doc_id": "b34ad71ee4fe61e2",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100655",
+ "title": "약국 K-더마뷰티, SNS로 불러 ‘성분·상담’으로 판다",
+ "summary": "약국 유통 채널이 K-더마뷰티의 핵심 접점으로 부상하면서, 온라인 콘텐츠를 통해 제품을 인지한 소비자가 오프라인 약국을 찾아 전문 상담을 거쳐 구매로 이어지는 O2O(Online to Offline) 소비 패턴이 뚜렷해지고 있다.약국 전문 더마뷰티 브랜드 알엑스미(RXme)는 지난 11월 24일 열린 ‘알엑스미 K-더마콘 서울 2027’ 행사에 참여한 약사 48명을 대상으로 진행한 설문 결과를 담은 ‘2027 약국 K-더마뷰티 트렌드 리포트’를 공개했다. 이번 조사는 약국 현장에서 약사들이 직접 경험한 고객의 방문 계기, 피부 고민",
+ "published_at": "2026-12-01T09:38:58+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "market_trend",
+  "countries": [
+   "KR",
+   "CN",
+   "JP",
+   "US",
+   "TW"
+  ],
+  "brands": [
+   "알엑스미"
+  ],
+  "companies": [],
+  "keywords": [
+   "더마 코스메틱",
+   "약국 화장품",
+   "O2O 소비"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "약국 채널이 K-더마뷰티의 주요 접점으로 떠오르며 SNS를 보고 약국을 찾는 소비가 늘고 있다.",
+  "key_fact_quote": "약국 유통 채널이 K-더마뷰티의 핵심 접점으로 부상하면서, 온라인 콘텐츠를 통해 제품을 인지한 소비자가 오프라인 약국을 찾아 전문 상담을 거쳐 구매로 이어지는 O2O(Online to Offline) 소비 패턴이 뚜렷해지고 있다.",
+  "events": [
+   {
+    "name": "알엑스미 K-더마콘 서울 2027",
+    "start_date": "2026-11-24",
+    "end_date": null,
+    "place": null,
+    "quote": "약국 전문 더마뷰티 브랜드 알엑스미(RXme)는 지난 11월 24일 열린 ‘알엑스미 K-더마콘 서울 2027’ 행사에 참여한 약사 48명을 대상으로 진행한 설문 결과를 담은 ‘2027 약국 K-더마뷰티 트렌드 리포트’를 공개했다."
+   }
+  ],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:25+00:00",
+ "had_body": true
+}

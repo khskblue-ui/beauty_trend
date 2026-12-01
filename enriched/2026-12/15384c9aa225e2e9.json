@@ -1,0 +1,60 @@
+{
+ "doc_id": "15384c9aa225e2e9",
+ "source": "wwd",
+ "source_name": "WWD Beauty",
+ "group": "global_trade",
+ "lang": "en",
+ "url": "https://wwd.com/beauty-industry-news/fragrance/ex-nihilo-irreverents-extrait-harrods-exclusive-openings-1239469160/",
+ "title": "EXCLUSIVE: Ex Nihilo Unveils The Irreverents Extrait de Parfum at Harrods Ahead of a Busy Year of Openings, Launches",
+ "summary": "Ex Nihilo is launching the fragrance exclusively at Harrods as it prepares to cut the ribbon on a second U.S. flagship and reopen its mega-store at the Dubai Mall in 2027, following investment from L Catterton.",
+ "published_at": "2026-12-01T14:01:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "headline",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "fragrance",
+  "event_type": "product_launch",
+  "countries": [
+   "GB",
+   "US",
+   "AE"
+  ],
+  "brands": [
+   "Ex Nihilo"
+  ],
+  "companies": [
+   "Harrods",
+   "L Catterton"
+  ],
+  "keywords": [
+   "니치 향수",
+   "엑스트레 드 퍼퓸",
+   "백화점 단독 출시",
+   "플래그십 매장"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "The Irreverents Extrait de Parfum",
+    "brand": "Ex Nihilo",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "EXCLUSIVE: Ex Nihilo Unveils The Irreverents Extrait de Parfum at Harrods Ahead of a Busy Year of Openings, Launches",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "엑스 니힐로가 해러즈에서 새 엑스트레 드 퍼퓸을 단독 출시하고 매장 확대를 준비하고 있다.",
+  "key_fact_quote": "Ex Nihilo is launching the fragrance exclusively at Harrods as it prepares to cut the ribbon on a second U.S. flagship and reopen its mega-store at the Dubai Mall in 2027",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-5",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:26+00:00",
+ "had_body": false
+}

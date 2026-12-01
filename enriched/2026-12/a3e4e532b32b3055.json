@@ -1,0 +1,67 @@
+{
+ "doc_id": "a3e4e532b32b3055",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://health.chosun.com/site/data/html_dir/2026/12/01/2026120101879.html",
+ "title": "[뷰티업계 이모저모] 샤르드, 레티날좀 활용한 필오프 마스크 출시 外",
+ "summary": "■샤르드, 레티날좀 활용한 필오프 마스크 출시 화장품 브랜드 샤르드(CHARDE)가 주름·탄력 관리를 위한 ‘레티날좀 필크림 마스크’를 출시했다. 신제품 은 레티날을 리포좀 기술로 감싼 독자 성분 ‘레티날좀’을...",
+ "published_at": "2026-12-01T14:25:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "샤르드"
+  ],
+  "companies": [],
+  "keywords": [
+   "레티날",
+   "필오프 마스크",
+   "주름 개선"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "레티날좀 필크림 마스크",
+    "brand": "샤르드",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "화장품 브랜드 샤르드(CHARDE)가 주름·탄력 관리를 위한 ‘레티날좀 필크림 마스크’를 출시했다.",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "샤르드가 레티날좀을 담은 필오프 마스크를 출시했다.",
+  "key_fact_quote": "화장품 브랜드 샤르드(CHARDE)가 주름·탄력 관리를 위한 ‘레티날좀 필크림 마스크’를 출시했다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "레티날좀",
+    "quote": "신제품 은 레티날을 리포좀 기술로 감싼 독자 성분 ‘레티날좀’을"
+   },
+   {
+    "name": "레티날",
+    "quote": "신제품 은 레티날을 리포좀 기술로 감싼 독자 성분 ‘레티날좀’을"
+   },
+   {
+    "name": "리포좀",
+    "quote": "신제품 은 레티날을 리포좀 기술로 감싼 독자 성분 ‘레티날좀’을"
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:26+00:00",
+ "had_body": false
+}

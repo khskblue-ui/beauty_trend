@@ -1,0 +1,42 @@
+{
+ "doc_id": "6aa70a7e155e6c42",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.ppss.kr/news/articleView.html?idxno=324206",
+ "title": "K - 뷰티 수출 , AI가 돕는다...22개국 화장품 규제·절차 한눈에",
+ "summary": "보건복지부가 K - 뷰티 수출 을 지원하는 인공지능(AI) 기반 플랫폼 '코스뷰 에이아이'(Cosview AI)를 1일부터 운영한다고 밝혔다. 한국 화장품의 올해 1~9월 수출액은 111억달러로 지난해 같은 기간보다 31.1% 증가했다. 올해...",
+ "published_at": "2026-12-01T19:08:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "regulation",
+  "event_type": "regulation",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "수출 규제",
+   "AI 플랫폼",
+   "K뷰티 수출"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "보건복지부가 K뷰티 수출을 돕는 AI 플랫폼 운영을 시작했다.",
+  "key_fact_quote": "보건복지부가 K - 뷰티 수출 을 지원하는 인공지능(AI) 기반 플랫폼 '코스뷰 에이아이'(Cosview AI)를 1일부터 운영한다고 밝혔다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:26+00:00",
+ "had_body": false
+}

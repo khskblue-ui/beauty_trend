@@ -1,0 +1,79 @@
+{
+ "doc_id": "957fd546993af597",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.wsobi.com/news/articleView.html?idxno=322899",
+ "title": "뷰티업계 '플라셀 나이트 콜라겐'·'로맨틱 퍼퓸 바디워시' 출시",
+ "summary": "LG생활건강의 '생활정원'이 액상 콜라겐 스틱 신제품 '플라셀 나이트 콜라겐'을 선보인 가운데 아모레퍼시픽... 여드름성 피부를 완화하는 데 도움을 주는 기능성 화장품 으로 히알루론산과 센텔라 성분을 함유했다. 피부...",
+ "published_at": "2026-12-01T09:40:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "생활정원"
+  ],
+  "companies": [
+   "LG생활건강",
+   "아모레퍼시픽"
+  ],
+  "keywords": [
+   "이너뷰티",
+   "퍼퓸 바디워시",
+   "기능성 화장품"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "플라셀 나이트 콜라겐",
+    "brand": "생활정원",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "LG생활건강의 '생활정원'이 액상 콜라겐 스틱 신제품 '플라셀 나이트 콜라겐'을 선보인 가운데 아모레퍼시픽...",
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "로맨틱 퍼퓸 바디워시",
+    "brand": null,
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "뷰티업계 '플라셀 나이트 콜라겐'·'로맨틱 퍼퓸 바디워시' 출시",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "LG생활건강 생활정원이 액상 콜라겐 스틱 신제품을 선보였다.",
+  "key_fact_quote": "LG생활건강의 '생활정원'이 액상 콜라겐 스틱 신제품 '플라셀 나이트 콜라겐'을 선보인 가운데 아모레퍼시픽...",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "히알루론산",
+    "quote": "여드름성 피부를 완화하는 데 도움을 주는 기능성 화장품 으로 히알루론산과 센텔라 성분을 함유했다."
+   },
+   {
+    "name": "센텔라",
+    "quote": "여드름성 피부를 완화하는 데 도움을 주는 기능성 화장품 으로 히알루론산과 센텔라 성분을 함유했다."
+   },
+   {
+    "name": "콜라겐",
+    "quote": "LG생활건강의 '생활정원'이 액상 콜라겐 스틱 신제품 '플라셀 나이트 콜라겐'을 선보인 가운데 아모레퍼시픽..."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:25+00:00",
+ "had_body": false
+}

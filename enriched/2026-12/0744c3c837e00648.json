@@ -1,0 +1,52 @@
+{
+ "doc_id": "0744c3c837e00648",
+ "source": "cosinkorea",
+ "source_name": "코스인코리아",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "http://www.cosinkorea.com/news/article.html?no=58845",
+ "title": "K-뷰티·푸드 앞세워 역직구 수출 날개, 5년 새 3.6배 급성장",
+ "summary": "[코스인코리아닷컴 김민석 기자]대한무역투자진흥공사(이하 코트라, 사장 강경성)에 따르면 올해 1~10월 역직구 수출액은 19.8억 달러로 전년동기 대비 62.8% 증가하며 이미 지난해 연간 실적(14.6억 달러)을 훌쩍 넘어섰다. 최근 5년간 (2020~2025) 역직구 수출액도 3.6배(257%), 연평균 29.0% 급…",
+ "published_at": "2026-12-01T10:23:24+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR",
+   "US",
+   "JP",
+   "CN",
+   "GB",
+   "NL",
+   "BR",
+   "IL"
+  ],
+  "brands": [],
+  "companies": [
+   "대한무역투자진흥공사"
+  ],
+  "keywords": [
+   "역직구",
+   "수출시장 다변화",
+   "기초화장품",
+   "중소기업 수출"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "역직구 수출에서 K-뷰티 비중이 더 커졌다.",
+  "key_fact_quote": "올해 1~10월 역직구 수출에서 K-뷰티가 차지하는 비중은 74.7%로 전년 동기(62.4%)보다 더 커졌다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:25+00:00",
+ "had_body": true
+}

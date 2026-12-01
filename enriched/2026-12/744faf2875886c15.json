@@ -1,0 +1,45 @@
+{
+ "doc_id": "744faf2875886c15",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510093",
+ "title": "한국 화장품 에 쏟아지는 글로벌 러브콜…코스맥스·한국콜마 수혜 기대",
+ "summary": "국가별로 화장품 소비 성향과 유통 환경이 다르지만, 한국 화장품 의 제품 구성과 합리적인 가격, 빠른 신제품 출시 능력이 경쟁력으로 작용하고 있다. 유럽 주요국의 유통망에 진입하고 현지 소비자와 접점을 확대하는...",
+ "published_at": "2026-12-01T16:58:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "코스맥스",
+   "한국콜마"
+  ],
+  "keywords": [
+   "K뷰티 수출",
+   "ODM",
+   "유럽 유통망"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "한국 화장품의 제품 구성과 가격, 신제품 출시 속도가 해외에서 경쟁력으로 작용하고 있다.",
+  "key_fact_quote": "국가별로 화장품 소비 성향과 유통 환경이 다르지만, 한국 화장품 의 제품 구성과 합리적인 가격, 빠른 신제품 출시 능력이 경쟁력으로 작용하고 있다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:26+00:00",
+ "had_body": false
+}

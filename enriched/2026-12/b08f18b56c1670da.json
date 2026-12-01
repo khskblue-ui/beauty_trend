@@ -1,0 +1,48 @@
+{
+ "doc_id": "b08f18b56c1670da",
+ "source": "thebk",
+ "source_name": "뷰티경제",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.thebk.co.kr/news/articleView.html?idxno=313158",
+ "title": "China's Cosmetics Imports Rise 13.4% as France, Japan and South Korea Gain Market Share",
+ "summary": "China\\'s cosmetics imports rose sharply in October 2026, driven by inventory building ahead of the country\\'s major year-end shopping festivals and growing demand for premium beauty products.According to customs-based import statistics, China\\'s cosmetics imports reached RMB 6.85 billion (USD 960 milli",
+ "published_at": "2026-12-01T10:50:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "CN",
+   "FR",
+   "JP",
+   "KR",
+   "GB",
+   "US"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "수입 화장품",
+   "프리미엄 뷰티",
+   "더마 코스메틱",
+   "K뷰티 수출"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "중국의 화장품 수입이 늘었고 프랑스, 일본, 한국이 성장하며 점유율을 높였다.",
+  "key_fact_quote": "Among the five largest supplier countries, Japan, France and South Korea recorded double-digit growth, while imports from the United States and the United Kingdom declined.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-6",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-01T21:35:26+00:00",
+ "had_body": true
+}
