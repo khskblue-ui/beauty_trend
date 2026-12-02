@@ -1,0 +1,56 @@
+{
+ "doc_id": "4c925dbf0a95a156",
+ "source": "cosinkorea",
+ "source_name": "코스인코리아",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "http://www.cosinkorea.com/news/article.html?no=58855",
+ "title": "케이메디켐, 화장품 소재 ‘벨루틴’ 특허 2건 바이오비쥬에 기술이전",
+ "summary": "[코스인코리아닷컴 김민석 기자}겨우살이에서 발굴한 화장품 소재 ‘벨루틴(Velutin)’이 대학 연구실과 창업기업의 공동 개발을 거쳐 사업화에 나선다. 강원대학교 산학협력단은 11월 25일 코스닥 상장 메디컬 에스테틱 기업 바이오비쥬와 벨루틴 관련 특허기술 2건의 기술이전 계약을 체결하고, 해…",
+ "published_at": "2026-12-02T10:58:12+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "ingredient",
+  "event_type": "ingredient",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "케이메디켐",
+   "바이오비쥬",
+   "강원대학교 산학협력단"
+  ],
+  "keywords": [
+   "미백 소재",
+   "천연물 유래 성분",
+   "기술이전",
+   "유기합성 원료"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "케이메디켐이 겨우살이 유래 미백 소재 벨루틴의 특허 기술을 바이오비쥬에 이전했다.",
+  "key_fact_quote": "강원대학교 산학협력단은 11월 25일 코스닥 상장 메디컬 에스테틱 기업 바이오비쥬와 벨루틴 관련 특허기술 2건의 기술이전 계약을 체결하고, 해외 사업화를 위한 업무협약을 맺었다고 케이메디켐이 밝혔다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "벨루틴",
+    "quote": "[코스인코리아닷컴 김민석 기자} 겨우살이에서 발굴한 화장품 소재 ‘벨루틴(Velutin)’이 대학 연구실과 창업기업의 공동 개발을 거쳐 사업화에 나선다."
+   },
+   {
+    "name": "겨우살이",
+    "quote": "[코스인코리아닷컴 김민석 기자} 겨우살이에서 발굴한 화장품 소재 ‘벨루틴(Velutin)’이 대학 연구실과 창업기업의 공동 개발을 거쳐 사업화에 나선다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": true
+}

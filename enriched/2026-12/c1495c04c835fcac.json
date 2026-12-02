@@ -1,0 +1,111 @@
+{
+ "doc_id": "c1495c04c835fcac",
+ "source": "cosmorning",
+ "source_name": "코스모닝",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.cosmorning.com/news/article.html?no=54103",
+ "title": "인도네시아 할랄 유예·베트남 온라인 규제…K뷰티 대응은?",
+ "summary": "인도네시아 화장품 할랄 인증 의무화가 2028년까지 연기됐지만 현지 유통업계와 소비자의 할랄 제품 선호는 여전하다. 베트남은 전자상거래법 시행으로 해외 판매자와 라이브 커머스, 인플루언서 광고에 대한 관리·감독을 강화했다. K-뷰티 기업이 양국의 규제 변화와 소비시장 흐름을 함께 살펴야 하는 이…",
+ "published_at": "2026-12-02T15:29:24+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "regulation",
+  "event_type": "regulation",
+  "countries": [
+   "ID",
+   "VN",
+   "KR"
+  ],
+  "brands": [
+   "코스알엑스",
+   "디어미뷰티",
+   "오스윗싱가포르",
+   "비엔비지",
+   "롬앤",
+   "코쿤"
+  ],
+  "companies": [
+   "대한화장품산업연구원",
+   "소시올라",
+   "더지오이스킨푸드"
+  ],
+  "keywords": [
+   "할랄 인증",
+   "전자상거래 규제",
+   "라이브 커머스",
+   "인플루언서 광고"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "약산성 굿모닝 젤 클렌저",
+    "brand": "코스알엑스",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "세럼 립틴트",
+    "brand": "디어미뷰티",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "진저 샴푸",
+    "brand": "오스윗싱가포르",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "비타제닉 젤리 마스크",
+    "brand": "비엔비지",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "제로 벨벳 틴트",
+    "brand": "롬앤",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "포멜로 헤어 토닉",
+    "brand": "코쿤",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "인도네시아의 화장품 할랄 인증 의무화가 연기됐고 베트남은 전자상거래법 시행으로 온라인 판매와 광고 관리를 강화했다.",
+  "key_fact_quote": "인도네시아 정부는 2026년 10월 정부령 제40/2026호를 통해 화장품 등 일부 품목의 할랄 인증 의무화 기한을 2028년 10월 17일까지 연장했다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": true
+}

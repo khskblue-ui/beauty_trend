@@ -1,0 +1,43 @@
+{
+ "doc_id": "5e69367c2697b283",
+ "source": "wwd",
+ "source_name": "WWD Beauty",
+ "group": "global_trade",
+ "lang": "en",
+ "url": "https://wwd.com/beauty-industry-news/hair/gisou-sephora-holiday-pop-up-1239470608/",
+ "title": "EXCLUSIVE: Gisou Hosts Gloss Shop Holiday Pop-up in Partnership With Sephora",
+ "summary": "The immersive activation, open Thursday through Sunday, will extend from 42 to 44 Grand Street in SoHo.",
+ "published_at": "2026-12-02T14:00:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "headline",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "event",
+  "countries": [],
+  "brands": [
+   "Gisou"
+  ],
+  "companies": [
+   "Sephora"
+  ],
+  "keywords": [
+   "팝업스토어",
+   "홀리데이 시즌"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "Gisou가 Sephora와 함께 홀리데이 팝업을 연다.",
+  "key_fact_quote": "EXCLUSIVE: Gisou Hosts Gloss Shop Holiday Pop-up in Partnership With Sephora",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": false
+}

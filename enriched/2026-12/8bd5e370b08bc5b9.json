@@ -1,0 +1,44 @@
+{
+ "doc_id": "8bd5e370b08bc5b9",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://biz.heraldcorp.com/article/10956189?ref=naver",
+ "title": "K뷰티 에 꽂힌 글로벌 ‘큰손’들…맥쿼리·중동 자본까지 韓 화장품 베...",
+ "summary": "관심가는 대목은 UAE가 한국의 중동 수출 시장의 허브 역할을 하는 국가란 점이다. 대한무역투자진흥공사에 따르면 2015년 한국의 UAE 화장품 수출 액은 900만달러에서, 지난해엔 2억6000만달러로 10년새 30배 가까이...",
+ "published_at": "2026-12-02T20:31:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR",
+   "AE"
+  ],
+  "brands": [],
+  "companies": [
+   "맥쿼리"
+  ],
+  "keywords": [
+   "K뷰티 투자",
+   "중동 수출"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "맥쿼리와 중동 자본 등 해외 투자자들이 한국 화장품 기업에 관심을 보이고 있다.",
+  "key_fact_quote": "관심가는 대목은 UAE가 한국의 중동 수출 시장의 허브 역할을 하는 국가란 점이다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": false
+}

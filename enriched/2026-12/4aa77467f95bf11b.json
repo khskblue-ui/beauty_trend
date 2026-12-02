@@ -1,0 +1,42 @@
+{
+ "doc_id": "4aa77467f95bf11b",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.k-health.com/news/articleView.html?idxno=102591",
+ "title": "[기자의 눈] K-뷰티 수출 70억달러 시대, '행사'보다 필요한 건 인허가·...",
+ "summary": "또 유럽연합(EU)은 향료 알레르기 유발성분 표시기준을 바꾸면서 올해 7월 31일부터 신규 출시제품에 새 라벨을 의무화했고 기존 유통제품도 2028년 7월까지 라벨을 수정해야 한다. 이를 놓치면 현지판매 중단이나 제품...",
+ "published_at": "2026-12-02T16:26:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "향료",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "regulation",
+  "event_type": "regulation",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "향료 알레르기 유발성분",
+   "라벨 규제",
+   "수출 인허가"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "유럽연합이 향료 알레르기 유발성분 표시기준을 바꿔 신규 출시제품에 새 라벨을 의무화했다.",
+  "key_fact_quote": "또 유럽연합(EU)은 향료 알레르기 유발성분 표시기준을 바꾸면서 올해 7월 31일부터 신규 출시제품에 새 라벨을 의무화했고 기존 유통제품도 2028년 7월까지 라벨을 수정해야 한다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": false
+}

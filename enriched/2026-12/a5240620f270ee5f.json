@@ -1,0 +1,72 @@
+{
+ "doc_id": "a5240620f270ee5f",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100684",
+ "title": "하우스오브비, 프랑스 파리 대표 프리미엄 백화점 ‘쁘렝땅’ 입점",
+ "summary": "스킨케어 브랜드 하우스오브비(House of B)가 프랑스 파리의 대표적인 프리미엄 백화점 ‘쁘렝땅 오스만점(Printemps Haussmann)’에 입점하며 유럽 시장 공략에 나선다.하우스오브비는 11월부터 쁘렝땅 오스만점에서 제품 판매를 시작한다고 밝혔다. 이번 입점은 롯데홈쇼핑의 K-브랜드 수출 플랫폼 ‘이설(Eeseol)’과의 협업을 통해 이루어졌으며, 하우스오브비의 차별화된 제품력과 글로벌 브랜드로서의 성장 가능성을 인정받아 유럽의 주요 프리미엄 유통 채널에 진입했다는 점에서 의미가 크다.1865년 설립된 쁘렝땅은 프랑스",
+ "published_at": "2026-12-02T11:25:50+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "business",
+  "countries": [
+   "FR",
+   "KR"
+  ],
+  "brands": [
+   "하우스오브비"
+  ],
+  "companies": [
+   "쁘렝땅",
+   "롯데홈쇼핑"
+  ],
+  "keywords": [
+   "유럽 진출",
+   "백화점 입점",
+   "홈케어 스킨케어"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "페이스 필름",
+    "brand": "하우스오브비",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "글루타치온 페이스 필름",
+    "brand": "하우스오브비",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "하우스오브비가 프랑스 파리 쁘렝땅 오스만점에 입점해 유럽 시장 공략에 나선다.",
+  "key_fact_quote": "스킨케어 브랜드 하우스오브비(House of B)가 프랑스 파리의 대표적인 프리미엄 백화점 ‘쁘렝땅 오스만점(Printemps Haussmann)’에 입점하며 유럽 시장 공략에 나선다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "글루타치온",
+    "quote": "대표 제품인 ‘글루타치온 페이스 필름’은 독자적인 경피흡수 특허 기술을 적용한 2단계 스킨케어 시스템으로, 앰플과 필름을 결합한 차별화된 제품 구성을 통해 집에서도 간편하게 집중적인 피부 관리를 경험할 수 있도록 설계됐다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": true
+}

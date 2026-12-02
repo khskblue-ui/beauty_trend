@@ -1,0 +1,45 @@
+{
+ "doc_id": "2c1ea0dd88903790",
+ "source": "cosmeticsbusiness",
+ "source_name": "Cosmetics Business",
+ "group": "global_trade",
+ "lang": "en",
+ "url": "https://www.cosmeticsbusiness.com/an-anti-inflammaging-solution-to-counteract-skin-redness-1",
+ "title": "An anti-inflammaging solution to counteract skin redness and signs of aging",
+ "summary": "CALMandrin is our sustainable solution for combatting inflammaging by notably improving the signs of aging, as well as soothing reddened and inflamed skin.",
+ "published_at": "2026-12-02T20:00:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "headline",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "ingredient",
+  "event_type": "ingredient",
+  "countries": [],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "인플라메이징",
+   "진정 원료",
+   "지속가능 원료"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "CALMandrin은 인플라메이징에 대응해 노화 징후를 개선하고 붉고 예민한 피부를 진정시키는 원료로 소개됐다.",
+  "key_fact_quote": "CALMandrin is our sustainable solution for combatting inflammaging by notably improving the signs of aging, as well as soothing reddened and inflamed skin.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "CALMandrin",
+    "quote": "CALMandrin is our sustainable solution for combatting inflammaging by notably improving the signs of aging, as well as soothing reddened and inflamed skin."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": false
+}

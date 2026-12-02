@@ -1,0 +1,45 @@
+{
+ "doc_id": "3ec13a3b667350d4",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100666",
+ "title": "화장품 수출 규제·시장 정보, AI로 한눈에 본다",
+ "summary": "보건복지부(장관 정은경)는 화장품 수출에 필요한 정보를 통합적으로 제공하는 인공지능(AI) 플랫폼 ‘코스뷰에이아이(Cosview AI, Cosmetic+View+AI)’를 12월 1일부터 운영한다고 밝혔다. 이번 플랫폼 구축을 통해 중소 화장품 기업들이 겪어온 국가별 규제 대응의 어려움을 해소하고, 데이터 기반의 효율적인 해외 진출 전략을 수립할 수 있을 것으로 기대된다.최근 K-뷰티의 글로벌 시장 진출은 빠르게 확대되고 있다. 2026년 1~9월 화장품 수출액은 전년 동기 대비 31.1% 증가한 111억 달러를 기록하며, 3분기",
+ "published_at": "2026-12-02T09:28:46+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "regulation",
+  "event_type": "regulation",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "보건복지부"
+  ],
+  "keywords": [
+   "수출 규제 정보",
+   "AI 플랫폼",
+   "원료 규제",
+   "안전성 평가"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "보건복지부가 화장품 수출 규제와 시장 정보를 통합 제공하는 AI 플랫폼을 운영한다.",
+  "key_fact_quote": "보건복지부(장관 정은경)는 화장품 수출에 필요한 정보를 통합적으로 제공하는 인공지능(AI) 플랫폼 ‘코스뷰에이아이(Cosview AI, Cosmetic+View+AI)’를 12월 1일부터 운영한다고 밝혔다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": true
+}

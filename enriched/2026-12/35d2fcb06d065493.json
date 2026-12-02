@@ -1,0 +1,44 @@
+{
+ "doc_id": "35d2fcb06d065493",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.newscj.com/news/articleView.html?idxno=3454101",
+ "title": "K - 뷰티 수출 호황에 ODM업계 공장 증설 가속화",
+ "summary": "1~9월 누적 수출 액도 76억 5000만달러로 26.4% 늘었다. 대한화장품협회 관계자는 \" K - 뷰티 에 대한 국내외 주문량이 감당하기 어려운 수준으로 밀려들고 있다\"며 \"중소 ODM·OEM 업체까지 주문이 많이 들어오는 상태\"라고...",
+ "published_at": "2026-12-02T15:08:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "대한화장품협회"
+  ],
+  "keywords": [
+   "ODM 증설",
+   "화장품 수출",
+   "K-뷰티"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "K-뷰티 수출 호황으로 주문이 몰리면서 ODM 업계가 공장 증설을 서두르고 있다.",
+  "key_fact_quote": "대한화장품협회 관계자는 \" K - 뷰티 에 대한 국내외 주문량이 감당하기 어려운 수준으로 밀려들고 있다\"며",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": false
+}

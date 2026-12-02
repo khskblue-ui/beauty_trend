@@ -1,6 +1,6 @@
 {
  "day": "2026-12-03",
- "finished_at": "2026-12-02T16:27:20+00:00",
+ "finished_at": "2026-12-02T21:30:38+00:00",
  "sources": {
   "mfds_press": {
    "ok": true,
@@ -27,6 +27,153 @@
    "ok": true,
    "seen": 4,
    "new": 0,
+   "error": null,
+   "note": null
+  },
+  "cosmorning": {
+   "ok": true,
+   "seen": 50,
+   "new": 9,
+   "error": null,
+   "note": null
+  },
+  "jangup": {
+   "ok": true,
+   "seen": 50,
+   "new": 20,
+   "error": null,
+   "note": null
+  },
+  "thebk": {
+   "ok": true,
+   "seen": 50,
+   "new": 16,
+   "error": null,
+   "note": null
+  },
+  "cosinkorea": {
+   "ok": true,
+   "seen": 25,
+   "new": 9,
+   "error": null,
+   "note": null
+  },
+  "cosmeticsbusiness": {
+   "ok": true,
+   "seen": 20,
+   "new": 13,
+   "error": null,
+   "note": null
+  },
+  "premiumbeautynews": {
+   "ok": true,
+   "seen": 10,
+   "new": 1,
+   "error": null,
+   "note": null
+  },
+  "wwd": {
+   "ok": true,
+   "seen": 10,
+   "new": 4,
+   "error": null,
+   "note": null
+  },
+  "givaudan": {
+   "ok": true,
+   "seen": 25,
+   "new": 0,
+   "error": null,
+   "note": null
+  },
+  "symrise": {
+   "ok": true,
+   "seen": 40,
+   "new": 0,
+   "error": null,
+   "note": null
+  },
+  "ifra_news": {
+   "ok": true,
+   "seen": 0,
+   "new": 0,
+   "error": null,
+   "note": "12 links on page"
+  },
+  "dsm_firmenich": {
+   "ok": true,
+   "seen": 1,
+   "new": 1,
+   "error": null,
+   "note": "17 links on page"
+  },
+  "eu_cosmetics_reg": {
+   "ok": true,
+   "seen": 20,
+   "new": 0,
+   "error": null,
+   "note": null
+  },
+  "fda_fedreg": {
+   "ok": true,
+   "seen": 0,
+   "new": 0,
+   "error": null,
+   "note": null
+  },
+  "cosmorning+backfill": {
+   "ok": true,
+   "seen": 9,
+   "new": 0,
+   "error": null,
+   "note": "backfill 2026-11-30~2026-12-03"
+  },
+  "jangup+backfill": {
+   "ok": true,
+   "seen": 20,
+   "new": 0,
+   "error": null,
+   "note": "backfill 2026-11-30~2026-12-03"
+  },
+  "thebk+backfill": {
+   "ok": true,
+   "seen": 17,
+   "new": 1,
+   "error": null,
+   "note": "backfill 2026-11-30~2026-12-03"
+  },
+  "cosinkorea+backfill": {
+   "ok": true,
+   "seen": 9,
+   "new": 0,
+   "error": null,
+   "note": "backfill 2026-11-30~2026-12-03"
+  },
+  "cosmeticsbusiness+backfill": {
+   "ok": true,
+   "seen": 12,
+   "new": 0,
+   "error": null,
+   "note": "backfill 2026-11-30~2026-12-03"
+  },
+  "premiumbeautynews+backfill": {
+   "ok": true,
+   "seen": 1,
+   "new": 0,
+   "error": null,
+   "note": "backfill 2026-11-30~2026-12-03"
+  },
+  "wwd+backfill": {
+   "ok": true,
+   "seen": 16,
+   "new": 0,
+   "error": null,
+   "note": "backfill 2026-11-30~2026-12-03"
+  },
+  "naver_news": {
+   "ok": true,
+   "seen": 748,
+   "new": 109,
    "error": null,
    "note": null
   }

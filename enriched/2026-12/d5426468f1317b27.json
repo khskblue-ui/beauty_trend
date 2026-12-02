@@ -1,0 +1,61 @@
+{
+ "doc_id": "d5426468f1317b27",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100683",
+ "title": "이사배 브랜드 ‘투슬래시포’, 2026 글로우픽 어워드 종합대상 1위",
+ "summary": "뷰티 크리에이터이자 메이크업 아티스트 이사배가 전개하는 메이크업 브랜드 ‘투슬래시포(TWO SLASH FOUR)’의 대표 제품 ‘올 오버 페이스 블러쉬’가 ‘2026 글로우픽 X 앳코스메 코리아 어워드’에서 종합대상 1위를 차지했다.국내 뷰티 리뷰 플랫폼 글로우픽과 일본의 대표 뷰티 플랫폼 앳코스메 코리아가 함께하는 이번 어워드는 약 37만 건에 달하는 소비자 실사용 리뷰를 바탕으로 선정됐다. 투슬래시포의 ‘올 오버 페이스 블러쉬’는 종합대상 1위에 이어 파우더 블러셔 부문에서도 1위를 차지하며 2관왕에 올랐다. 특히 3회 연속 블",
+ "published_at": "2026-12-02T11:08:10+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "makeup",
+  "event_type": "other",
+  "countries": [
+   "KR",
+   "JP",
+   "VN",
+   "SG"
+  ],
+  "brands": [
+   "투슬래시포"
+  ],
+  "companies": [
+   "글로우픽",
+   "앳코스메 코리아",
+   "올리브영"
+  ],
+  "keywords": [
+   "멀티유즈 블러셔",
+   "색조 메이크업",
+   "뷰티 어워드"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "올 오버 페이스 블러쉬",
+    "brand": "투슬래시포",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "투슬래시포의 올 오버 페이스 블러쉬가 글로우픽 X 앳코스메 코리아 어워드에서 종합대상을 받았다.",
+  "key_fact_quote": "투슬래시포의 ‘올 오버 페이스 블러쉬’는 종합대상 1위에 이어 파우더 블러셔 부문에서도 1위를 차지하며 2관왕에 올랐다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": true
+}

@@ -1,0 +1,43 @@
+{
+ "doc_id": "79d7b30897e76213",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.dailypop.kr/news/articleView.html?idxno=105265",
+ "title": "[현장POP] 같은 핑크, 다른 ' 뷰티 전략'…홍대에 나란히 문 연 올리브영...",
+ "summary": "그동안 기초화장품을 중심으로 성장해 온 K뷰티 시장에서 상대적으로 수출 규모가 작은 색조화장품의 성장 가능성에 주목한 것이다. 올리브영은 색조 특화 매장을 통해 국내 색조 브랜드를 발굴하고 젊은 소비자와...",
+ "published_at": "2026-12-02T17:06:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "올리브영"
+  ],
+  "keywords": [
+   "색조 특화 매장",
+   "색조화장품"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "올리브영이 색조 특화 매장으로 국내 색조 브랜드 발굴에 나섰다.",
+  "key_fact_quote": "올리브영은 색조 특화 매장을 통해 국내 색조 브랜드를 발굴하고 젊은 소비자와",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": false
+}

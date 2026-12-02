@@ -1,0 +1,43 @@
+{
+ "doc_id": "556ba8a99324b5a9",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.inews24.com/view/2032958",
+ "title": "무신사 뷰티 , 해외 고객 거래액 3배 ↑…인디 브랜드 수출 교두보로",
+ "summary": "이 같은 성장세는 K뷰티 의 수출 호조와도 맞물린다. 식품의약품안전처에 따르면 올해 1~3분기 국내 화장품 수출 액은 전년 동기 대비 31.1% 증가한 111억달러(잠정)로 집계됐다. 9개월 만에 지난해 연간 수출 액인 114억달러에...",
+ "published_at": "2026-12-02T14:56:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "무신사 뷰티"
+  ],
+  "keywords": [
+   "인디 브랜드",
+   "K뷰티 수출"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "무신사 뷰티의 해외 고객 거래액이 크게 늘며 인디 브랜드 수출 통로가 되고 있다.",
+  "key_fact_quote": "무신사 뷰티 , 해외 고객 거래액 3배 ↑…인디 브랜드 수출 교두보로",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": false
+}

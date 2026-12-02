@@ -1,0 +1,42 @@
+{
+ "doc_id": "d3f45726a18833cb",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.joongang.co.kr/article/25484087",
+ "title": "뷰티 기기 있으면 우리 집이 피부과…시장 10년 새 26배 커져",
+ "summary": "관세청에 따르면 홈 뷰티 기기 수출 액(전기식 가정용 미용기기 기준)은 2016년 623억원에서 2024년 2813억원으로 증가했다. 올해는 7월까지 누적 1648억원으로, 연간 기준 3000억원을 돌파할 전망이다. 유로모니터 등에 따르면...",
+ "published_at": "2026-12-03T00:01:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "other",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "홈 뷰티 기기",
+   "뷰티 디바이스 수출",
+   "홈케어"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "가정용 미용기기 수출이 크게 늘며 홈 뷰티 기기 시장이 커지고 있다.",
+  "key_fact_quote": "관세청에 따르면 홈 뷰티 기기 수출 액(전기식 가정용 미용기기 기준)은 2016년 623억원에서 2024년 2813억원으로 증가했다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": false
+}

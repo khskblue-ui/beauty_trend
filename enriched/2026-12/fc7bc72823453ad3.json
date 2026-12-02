@@ -1,0 +1,77 @@
+{
+ "doc_id": "fc7bc72823453ad3",
+ "source": "cosmorning",
+ "source_name": "코스모닝",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.cosmorning.com/news/article.html?no=54105",
+ "title": "K-코스메틱, 세계 화장품 산업의 판을 바꾸다 ⑥ 부자재 부문 : K-패키징, 세계 표준을 만들다",
+ "summary": "K-뷰티의 혁신은 화장품 내용물에 머물지 않는다. 제품을 담고 보존하며 소비자에게 전달하는 패키징에서도 한국 기업들은 새로운 기술과 사용 방식을 제시해 왔다. 세계 시장에서 하나의 화장품 카테고리로 자리 잡은 쿠션 팩트가 대표적이다. 아모레퍼시픽은 2008년 아이오페 에어쿠션을 선보이며 쿠션 화…",
+ "published_at": "2026-12-02T18:48:23+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "아이오페"
+  ],
+  "companies": [
+   "아모레퍼시픽",
+   "삼화",
+   "코스맥스그룹",
+   "코스맥스네오",
+   "코스맥스",
+   "GS칼텍스",
+   "한국콜마"
+  ],
+  "keywords": [
+   "친환경 패키징",
+   "쿠션 팩트",
+   "단일 소재 용기",
+   "포장재 규제"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "아이오페 에어쿠션",
+    "brand": "아이오페",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "모션 다이얼 립",
+    "brand": null,
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "한국 패키징 기업들이 쿠션 용기와 친환경 소재로 세계 화장품 패키징 기준을 바꾸고 있다.",
+  "key_fact_quote": "세계 시장에서 하나의 화장품 카테고리로 자리 잡은 쿠션 팩트가 대표적이다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "폴리프로필렌",
+    "quote": "코스맥스는 2024년 GS칼텍스와 협력해 쿠션 용기의 안정성을 강화한 기능성 폴리프로필렌(PP) 소재를 개발했다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": true
+}

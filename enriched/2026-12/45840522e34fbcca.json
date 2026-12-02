@@ -1,0 +1,53 @@
+{
+ "doc_id": "45840522e34fbcca",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=321384",
+ "title": "미샤, 고주파 기기 'RF 써마 프로' 출시…홈 뷰티 시장 진출",
+ "summary": "미샤는 이번 신제품 을 시작으로 화장품 중심의 제품군을 가정용 미용기기로 넓혀 글로벌 홈 뷰티 시장을 공략하겠다는 계획이다. 'RF 써마 프로'는 1.0MHz, 0.9MHz, 0.7MHz 등 세 가지 주파수의 고주파를 활용한 제품이다....",
+ "published_at": "2026-12-02T16:24:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "미샤"
+  ],
+  "companies": [],
+  "keywords": [
+   "홈 뷰티 기기",
+   "고주파 미용기기"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "RF 써마 프로",
+    "brand": "미샤",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "미샤, 고주파 기기 'RF 써마 프로' 출시…홈 뷰티 시장 진출",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "미샤가 고주파 미용기기를 내놓고 홈 뷰티 시장에 진출했다.",
+  "key_fact_quote": "미샤는 이번 신제품 을 시작으로 화장품 중심의 제품군을 가정용 미용기기로 넓혀 글로벌 홈 뷰티 시장을 공략하겠다는 계획이다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": false
+}

@@ -1,0 +1,44 @@
+{
+ "doc_id": "ed9fc294d6151775",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261202010001056",
+ "title": "[르포] 한국콜마, K스킨케어 전초기지…연 8억9000만개 생산",
+ "summary": "단 9개월 만에 지난해 연간 수출액의 97%를 달성했다.한국콜마 관계자는 \"이같은 K뷰티 수출 신화의 주역들은 대기업 브랜드가 아닌 인디브랜드라 불리는 중소기업의 브랜드\"라며 \"이들 대부분은 자체 연구시설이나...",
+ "published_at": "2026-12-02T18:10:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "한국콜마"
+  ],
+  "keywords": [
+   "인디 브랜드",
+   "ODM 생산",
+   "K스킨케어"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "한국콜마는 K뷰티 수출을 이끈 주역이 중소 인디브랜드라고 설명했다.",
+  "key_fact_quote": "한국콜마 관계자는 \"이같은 K뷰티 수출 신화의 주역들은 대기업 브랜드가 아닌 인디브랜드라 불리는 중소기업의 브랜드\"라며",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": false
+}

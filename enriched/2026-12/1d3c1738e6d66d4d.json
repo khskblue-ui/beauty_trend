@@ -1,0 +1,45 @@
+{
+ "doc_id": "1d3c1738e6d66d4d",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.opinionnews.co.kr/news/articleView.html?idxno=147811",
+ "title": "식탁 넘어 패션· 뷰티 까지...유통가, '웰니스' 신사업 키운다",
+ "summary": "식품기업은 건강식 브랜드 를 잇달아 선보이고, 뷰티 ·패션 플랫폼도 전문관을 신설하는 등 웰니스 사업을... 푸드 브랜드 '칙키피(Chikkippi)' 제품 4종을 선보인다. 사진제공=삼양식품 올리브베러는 론칭 100일 만에 웰니스...",
+ "published_at": "2026-12-02T14:38:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "뷰티 브랜드 론칭",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "올리브베러"
+  ],
+  "companies": [
+   "삼양식품"
+  ],
+  "keywords": [
+   "웰니스",
+   "웰니스 전문관"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "식품기업과 뷰티와 패션 플랫폼이 웰니스 사업을 키우고 있다.",
+  "key_fact_quote": "식품기업은 건강식 브랜드 를 잇달아 선보이고, 뷰티 ·패션 플랫폼도 전문관을 신설하는 등 웰니스 사업을",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": false
+}

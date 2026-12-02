@@ -1,0 +1,47 @@
+{
+ "doc_id": "c472f03df20972cc",
+ "source": "cosmeticsbusiness",
+ "source_name": "Cosmetics Business",
+ "group": "global_trade",
+ "lang": "en",
+ "url": "https://www.cosmeticsbusiness.com/loreal-first-gucci-beauty-launch-2027-licence-coty-end",
+ "title": "L’Oréal’s first Gucci Beauty launch is coming in 2027",
+ "summary": "L’Oréal CFO Christophe Babule has revealed that the French beauty giant is already working on a new fragrance for Gucci, ahead of gaining the Kering-owned fashion brand’s beauty license from Coty",
+ "published_at": "2026-12-02T21:41:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "headline",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "fragrance",
+  "event_type": "business",
+  "countries": [
+   "FR"
+  ],
+  "brands": [
+   "Gucci"
+  ],
+  "companies": [
+   "L’Oréal",
+   "Kering",
+   "Coty"
+  ],
+  "keywords": [
+   "뷰티 라이선스",
+   "럭셔리 향수"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "로레알이 코티로부터 구찌 뷰티 라이선스를 넘겨받기에 앞서 구찌의 새 향수를 개발하고 있다.",
+  "key_fact_quote": "L’Oréal CFO Christophe Babule has revealed that the French beauty giant is already working on a new fragrance for Gucci, ahead of gaining the Kering-owned fashion brand’s beauty license from Coty",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": false
+}

@@ -1,0 +1,44 @@
+{
+ "doc_id": "0e9725c37d0409d0",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.apparelnews.co.kr/news/news_view/?idx=229373",
+ "title": "아떼, 선크림 사계절 내내 판다",
+ "summary": "비건 뷰티 브랜드 '아떼(athe)'가 선케어 라인의 성장세를 이어가고 있다. 자외선 차단을 넘어 피부 진정과 톤... 인플루언서 협업과 신제품 출시 를 통해 신규 고객과의 접점을 확대하는 한편, 소비자의 실제 사용 경험과...",
+ "published_at": "2026-12-02T22:04:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "뷰티 신제품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "아떼"
+  ],
+  "companies": [],
+  "keywords": [
+   "비건 뷰티",
+   "선케어",
+   "사계절 선크림"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "비건 뷰티 브랜드 아떼가 선케어 라인의 성장세를 이어가고 있다.",
+  "key_fact_quote": "비건 뷰티 브랜드 '아떼(athe)'가 선케어 라인의 성장세를 이어가고 있다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": false
+}

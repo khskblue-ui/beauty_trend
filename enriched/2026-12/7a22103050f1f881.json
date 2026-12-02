@@ -1,0 +1,45 @@
+{
+ "doc_id": "7a22103050f1f881",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.inews24.com/view/2032902",
+ "title": "\"안 그래도 고민 깊은데\"⋯K-뷰티 도전에 직면한 미용 의료기기 업계",
+ "summary": "화장품 과 가정용 미용기기로 성장한 K뷰티 기업들의 해당 시장 진출이 본격화되고 있어서다. 외형 성장... 내년에는 신제품 1종을 추가로 출시하고, 일본 등 아시아 시장을 중심으로 수출도 추진한다. 아모레퍼시픽그룹도...",
+ "published_at": "2026-12-02T11:50:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR",
+   "JP"
+  ],
+  "brands": [],
+  "companies": [
+   "아모레퍼시픽그룹"
+  ],
+  "keywords": [
+   "미용 의료기기",
+   "가정용 미용기기",
+   "시장 진출"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "화장품과 가정용 미용기기로 성장한 K뷰티 기업들이 미용 의료기기 시장에 본격 진출하고 있다.",
+  "key_fact_quote": "화장품 과 가정용 미용기기로 성장한 K뷰티 기업들의 해당 시장 진출이 본격화되고 있어서다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": false
+}

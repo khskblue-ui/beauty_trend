@@ -1,0 +1,91 @@
+{
+ "doc_id": "0629c68d6e998425",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100668",
+ "title": "빌헴 퍼퓨머리 메인 컬렉션 베스트셀러 향수 5종",
+ "summary": "뉴욕에서 탄생한 럭셔리 니치 프래그런스 하우스 빌헴 퍼퓨머리(Vilhelm Parfumerie)가 11월, 독창적인 스토리텔링과 감각적인 조향이 어우러진 시그니처 향수 컬렉션을 선보인다.빌헴 퍼퓨머리는 스웨덴 출신의 크리에이티브 디렉터이자 디자이너인 ‘얀 빌헴 알그렌(Jan Vilhelm Ahlgren)’ 이 설립한 브랜드로, 과거의 아름다운 기억과 특별한 순간을 현대적인 향의 언어로 재해석한다. 브랜드명 '빌헴(Vilhelm)'은 창립자의 미들 네임이자, 언제나 자신만의 향을 즐겼던 할아버지를 기리는 이름에서 유래했",
+ "published_at": "2026-12-02T09:38:14+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "fragrance",
+  "event_type": "other",
+  "countries": [
+   "US",
+   "FR"
+  ],
+  "brands": [
+   "빌헴 퍼퓨머리"
+  ],
+  "companies": [],
+  "keywords": [
+   "니치 향수",
+   "스토리텔링 향수",
+   "시그니처 컬렉션"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "디어 폴리",
+    "brand": "빌헴 퍼퓨머리",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "모닝 체스",
+    "brand": "빌헴 퍼퓨머리",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "룸 서비스",
+    "brand": "빌헴 퍼퓨머리",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "포에츠 오브 베를린",
+    "brand": "빌헴 퍼퓨머리",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "망고 스킨",
+    "brand": "빌헴 퍼퓨머리",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "빌헴 퍼퓨머리가 메인 컬렉션의 베스트셀러 향수를 소개했다.",
+  "key_fact_quote": "브랜드의 핵심 라인인 메인 컬렉션(Main Collection)은 각각의 향수에 고유한 서사와 감성을 담아낸 시그니처 컬렉션으로, 그중에서도 가장 많은 사랑을 받아온 베스트셀러 5종이 대표적이다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": true
+}

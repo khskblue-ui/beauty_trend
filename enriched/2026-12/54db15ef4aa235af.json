@@ -1,0 +1,46 @@
+{
+ "doc_id": "54db15ef4aa235af",
+ "source": "cosmeticsbusiness",
+ "source_name": "Cosmetics Business",
+ "group": "global_trade",
+ "lang": "en",
+ "url": "https://www.cosmeticsbusiness.com/jojoba-desert-reports-exceptional-2026-harvest",
+ "title": "Jojoba Desert reports exceptional 2026 harvest",
+ "summary": "Outstanding harvest quality and volume demonstrate the expertise and capabilities behind JD’s longstanding commitment to security of supply",
+ "published_at": "2026-12-02T18:10:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "headline",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "ingredient",
+  "event_type": "ingredient",
+  "countries": [],
+  "brands": [],
+  "companies": [
+   "Jojoba Desert"
+  ],
+  "keywords": [
+   "호호바 오일",
+   "원료 공급 안정성"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "호호바 원료 공급사가 올해 수확의 품질과 물량이 뛰어났다고 밝혔다.",
+  "key_fact_quote": "Outstanding harvest quality and volume demonstrate the expertise and capabilities behind JD’s longstanding commitment to security of supply",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "Jojoba",
+    "quote": "Jojoba Desert reports exceptional 2026 harvest"
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": false
+}

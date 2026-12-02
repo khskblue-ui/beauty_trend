@@ -1,0 +1,54 @@
+{
+ "doc_id": "abbba5bb942a0073",
+ "source": "thebk",
+ "source_name": "뷰티경제",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.thebk.co.kr/news/articleView.html?idxno=313186",
+ "title": "K-Beauty's Global Growth Is No Longer Just a China Story",
+ "summary": "South Korea\\'s cosmetics industry is entering a new phase of global growth, one that is increasingly defined by market diversification rather than dependence on China.According to data from the Ministry of Trade, Industry and Energy, Korean cosmetics exports reached USD 1.45 billion in November, up 5",
+ "published_at": "2026-12-02T12:13:23+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR",
+   "CN",
+   "US",
+   "JP"
+  ],
+  "brands": [
+   "Amorepacific"
+  ],
+  "companies": [
+   "Ministry of Trade, Industry and Energy",
+   "Amorepacific",
+   "LG Household & Health Care",
+   "Aekyung Industrial",
+   "Cosmax"
+  ],
+  "keywords": [
+   "K뷰티 수출",
+   "시장 다변화",
+   "현지화 전략",
+   "탈중국"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "K뷰티 수출 성장이 중국 의존에서 벗어나 여러 지역으로 다변화되고 있다.",
+  "key_fact_quote": "South Korea's cosmetics industry is entering a new phase of global growth, one that is increasingly defined by market diversification rather than dependence on China.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": true
+}

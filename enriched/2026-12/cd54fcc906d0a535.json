@@ -1,0 +1,44 @@
+{
+ "doc_id": "cd54fcc906d0a535",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.the-stock.kr/news/articleView.html?idxno=33981",
+ "title": "한국미라클피플사, 캡슐세제· K - 뷰티 로 성장축 확대…2027년 매출 680억 ...",
+ "summary": "기존 세제 중심 사업구조에 K - 뷰티 OEM·ODM과 자체 화장품 브랜드를 더하고, 살생물제품 규제 강화에... 기업과 수출 관련 양해각서(MOU)를 체결했다. 전시 기간 국내외 바이어 100여개사가 부스를 방문했고, 이 가운데...",
+ "published_at": "2026-12-02T14:34:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "한국미라클피플사"
+  ],
+  "keywords": [
+   "K뷰티 OEM",
+   "자체 화장품 브랜드",
+   "캡슐세제"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "한국미라클피플사가 세제 사업에 K뷰티 위탁생산과 자체 화장품 브랜드를 더해 성장축을 넓힌다.",
+  "key_fact_quote": "기존 세제 중심 사업구조에 K - 뷰티 OEM·ODM과 자체 화장품 브랜드를 더하고,",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": false
+}

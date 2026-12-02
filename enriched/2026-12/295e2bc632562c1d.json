@@ -1,0 +1,69 @@
+{
+ "doc_id": "295e2bc632562c1d",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100665",
+ "title": "씨앤텍, 화성공장 리뉴얼 통해 글로벌 시장 정조준",
+ "summary": "화장품 OEM·ODM 기업 씨앤텍(대표 박한욱)이 화성공장을 리뉴얼하고, 티슈·패드 등 원단 기반의 소재 특화 생산거점으로 만들겠다고 2일 밝혔다. 경기도 화성시 초록로에 준공된 씨앤텍 화성공장은 생산동 3개 층, 사무동 4개 층에 연면적 12,889㎡ 규모다. 100명 이상의 인력이 근무하며, 연간 1억 5,000만 개 제품 생산능력을 갖췄다. 스킨팩, 클렌징 티슈, 립앤아이 리무버 패드 등의 생산라인을 확충하고, 특화된 원단을 기반으로 한 소재 결합 제품인 손·발 마스크, 힐패치, 스팟패치, 니들패치 등의 생산에 집중할 계획이다",
+ "published_at": "2026-12-02T08:51:55+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "씨앤텍"
+  ],
+  "keywords": [
+   "화장품 ODM",
+   "생산설비 확충",
+   "패드 제품",
+   "마스크팩"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "SSC 스킨팩",
+    "brand": "씨앤텍",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "MG:gel 마스크",
+    "brand": "씨앤텍",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "씨앤텍이 화성공장을 리뉴얼해 티슈와 패드 등 원단 기반 소재 특화 생산거점으로 만들겠다고 밝혔다.",
+  "key_fact_quote": "화장품 OEM·ODM 기업 씨앤텍(대표 박한욱)이 화성공장을 리뉴얼하고, 티슈·패드 등 원단 기반의 소재 특화 생산거점으로 만들겠다고 2일 밝혔다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "하이드로겔",
+    "quote": "하이드로겔 마스크·패치, 클렌징 티슈, 손발 마스크, 기초 스킨케어 제품 등을 생산하고, 자체 개발한 MG:gel 마스크는 2021년 KOTRA 선정 차세대 세계일류상품에 선정된 바 있다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": true
+}

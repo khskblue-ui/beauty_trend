@@ -1,0 +1,45 @@
+{
+ "doc_id": "d63deaa877477931",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.newsis.com/view/NISX20261202_0003892311",
+ "title": "K뷰티 , 성인 넘어 아기피부까지 챙긴다…아토팜·궁중비책 해외 공략 속...",
+ "summary": "영유아 화장품이 전체 K뷰티 수출 에서 차지하는 비중이 아직 제한적인 만큼 신뢰도를 바탕으로 성장 가능성이 높다고 보고 있다. 식약처의 2024년 화장품 유형별 수출 통계에서 영유아용 제품류 수출액은 41억원으로 전체...",
+ "published_at": "2026-12-02T15:18:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "아토팜",
+   "궁중비책"
+  ],
+  "companies": [],
+  "keywords": [
+   "영유아 화장품",
+   "K뷰티 수출",
+   "유아 스킨케어"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "K뷰티 업계가 영유아 화장품으로 해외 시장을 공략하고 있다.",
+  "key_fact_quote": "영유아 화장품이 전체 K뷰티 수출 에서 차지하는 비중이 아직 제한적인 만큼 신뢰도를 바탕으로 성장 가능성이 높다고 보고 있다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-5",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": false
+}

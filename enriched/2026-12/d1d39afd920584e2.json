@@ -1,0 +1,42 @@
+{
+ "doc_id": "d1d39afd920584e2",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://daily.hankooki.com/news/articleView.html?idxno=1431376",
+ "title": "\"잘 팔린 상품 더 팔자\"…유통가, ' 뷰티 결산 마케팅' 활발",
+ "summary": "특히 신제품 출시 주기가 짧고 유사한 기능의 상품이 많은 뷰티 시장에서는 다른 소비자의 구매 이력이나 사용 후기가 상품 선택의 기준으로 작용한다. 유통사가 직접 인기 상품을 선별해 소개함으로써 소비자의 상품...",
+ "published_at": "2026-12-02T14:58:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "뷰티 신제품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "뷰티 결산 마케팅",
+   "인기 상품 큐레이션",
+   "사용 후기"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "뷰티 시장에서는 다른 소비자의 구매 이력과 사용 후기가 상품 선택 기준으로 작용해 유통가가 결산 마케팅에 나서고 있다.",
+  "key_fact_quote": "특히 신제품 출시 주기가 짧고 유사한 기능의 상품이 많은 뷰티 시장에서는 다른 소비자의 구매 이력이나 사용 후기가 상품 선택의 기준으로 작용한다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": false
+}

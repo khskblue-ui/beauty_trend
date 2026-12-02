@@ -1,0 +1,49 @@
+{
+ "doc_id": "11f2e62999c148c3",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.ajunews.com/view/20261119225218649",
+ "title": "히트상품 하나론 부족…K뷰티, '제2의 주력상품' 확보전",
+ "summary": "美 틱톡숍 2위 닥터멜락신 인수 나선 에이피알 달바, 미스트 외 화장품 수출 비중 60% 돌파 아주경제=박보람... 소셜미디어(SNS)를 타고 단기간에 판매량을 끌어올릴 수 있게 됐지만 유행 변화와 신제품 경쟁도 빨라진...",
+ "published_at": "2026-12-02T17:22:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR",
+   "US"
+  ],
+  "brands": [
+   "닥터멜락신",
+   "달바"
+  ],
+  "companies": [
+   "에이피알"
+  ],
+  "keywords": [
+   "K뷰티 수출",
+   "인수합병",
+   "틱톡숍",
+   "제품 포트폴리오 다각화"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "K뷰티 기업들이 히트 상품 하나에 기대지 않고 두 번째 주력 상품 확보에 나서고 있다.",
+  "key_fact_quote": "히트상품 하나론 부족…K뷰티, '제2의 주력상품' 확보전",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": false
+}

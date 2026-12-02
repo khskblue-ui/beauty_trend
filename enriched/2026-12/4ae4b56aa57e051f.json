@@ -1,0 +1,47 @@
+{
+ "doc_id": "4ae4b56aa57e051f",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447625",
+ "title": "연말에도 달리는 화장품…11월 수출 역대 두 번째",
+ "summary": "지난 1일 기준 미국 아마존 스킨케어 상위 100개 제품 가운데 K뷰티 는 47개였고, 이 중 에이피알[278470]의 메디큐브가 16개를 차지했다. 수출 증가율은 올해 상반기 25%, 3분기 34%를 거쳐 10월과 11월 두 달 동안 53%로...",
+ "published_at": "2026-12-02T10:48:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR",
+   "US"
+  ],
+  "brands": [
+   "메디큐브"
+  ],
+  "companies": [
+   "에이피알"
+  ],
+  "keywords": [
+   "화장품 수출",
+   "K뷰티 스킨케어",
+   "온라인 마켓플레이스"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "연말에도 화장품 수출 증가세가 이어지고 미국 아마존 스킨케어 상위 제품에서 K뷰티 비중이 크다.",
+  "key_fact_quote": "지난 1일 기준 미국 아마존 스킨케어 상위 100개 제품 가운데 K뷰티 는 47개였고, 이 중 에이피알[278470]의 메디큐브가 16개를 차지했다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": false
+}

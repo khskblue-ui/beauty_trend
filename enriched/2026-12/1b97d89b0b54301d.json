@@ -1,0 +1,65 @@
+{
+ "doc_id": "1b97d89b0b54301d",
+ "source": "cosinkorea",
+ "source_name": "코스인코리아",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "http://www.cosinkorea.com/news/article.html?no=58860",
+ "title": "태국, 내수 넘어 아세안 뷰티 허브로... T-뷰티의 부상, K-뷰티 변수 될까?",
+ "summary": "[코스인코리아닷컴 김세화 기자]태국 뷰티 시장이 새로운 확장 국면에 진입하고 있다. 가처분소득 증가와 화장품 소비 확대에 힘입어 내수시장이 성장하는 가운데, 현지 브랜드의 경쟁력 강화와 해외 진출도 본격화했다. 그동안 K-뷰티의 주요 수출시장으로 주목받았던 태국이 이제는 자체 브랜드와 생산…",
+ "published_at": "2026-12-02T13:57:49+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "TH",
+   "KR",
+   "ID",
+   "MY",
+   "VN"
+  ],
+  "brands": [
+   "스리찬",
+   "미스틴",
+   "스네일 화이트",
+   "오리엔탈 프린세스"
+  ],
+  "companies": [],
+  "keywords": [
+   "T-뷰티",
+   "더마코스메틱",
+   "스키니멀리즘",
+   "코스메슈티컬"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "태국이 자체 브랜드와 생산 기반으로 아세안 뷰티 시장에서 영향력을 키우며 K-뷰티의 경쟁자로 떠오를 수 있다.",
+  "key_fact_quote": "그동안 K-뷰티의 주요 수출시장으로 주목받았던 태국이 이제는 자체 브랜드와 생산 인프라를 기반으로 아세안(ASEAN) 뷰티 시장에서 영향력을 확대하며, K-뷰티의 새로운 경쟁자로 부상할 가능성이 제기된다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "레티놀",
+    "quote": "레티놀, 비타민C, 나이아신아마이드 등 기능성 성분에 대한 관심이 높아진 가운데, 여러 단계의 스킨케어를 간소화해 하나의 제품으로 다양한 기능을 해결하려는 소비 경향도 나타나고 있다."
+   },
+   {
+    "name": "비타민C",
+    "quote": "레티놀, 비타민C, 나이아신아마이드 등 기능성 성분에 대한 관심이 높아진 가운데, 여러 단계의 스킨케어를 간소화해 하나의 제품으로 다양한 기능을 해결하려는 소비 경향도 나타나고 있다."
+   },
+   {
+    "name": "나이아신아마이드",
+    "quote": "레티놀, 비타민C, 나이아신아마이드 등 기능성 성분에 대한 관심이 높아진 가운데, 여러 단계의 스킨케어를 간소화해 하나의 제품으로 다양한 기능을 해결하려는 소비 경향도 나타나고 있다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": true
+}

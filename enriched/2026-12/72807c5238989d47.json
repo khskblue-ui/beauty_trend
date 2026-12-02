@@ -1,0 +1,111 @@
+{
+ "doc_id": "72807c5238989d47",
+ "source": "cosinkorea",
+ "source_name": "코스인코리아",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "http://www.cosinkorea.com/news/article.html?no=58856",
+ "title": "인도네시아 화장품 할랄 의무화 2028년으로 연기… 베트남, 해외 판매자 신원 인증 요구",
+ "summary": "[코스인코리아닷컴 길태윤 기자]대한화장품산업연구원은 12월 1일 발간한 ‘2026 글로벌 코스메틱 포커스’ 10호(인도네시아·베트남 편)에서 두 시장의 규제 변화와 현지 인기 제품, 마케팅 사례를 소개했다. 인도네시아가 화장품 등 일부 품목의 할랄 인증 의무화 기한을 2028년 10월 17일까지 연장…",
+ "published_at": "2026-12-02T11:01:40+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "regulation",
+  "event_type": "regulation",
+  "countries": [
+   "ID",
+   "VN",
+   "KR"
+  ],
+  "brands": [
+   "코스알엑스",
+   "디어미뷰티",
+   "오스윗싱가포르",
+   "비엔비지",
+   "롬앤",
+   "코쿤"
+  ],
+  "companies": [
+   "대한화장품산업연구원",
+   "소시올라",
+   "더지오이스킨푸드"
+  ],
+  "keywords": [
+   "할랄 인증",
+   "전자상거래 규제",
+   "라이브커머스",
+   "인플루언서 마케팅"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "약산성 굿모닝 젤 클렌저",
+    "brand": "코스알엑스",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "세럼 립틴트",
+    "brand": "디어미뷰티",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "진저 샴푸",
+    "brand": "오스윗싱가포르",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "비타제닉 젤리 마스크",
+    "brand": "비엔비지",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "제로 벨벳 틴트",
+    "brand": "롬앤",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "포멜로 헤어 토닉",
+    "brand": "코쿤",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "인도네시아가 화장품 할랄 인증 의무화 기한을 연장했고 베트남은 해외 온라인 판매자에게 전자 신원 인증을 요구한다.",
+  "key_fact_quote": "인도네시아가 화장품 등 일부 품목의 할랄 인증 의무화 기한을 2028년 10월 17일까지 연장했다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": true
+}

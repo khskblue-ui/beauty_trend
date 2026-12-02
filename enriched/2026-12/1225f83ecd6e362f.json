@@ -1,0 +1,44 @@
+{
+ "doc_id": "1225f83ecd6e362f",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.ktnews.com/news/articleView.html?idxno=150619",
+ "title": "2026결산 BEST OF BEST \"K패션· 뷰티 , 세계를 무대로 성장의 판을 넓히다...",
+ "summary": "특히 올해는 K패션· 뷰티 의 글로벌 확장성이 한층 부각된 해였다. 일본과 중국, 동남아시아를 넘어 북미와 유럽 등으로 영토를 넓히며 글로벌 브랜드로 도약하는 움직임이 본격화됐다. 단순 수출 에서 벗어나 현지 유통망...",
+ "published_at": "2026-12-02T19:32:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR",
+   "JP",
+   "CN"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "K뷰티 글로벌 확장",
+   "현지 유통망",
+   "K패션"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "올해 K패션과 뷰티가 북미와 유럽으로 시장을 넓히며 글로벌 확장성이 부각됐다.",
+  "key_fact_quote": "특히 올해는 K패션· 뷰티 의 글로벌 확장성이 한층 부각된 해였다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": false
+}

@@ -1,0 +1,51 @@
+{
+ "doc_id": "a08966793df18cd5",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.donga.com/news/Economy/article/all/20261202/135130744/2",
+ "title": "불가사리로 만든 화장품 , 매출 90%가 해외…명동·강남 약국 진출",
+ "summary": "화장품 브랜드 라보페는 약국 전문 헬스케어 플랫폼 ‘편한가’와 협력해 전국 25개 약국에 입점했다고 2일 밝혔다. 올해 말까지 30개, 내년까지 200개 이상 약국에 입점하는 것이 목표다. 라보페는 2022년 출시 된...",
+ "published_at": "2026-12-02T15:51:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "라보페"
+  ],
+  "companies": [
+   "편한가"
+  ],
+  "keywords": [
+   "약국 화장품",
+   "약국 유통",
+   "해외 매출"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "화장품 브랜드 라보페가 약국 헬스케어 플랫폼 편한가와 협력해 전국 약국에 입점했다.",
+  "key_fact_quote": "화장품 브랜드 라보페는 약국 전문 헬스케어 플랫폼 ‘편한가’와 협력해 전국 25개 약국에 입점했다고 2일 밝혔다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "불가사리",
+    "quote": "불가사리로 만든 화장품 , 매출 90%가 해외…명동·강남 약국 진출"
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": false
+}

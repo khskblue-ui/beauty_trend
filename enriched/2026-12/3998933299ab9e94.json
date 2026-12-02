@@ -1,0 +1,42 @@
+{
+ "doc_id": "3998933299ab9e94",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.sedaily.com/article/20121679?ref=naver",
+ "title": "크래프톤, 5270억 대규모 ‘AI 투자’…데이터센터 전담 자회사 설립",
+ "summary": "뷰티 스타트업 창업자에게는 ODM 파트너의 생산 여력 확보와 함께 선케어·기초화장품 카테고리의 가파른 성장세를 반영한 제품 포트폴리오 전략 수립이 시급한 상황이다. 5. 기술 수출 에 상장까지…딥테크 성장...",
+ "published_at": "2026-12-02T10:31:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": false,
+  "category": "other",
+  "event_type": "other",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "크래프톤"
+  ],
+  "keywords": [
+   "AI 투자"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "크래프톤이 대규모 AI 투자와 데이터센터 전담 자회사 설립에 나섰다.",
+  "key_fact_quote": "크래프톤, 5270억 대규모 ‘AI 투자’…데이터센터 전담 자회사 설립",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": false
+}

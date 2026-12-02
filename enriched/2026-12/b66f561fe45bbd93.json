@@ -1,0 +1,45 @@
+{
+ "doc_id": "b66f561fe45bbd93",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.slist.kr/news/articleView.html?idxno=786637",
+ "title": "퍼퓨머 에이치, 'INK ON PAPER'→COS 퍼퓨머리, 향수 &솔리드 퍼퓸 시리즈",
+ "summary": "사진=퍼퓨머 에이치 런던의 니치 향수 브랜드 퍼퓨머 에이치가 2026년 연말을 맞아 홀리데이 캠페인 'INK ON PAPER'를 전개한다. 홀리데이 시즌에 맞춰 새롭게 단장한 퍼퓨머 에이치 도산 플래그십 스토어는 잉크와...",
+ "published_at": "2026-12-02T22:52:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "니치 향수",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "fragrance",
+  "event_type": "other",
+  "countries": [
+   "GB",
+   "KR"
+  ],
+  "brands": [
+   "퍼퓨머 에이치"
+  ],
+  "companies": [],
+  "keywords": [
+   "니치 향수",
+   "홀리데이 캠페인",
+   "솔리드 퍼퓸"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "런던 니치 향수 브랜드 퍼퓨머 에이치가 연말 홀리데이 캠페인을 펼친다.",
+  "key_fact_quote": "런던의 니치 향수 브랜드 퍼퓨머 에이치가 2026년 연말을 맞아 홀리데이 캠페인 'INK ON PAPER'를 전개한다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": false
+}

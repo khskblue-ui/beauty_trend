@@ -1,0 +1,44 @@
+{
+ "doc_id": "f0eb5b73d6cbf09d",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.mediapen.com/news/view/1141697",
+ "title": "[미르의 알기쉬운 비즈니스]韓 화장품 엘로엘, 브라질서 독점 판매…현지...",
+ "summary": "국내 화장품 브랜드 엘로엘(ELROEL)이 브라질 대형 뷰티 유통기업의 독점 판매... 신제품 을 처음 접하는 소비자가 특정 판매처를 방문하도록 유도하고, 브랜드 인지도...",
+ "published_at": "2026-12-02T09:52:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "BR",
+   "KR"
+  ],
+  "brands": [
+   "엘로엘"
+  ],
+  "companies": [],
+  "keywords": [
+   "독점 판매",
+   "남미 시장"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "화장품 브랜드 엘로엘이 브라질 대형 뷰티 유통기업을 통해 독점 판매에 나섰다.",
+  "key_fact_quote": "국내 화장품 브랜드 엘로엘(ELROEL)이 브라질 대형 뷰티 유통기업의 독점 판매",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": false
+}

@@ -1,0 +1,48 @@
+{
+ "doc_id": "c879f5f3142a693c",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.ekn.kr/web/view.php?key=20261202023007609",
+ "title": "[똑똑한뷰티] 구다이글로벌, 코스맥스, 투슬래시포, 아모레퍼시픽, 토니...",
+ "summary": "최근 한국 기초 화장품 에 대한 현지 유통업체와 소비자들의 관심도 높아지고 있다. 구다이글로벌의... 신제품 은 클린디 공식몰, 네이버 브랜드스토어, 카카오톡 선물하기, 쿠팡 등에서 구매할 수 있다. 올리브영 입점도...",
+ "published_at": "2026-12-02T11:30:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "클린디"
+  ],
+  "companies": [
+   "구다이글로벌",
+   "코스맥스",
+   "투슬래시포",
+   "아모레퍼시픽"
+  ],
+  "keywords": [
+   "기초 화장품",
+   "K뷰티 수출"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "한국 기초 화장품에 대한 현지 유통업체와 소비자의 관심이 높아지고 있다.",
+  "key_fact_quote": "최근 한국 기초 화장품 에 대한 현지 유통업체와 소비자들의 관심도 높아지고 있다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": false
+}

@@ -1,0 +1,55 @@
+{
+ "doc_id": "7f043eeef5a06b95",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100679",
+ "title": "파마리서치, ‘제18회 대한민국코스닥대상’ 최고상 국무총리상 수상",
+ "summary": "재생의학 전문기업 파마리서치(대표이사 손지훈)는 ‘제18회 대한민국코스닥대상’에서 최고상인 국무총리상을 수상했다고 2일 밝혔다.대한민국코스닥대상은 투자자의 신뢰를 높이고 코스닥 브랜드 가치를 제고하기 위해 코스닥협회와 중소벤처기업부가 공동 주최하는 시상식이다. ▲경영실적 ▲시장공헌도 ▲기술개발 ▲ESG 경영 ▲일자리 창출 등의 정량평가와 기업 방문 등을 통한 정성평가를 종합해 수상 기업을 선정한다. 2022년부터 정부시상으로 격상됐으며 최고상인 국무총리상을 비롯해 중소벤처기업부 장관상, 금융위원회 위원장상 등 총 9개 부문을 시상한",
+ "published_at": "2026-12-02T10:54:52+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "리쥬란"
+  ],
+  "companies": [
+   "파마리서치"
+  ],
+  "keywords": [
+   "스킨부스터",
+   "더마 코스메틱",
+   "PDRN"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "파마리서치가 대한민국코스닥대상에서 최고상인 국무총리상을 받았다.",
+  "key_fact_quote": "재생의학 전문기업 파마리서치(대표이사 손지훈)는 ‘제18회 대한민국코스닥대상’에서 최고상인 국무총리상을 수상했다고 2일 밝혔다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "PN",
+    "quote": "파마리서치는 연어의 생식세포에서 추출한 DNA 조각인 PN(폴리뉴클레오티드), PDRN(폴리데옥시리보뉴클레오티드)의 가능성에 주목해 원료 국산화와 연구개발을 이어왔다."
+   },
+   {
+    "name": "PDRN",
+    "quote": "파마리서치는 연어의 생식세포에서 추출한 DNA 조각인 PN(폴리뉴클레오티드), PDRN(폴리데옥시리보뉴클레오티드)의 가능성에 주목해 원료 국산화와 연구개발을 이어왔다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": true
+}

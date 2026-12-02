@@ -1,0 +1,54 @@
+{
+ "doc_id": "b5f21a8b503b4d8a",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.wikitree.co.kr/articles/1179646",
+ "title": "성수 게릴라 이벤트 연 정샘물, '돌고 돌아 정샘물' 쿠션 6년 연속 수상...",
+ "summary": "에센셜 스킨 누더 쿠션은 2015년 출시 된 제품으로, 회사 측은 베이스 메이크업 시장에서 오래 자리를 지켜 온 스테디셀러라고 소개했다. 신제품 이 잇따라 나오는 가운데에도 소비자가 다시 찾는 쿠션이라는 뜻에서 돌고...",
+ "published_at": "2026-12-02T10:56:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "뷰티 신제품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "makeup",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "정샘물"
+  ],
+  "companies": [],
+  "keywords": [
+   "쿠션 파운데이션",
+   "스테디셀러",
+   "베이스 메이크업"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "에센셜 스킨 누더 쿠션",
+    "brand": "정샘물",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "정샘물의 에센셜 스킨 누더 쿠션은 베이스 메이크업 시장의 스테디셀러로 소개됐다.",
+  "key_fact_quote": "에센셜 스킨 누더 쿠션은 2015년 출시 된 제품으로, 회사 측은 베이스 메이크업 시장에서 오래 자리를 지켜 온 스테디셀러라고 소개했다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": false
+}

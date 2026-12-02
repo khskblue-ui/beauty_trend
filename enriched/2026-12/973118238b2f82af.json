@@ -1,0 +1,44 @@
+{
+ "doc_id": "973118238b2f82af",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727722&ref=A",
+ "title": "반도체 다음 주자는?… 뷰티 , 푸드 등도 수출 역대 최대",
+ "summary": "[지송하/농심 글로벌마케팅 부문장 : \"라면의 요리법과 콘텐츠가 전 세계적으로 퍼지고 있어서 당분간 K -라면의 인기는 계속될 것으로.\"] 화장품과 라면 등 소비재 수출 은 지난해보다 13% 넘게 늘어 올해 500억 달러를 넘어설...",
+ "published_at": "2026-12-02T06:40:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "농심"
+  ],
+  "keywords": [
+   "K-뷰티 수출",
+   "소비재 수출"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "events": [],
+  "ingredients": [],
+  "key_fact": null,
+  "key_fact_quote": null,
+  "dropped": []
+ },
+ "model": null,
+ "prompt_version": "enrich-v3",
+ "copied_from": "c17f5e30b022f971",
+ "enriched_at": "2026-12-02T21:30:43+00:00",
+ "had_body": false
+}

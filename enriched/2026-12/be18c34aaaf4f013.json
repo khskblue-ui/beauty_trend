@@ -1,0 +1,75 @@
+{
+ "doc_id": "be18c34aaaf4f013",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=732623",
+ "title": "동국제약, 'DK 센텔리안'으로 새 출발… 해외 헬스앤뷰티 확대",
+ "summary": "2015년 출시 한 센텔리안24는 병풀 정량추출물인 테카(TECA)를 화장품 에 적용한 브랜드다. 대표 제품인 마데카 크림의 누적 판매량은 올해 9월까지 낱개 기준 1억개에 달했다. 해외 사업도 성장하고 있다. 올해 3분기...",
+ "published_at": "2026-12-02T14:36:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "DK 센텔리안",
+   "센텔리안24"
+  ],
+  "companies": [
+   "동국제약"
+  ],
+  "keywords": [
+   "헬스앤뷰티",
+   "병풀 화장품",
+   "해외 진출"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "센텔리안24",
+    "brand": "센텔리안24",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": "2015년 출시 한 센텔리안24는 병풀 정량추출물인 테카(TECA)를 화장품 에 적용한 브랜드다.",
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "마데카 크림",
+    "brand": "센텔리안24",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "동국제약이 DK 센텔리안으로 새 출발하며 해외 헬스앤뷰티 사업을 넓힌다.",
+  "key_fact_quote": "동국제약, 'DK 센텔리안'으로 새 출발… 해외 헬스앤뷰티 확대",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "병풀 정량추출물",
+    "quote": "2015년 출시 한 센텔리안24는 병풀 정량추출물인 테카(TECA)를 화장품 에 적용한 브랜드다."
+   },
+   {
+    "name": "테카",
+    "quote": "2015년 출시 한 센텔리안24는 병풀 정량추출물인 테카(TECA)를 화장품 에 적용한 브랜드다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": false
+}

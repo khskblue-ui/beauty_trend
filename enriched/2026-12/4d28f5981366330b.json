@@ -1,0 +1,88 @@
+{
+ "doc_id": "4d28f5981366330b",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100671",
+ "title": "줄리엣 해즈 어 건, 바나나의 달콤한 반전 ‘바나나 러쉬 EDP’",
+ "summary": "프랑스 컨템포러리 니치 프래그런스 하우스 줄리엣 해즈 어 건(Juliette Has A Gun)이 2027년 1월, 바나나의 유쾌한 매력을 관능적이고 세련된 향으로 재해석한 신제품 ‘바나나 러쉬 오 드 퍼퓸(Banana Rush EDP)’을 선보인다.브랜드 창립자 로마노 리치(Romano Ricci)는 향수의 원료로 좀처럼 주목받지 못했던 바나나에 주목했다. 친숙하고 일상적인 과일인 바나나에 깊이 있는 향료를 조화롭게 블렌딩해 기존의 과일 향에서 벗어난 새로운 차원의 웜 그루망(Warm Gourmand) 향수를 완성했다.바나나 러쉬",
+ "published_at": "2026-12-02T09:46:49+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "fragrance",
+  "event_type": "product_launch",
+  "countries": [
+   "FR",
+   "KR"
+  ],
+  "brands": [
+   "줄리엣 해즈 어 건"
+  ],
+  "companies": [],
+  "keywords": [
+   "니치 향수",
+   "그루망 향수",
+   "과일 향",
+   "트로피컬 향"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "바나나 러쉬 오 드 퍼퓸",
+    "brand": "줄리엣 해즈 어 건",
+    "launch_date": "2027-01",
+    "launch_status": "upcoming",
+    "launch_quote": "프랑스 컨템포러리 니치 프래그런스 하우스 줄리엣 해즈 어 건(Juliette Has A Gun)이 2027년 1월, 바나나의 유쾌한 매력을 관능적이고 세련된 향으로 재해석한 신제품 ‘바나나 러쉬 오 드 퍼퓸(Banana Rush EDP)’을 선보인다.",
+    "notes": [
+     "바나나",
+     "메이플 시럽",
+     "코코넛",
+     "프랑지파니 플라워"
+    ],
+    "notes_quote": "바나나 러쉬는 잘 익은 바나나와 메이플 시럽의 달콤한 조화로 시작해 크리미한 코코넛과 프랑지파니 플라워가 어우러진 풍성한 트로피컬 향으로 이어진다."
+   }
+  ],
+  "key_fact": "줄리엣 해즈 어 건이 바나나를 웜 그루망 향으로 재해석한 신제품 향수를 선보인다.",
+  "key_fact_quote": "친숙하고 일상적인 과일인 바나나에 깊이 있는 향료를 조화롭게 블렌딩해 기존의 과일 향에서 벗어난 새로운 차원의 웜 그루망(Warm Gourmand) 향수를 완성했다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "바나나",
+    "quote": "바나나 러쉬는 잘 익은 바나나와 메이플 시럽의 달콤한 조화로 시작해 크리미한 코코넛과 프랑지파니 플라워가 어우러진 풍성한 트로피컬 향으로 이어진다."
+   },
+   {
+    "name": "메이플 시럽",
+    "quote": "바나나 러쉬는 잘 익은 바나나와 메이플 시럽의 달콤한 조화로 시작해 크리미한 코코넛과 프랑지파니 플라워가 어우러진 풍성한 트로피컬 향으로 이어진다."
+   },
+   {
+    "name": "코코넛",
+    "quote": "바나나 러쉬는 잘 익은 바나나와 메이플 시럽의 달콤한 조화로 시작해 크리미한 코코넛과 프랑지파니 플라워가 어우러진 풍성한 트로피컬 향으로 이어진다."
+   },
+   {
+    "name": "프랑지파니 플라워",
+    "quote": "바나나 러쉬는 잘 익은 바나나와 메이플 시럽의 달콤한 조화로 시작해 크리미한 코코넛과 프랑지파니 플라워가 어우러진 풍성한 트로피컬 향으로 이어진다."
+   },
+   {
+    "name": "바닐라",
+    "quote": "여기에 바닐라와 벨벳처럼 부드러운 샌달우드가 더해져 따뜻하면서도 관능적인 잔향을 남긴다."
+   },
+   {
+    "name": "샌달우드",
+    "quote": "여기에 바닐라와 벨벳처럼 부드러운 샌달우드가 더해져 따뜻하면서도 관능적인 잔향을 남긴다."
+   }
+  ],
+  "dropped": [
+   "notes:바나나 러쉬 오 드 퍼퓸"
+  ]
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": true
+}

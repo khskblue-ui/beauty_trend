@@ -1,0 +1,65 @@
+{
+ "doc_id": "9c1a4e7302495cd7",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.segye.com/newsView/20261202513970?OutUrl=naver",
+ "title": "얼굴 넘어 몸까지 관리한다…뷰티업계, ‘스키니피케이션’ 흐름 확산 ...",
+ "summary": "애경산업의 바디 케어 브랜드 럽센트는 최근 ‘찰떡 바디 스크럽’ 2종을 출시 했다. 각질 제거뿐 아니라... PDRN 미스트 검색량은 1595%, 크림은 233% 증가했다. NAD+는 인체의 에너지 대사에 관여하는 조효소다....",
+ "published_at": "2026-12-02T19:02:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "바디미스트 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "body",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "럽센트"
+  ],
+  "companies": [
+   "애경산업"
+  ],
+  "keywords": [
+   "스키니피케이션",
+   "바디 케어",
+   "바디 스크럽"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "찰떡 바디 스크럽",
+    "brand": "럽센트",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "애경산업의 바디 케어 브랜드 럽센트는 최근 ‘찰떡 바디 스크럽’ 2종을 출시 했다.",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "얼굴 관리 방식을 몸까지 넓히는 스키니피케이션 흐름이 뷰티업계에 확산되고 있다.",
+  "key_fact_quote": "얼굴 넘어 몸까지 관리한다…뷰티업계, ‘스키니피케이션’ 흐름 확산",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "PDRN",
+    "quote": "PDRN 미스트 검색량은 1595%, 크림은 233% 증가했다."
+   },
+   {
+    "name": "NAD+",
+    "quote": "NAD+는 인체의 에너지 대사에 관여하는 조효소다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": false
+}

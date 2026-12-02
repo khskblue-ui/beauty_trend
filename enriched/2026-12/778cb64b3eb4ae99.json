@@ -1,0 +1,72 @@
+{
+ "doc_id": "778cb64b3eb4ae99",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://daily.hankooki.com/news/articleView.html?idxno=1431209",
+ "title": "[신상브리핑] 신라호텔앤리조트, 동서식품, 삼립, 오뚜기, 세븐일레븐,...",
+ "summary": "피부결을 매끈하게 정돈하는 '결케어'와 나이아신아마이드를 함유한 '브라이트닝' 2종으로 구성됐다. 두 제품 모두 글로벌 향료 사와 공동 개발한 럽센트만의 생화향을 담았다. 김보라 기자(bora11@hankooki.com) 남궁휘 기자",
+ "published_at": "2026-12-02T13:00:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "향료",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "럽센트"
+  ],
+  "companies": [],
+  "keywords": [
+   "브라이트닝",
+   "생화향",
+   "향료 공동 개발"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "결케어",
+    "brand": "럽센트",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [
+     "생화향"
+    ],
+    "notes_quote": "두 제품 모두 글로벌 향료 사와 공동 개발한 럽센트만의 생화향을 담았다."
+   },
+   {
+    "name": "브라이트닝",
+    "brand": "럽센트",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [
+     "생화향"
+    ],
+    "notes_quote": "두 제품 모두 글로벌 향료 사와 공동 개발한 럽센트만의 생화향을 담았다."
+   }
+  ],
+  "key_fact": "럽센트 신제품 두 종에 글로벌 향료사와 공동 개발한 생화향을 담았다.",
+  "key_fact_quote": "두 제품 모두 글로벌 향료 사와 공동 개발한 럽센트만의 생화향을 담았다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "나이아신아마이드",
+    "quote": "피부결을 매끈하게 정돈하는 '결케어'와 나이아신아마이드를 함유한 '브라이트닝' 2종으로 구성됐다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": false
+}

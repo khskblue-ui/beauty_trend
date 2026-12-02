@@ -1,0 +1,43 @@
+{
+ "doc_id": "7233e6ccd9289fba",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.sedaily.com/article/20121637?ref=naver",
+ "title": "“파마리서치, 화장품 수출 호조…4분기 매출 25% 성장 전망” [Why 바이...",
+ "summary": "하 연구원은 “2027년에도 화장품 수출이 증가하며 전사 매출 성장을 견인하게 될 것”이라고 분석했다. 신규 미용기기 출시 도 성장 동력으로 꼽힌다. 파마리서치는 내년 1분기 마이크로니들 고주파(MNRF) 미용기기를...",
+ "published_at": "2026-12-02T09:52:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "파마리서치"
+  ],
+  "keywords": [
+   "화장품 수출",
+   "미용기기"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "파마리서치는 화장품 수출 증가가 매출 성장을 이끌 것으로 분석됐다.",
+  "key_fact_quote": "하 연구원은 “2027년에도 화장품 수출이 증가하며 전사 매출 성장을 견인하게 될 것”이라고 분석했다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-5",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": false
+}

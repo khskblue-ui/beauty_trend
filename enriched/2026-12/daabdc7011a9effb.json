@@ -1,0 +1,43 @@
+{
+ "doc_id": "daabdc7011a9effb",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.newspim.com/news/view/20261202001198",
+ "title": "[현장] 역대 실적 달성한 K - 뷰티 …\"1.6초에 1개씩 팔린다\"",
+ "summary": "한상근 한국콜마 종합기술원 부원장은 K - 뷰티 수출 규모가 최근 5년에 급증했지만, 그 이면에는 압축된 기술력이 있다고 설명했다. 기술력 성장의 핵심으로는 속도, ODM(제조자 개발 생산), 과학의 3개 요소를 꼽았다....",
+ "published_at": "2026-12-02T16:55:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "한국콜마"
+  ],
+  "keywords": [
+   "ODM",
+   "K뷰티 기술력"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "한국콜마는 K뷰티 수출 급증의 배경으로 압축된 기술력을 꼽았다.",
+  "key_fact_quote": "한상근 한국콜마 종합기술원 부원장은 K - 뷰티 수출 규모가 최근 5년에 급증했지만, 그 이면에는 압축된 기술력이 있다고 설명했다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": false
+}

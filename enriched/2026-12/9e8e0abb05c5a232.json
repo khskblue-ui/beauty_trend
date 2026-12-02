@@ -1,0 +1,47 @@
+{
+ "doc_id": "9e8e0abb05c5a232",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.mediapen.com/news/view/1141819",
+ "title": "K 뷰티 인디 브랜드 공세...아모레퍼시픽, '더마·서구권'으로 돌파",
+ "summary": "K 뷰티 경쟁이 치열해지는 가운데, 아모레퍼시픽이 정통 더마 브랜드 '에스트라'와 서구권 대형 유통망을... /사진=아모레퍼시픽 제공 ◆ 단기 유행 대신 R&D 원천 기술로 차별화 아모레퍼시픽은 신제품 출시 속도전...",
+ "published_at": "2026-12-02T15:02:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "뷰티 신제품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "에스트라"
+  ],
+  "companies": [
+   "아모레퍼시픽"
+  ],
+  "keywords": [
+   "더마 화장품",
+   "서구권 진출",
+   "인디 브랜드 경쟁",
+   "R&D 차별화"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "아모레퍼시픽이 인디 브랜드 공세에 맞서 더마 브랜드 에스트라와 서구권 유통망으로 돌파를 꾀하고 있다.",
+  "key_fact_quote": "K 뷰티 경쟁이 치열해지는 가운데, 아모레퍼시픽이 정통 더마 브랜드 '에스트라'와 서구권 대형 유통망을...",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": false
+}

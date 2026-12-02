@@ -1,0 +1,40 @@
+{
+ "doc_id": "a64ff75f976fb1ad",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.banronbodo.com/news/articleView.html?idxno=33380",
+ "title": "[아카데믹 인사이트] 15초 승부, '뷰티 숏폼'의 설득 전략...'재미·정보...",
+ "summary": "나아가 화장품 시장은 제품 출시 이후 마케팅이 뒤따르던 방식에서 숏폼 콘텐츠가 먼저 소비자의 관심과 시장 수요를 형성하고 판매로 이어지는 구조로 변화하고 있다. 소비자가 직접 검색하기보다 알고리즘이 추천하는...",
+ "published_at": "2026-12-02T08:00:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "other",
+  "event_type": "market_trend",
+  "countries": [],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "뷰티 숏폼",
+   "알고리즘 추천",
+   "콘텐츠 마케팅"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "화장품 시장은 숏폼 콘텐츠가 먼저 수요를 만들고 판매로 이어지는 구조로 바뀌고 있다.",
+  "key_fact_quote": "나아가 화장품 시장은 제품 출시 이후 마케팅이 뒤따르던 방식에서 숏폼 콘텐츠가 먼저 소비자의 관심과 시장 수요를 형성하고 판매로 이어지는 구조로 변화하고 있다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": false
+}

@@ -1,0 +1,48 @@
+{
+ "doc_id": "1b5001ad999dc9a4",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.news1.kr/bio/pharmaceutical-bio/6372921",
+ "title": "'피부과 1위' 동구바이오제약, 비뇨의학과·더마코스메틱으로 영역 확장",
+ "summary": "셀블룸은 동구바이오제약이 약 2년 간 연구개발을 거쳐 지난 2016년 11월 선보인 화장품 브랜드다. 출시 6개월 만에 아시아나항공 기내면세점에 입점했으며 2018년에는 신세계면세점으로 유통망을 확대했다. 김용호...",
+ "published_at": "2026-12-02T09:40:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "셀블룸"
+  ],
+  "companies": [
+   "동구바이오제약",
+   "아시아나항공",
+   "신세계면세점"
+  ],
+  "keywords": [
+   "더마코스메틱",
+   "사업 다각화",
+   "면세점 유통"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "동구바이오제약이 비뇨의학과와 더마코스메틱으로 사업 영역을 넓히고 있다.",
+  "key_fact_quote": "'피부과 1위' 동구바이오제약, 비뇨의학과·더마코스메틱으로 영역 확장",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": false
+}

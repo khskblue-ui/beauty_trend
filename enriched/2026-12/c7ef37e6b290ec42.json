@@ -1,0 +1,50 @@
+{
+ "doc_id": "c7ef37e6b290ec42",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100674",
+ "title": "지에프씨생명과학, 글로벌사에 원료 공급 확대",
+ "summary": "화장품·바이오 소재 전문기업 지에프씨생명과학(대표 강희철)은 차세대 안티에이징 원료 ‘Sweat-X’에 이어 후속 바이오 소재 2종이 글로벌 화장품 기업에 추가 채택되며 글로벌 공급 제품 포트폴리오를 확대하고 있다고 30일 밝혔다.Sweat-X는 지에프씨생명과학의 원천 특허기술을 기반으로 글로벌 화장품사와 및 코스맥스와 공동연구를 통해 개발된 바이오 소재다. 관련 연구 결과는 국제학술지 ‘코스메틱스(Cosmetics)’에 게재됐다.공동연구 핵심은 천연 식물 유래 성분을 활용한 SNARE 단백질 복합체 조절 기술이다. SNARE 단백",
+ "published_at": "2026-12-02T09:53:48+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "ingredient",
+  "event_type": "ingredient",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "지에프씨생명과학",
+   "코스맥스"
+  ],
+  "keywords": [
+   "바이오 소재",
+   "안티에이징 원료",
+   "공동연구"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "지에프씨생명과학의 안티에이징 원료 Sweat-X에 이어 후속 바이오 소재가 글로벌 화장품 기업에 추가로 채택됐다.",
+  "key_fact_quote": "Sweat-X 상업적 공급에 이어 후속 바이오 소재 2종이 추가 채택됐으며 차세대 신규 소재에 대한 공동연구도 진행 중이다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "Sweat-X",
+    "quote": "Sweat-X는 지에프씨생명과학의 원천 특허기술을 기반으로 글로벌 화장품사와 및 코스맥스와 공동연구를 통해 개발된 바이오 소재다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": true
+}

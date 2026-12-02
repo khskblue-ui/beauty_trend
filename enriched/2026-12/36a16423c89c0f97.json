@@ -1,0 +1,71 @@
+{
+ "doc_id": "36a16423c89c0f97",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.edaily.co.kr/News/Read?newsId=02296006645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+ "title": "동구바이오제약, 피부과 1위 넘어 사업 다각화…비뇨의학과· 화장품 확...",
+ "summary": "화장품 브랜드 리브랜딩과 투자사업 연계 전략 역시 중장기 성장 동력으로 평가했다. 동구바이오제약은... 구세정과 쎄닐톤, 유로가드 등 신제품 을 잇달아 출시하며 시장 점유율 확대를 추진하고 있다. 내과와...",
+ "published_at": "2026-12-02T09:48:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "동구바이오제약"
+  ],
+  "keywords": [
+   "사업 다각화",
+   "브랜드 리브랜딩"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "구세정",
+    "brand": "동구바이오제약",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "구세정과 쎄닐톤, 유로가드 등 신제품 을 잇달아 출시하며 시장 점유율 확대를 추진하고 있다.",
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "쎄닐톤",
+    "brand": "동구바이오제약",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "구세정과 쎄닐톤, 유로가드 등 신제품 을 잇달아 출시하며 시장 점유율 확대를 추진하고 있다.",
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "유로가드",
+    "brand": "동구바이오제약",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "구세정과 쎄닐톤, 유로가드 등 신제품 을 잇달아 출시하며 시장 점유율 확대를 추진하고 있다.",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "동구바이오제약이 피부과 중심에서 비뇨의학과와 화장품으로 사업을 넓히고 있다.",
+  "key_fact_quote": "화장품 브랜드 리브랜딩과 투자사업 연계 전략 역시 중장기 성장 동력으로 평가했다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": false
+}

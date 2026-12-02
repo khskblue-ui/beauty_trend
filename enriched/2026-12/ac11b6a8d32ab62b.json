@@ -1,0 +1,46 @@
+{
+ "doc_id": "ac11b6a8d32ab62b",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.asiatime.co.kr/article/20261202500332",
+ "title": "파마리서치, 의료기기 성장 둔화… 화장품 수출로 돌파구",
+ "summary": "올해 화장품 매출 2271억원 전망 美 중심 온·오프라인 유통망 확대 의료기기 유럽·남미 시장 공략 가속... 내년 상반기 브라질에서 품목허가를 획득하고 하반기 제품을 출시 하는 방안도 추진 중이다. 국내 시장에서는...",
+ "published_at": "2026-12-02T15:32:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR",
+   "US",
+   "BR"
+  ],
+  "brands": [],
+  "companies": [
+   "파마리서치"
+  ],
+  "keywords": [
+   "화장품 수출",
+   "더마 코스메틱",
+   "해외 유통 확대"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "파마리서치가 의료기기 성장 둔화를 화장품 수출 확대로 만회하려 한다.",
+  "key_fact_quote": "파마리서치, 의료기기 성장 둔화… 화장품 수출로 돌파구",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": false
+}

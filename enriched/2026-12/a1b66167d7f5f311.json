@@ -1,0 +1,42 @@
+{
+ "doc_id": "a1b66167d7f5f311",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.newsprime.co.kr/news/article.html?no=757490",
+ "title": "월가의 새로운 투자 테마 ' K뷰티 '…화장품株 몸값 달라질까",
+ "summary": "KBTY는 '인덱스 K뷰티 지수(Indxx K -Beauty Index)'를 추종하는 패시브형 ETF다. 화장품 브랜드뿐 아니라... ◆ 수출 ·실적 성장에 주가도 '껑충'…글로벌 성장주로 탈바꿈 국내 증시에서도 화장품주를 향한 투자심리가...",
+ "published_at": "2026-12-02T15:30:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "US",
+   "KR"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "K뷰티 ETF",
+   "화장품주"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "K뷰티 지수를 추종하는 ETF가 월가의 새 투자 테마로 떠올랐다.",
+  "key_fact_quote": "KBTY는 '인덱스 K뷰티 지수(Indxx K -Beauty Index)'를 추종하는 패시브형 ETF다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": false
+}

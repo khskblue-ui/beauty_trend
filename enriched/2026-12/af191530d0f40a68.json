@@ -1,0 +1,43 @@
+{
+ "doc_id": "af191530d0f40a68",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510359",
+ "title": "롯데칠성음료, 칠성몰서 올해 인기 음료 투표 진행…최대 30포인트 적립",
+ "summary": "후보에는 '칠성사이다 제로 유자', '실론티 말차라떼', '이프로 바이탈 자몽&포멜로' 등 올해 출시 된 신제품 이... 경품은 뷰티 디바이스와 롯데백화점 10만원 상품권, 칠성사이다 RICH 등으로 구성했다. 탐스 쥬시와 오가닉...",
+ "published_at": "2026-12-02T11:42:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "뷰티 신제품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": false,
+  "category": "other",
+  "event_type": "other",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "롯데칠성음료"
+  ],
+  "keywords": [
+   "음료 신제품",
+   "소비자 투표"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "롯데칠성음료가 자사몰에서 올해 인기 음료 투표를 진행한다.",
+  "key_fact_quote": "롯데칠성음료, 칠성몰서 올해 인기 음료 투표 진행…최대 30포인트 적립",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": false
+}

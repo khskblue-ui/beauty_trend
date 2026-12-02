@@ -1,0 +1,41 @@
+{
+ "doc_id": "e101db3d0bd5cf3b",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1022966",
+ "title": "모디세이 로완, 글로벌 스킨케어 브랜드 모델 발탁…깨끗하고 세련된 이...",
+ "summary": "로완은 보더리가 브랜드 론칭 후 처음으로 발탁한 모델이라는 점에서 의미가 있다. 데뷔 첫해 음악과 공연에서 두각을 나타낸 데 이어 뷰티 브랜드 모델로 나서며 광고계에서도 존재감을 보여주고 있다. 보더리 측은...",
+ "published_at": "2026-12-02T09:42:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "뷰티 브랜드 론칭",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "business",
+  "countries": [],
+  "brands": [
+   "보더리"
+  ],
+  "companies": [],
+  "keywords": [
+   "브랜드 모델",
+   "스킨케어"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "스킨케어 브랜드 보더리가 론칭 후 첫 모델로 로완을 발탁했다.",
+  "key_fact_quote": "로완은 보더리가 브랜드 론칭 후 처음으로 발탁한 모델이라는 점에서 의미가 있다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": false
+}

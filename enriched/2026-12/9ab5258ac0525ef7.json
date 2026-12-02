@@ -1,0 +1,47 @@
+{
+ "doc_id": "9ab5258ac0525ef7",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://view.asiae.co.kr/article/2026120119565412699",
+ "title": "[클릭 e종목]\"파마리서치 목표가 12% 낮췄지만...수출· 화장품 성장성 여...",
+ "summary": "그는 \"비바시를 통한 유럽 수출은 최근 프랑스를 중심으로 분기당 50억원까지 증가했다\"며 \"2027년 상반기에 브라질에서 품목허가를 받아 하반기에 출시 할 예정\"이라고 설명했다. 두번째 근거는 화장품 수출 성장세다....",
+ "published_at": "2026-12-02T07:00:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR",
+   "FR",
+   "BR"
+  ],
+  "brands": [],
+  "companies": [
+   "파마리서치",
+   "비바시"
+  ],
+  "keywords": [
+   "화장품 수출",
+   "의료기기 수출",
+   "실적 전망"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "증권가가 파마리서치 목표가를 낮췄지만 수출과 화장품 성장성은 여전하다고 평가했다.",
+  "key_fact_quote": "[클릭 e종목]\"파마리서치 목표가 12% 낮췄지만...수출· 화장품 성장성 여...",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": false
+}

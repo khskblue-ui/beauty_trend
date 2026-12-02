@@ -1,0 +1,45 @@
+{
+ "doc_id": "92e60c13ae88f6a6",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.newsfc.co.kr/news/articleView.html?idxno=82906",
+ "title": "한국콜마 등 ODM 생산공장 증설... K - 뷰티 주문 폭주에 대응",
+ "summary": "올해 1∼9월 누적 수출 도 76억5000만달러로 26.4% 늘었다. 대한화장품협회 관계자는 \"국내와 해외 가릴 것 없이 K - 뷰티 에 대한 주문량이 감당하기 어려운 수준으로 밀려들고 있다\"며 \"주요 업체뿐만 아니라 중소 ODM·OEM...",
+ "published_at": "2026-12-02T14:08:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "한국콜마",
+   "대한화장품협회"
+  ],
+  "keywords": [
+   "화장품 ODM",
+   "생산 설비 증설",
+   "K뷰티 수출"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "K뷰티 주문이 몰리면서 한국콜마 등 ODM 업체들이 생산공장을 늘리고 있다.",
+  "key_fact_quote": "대한화장품협회 관계자는 \"국내와 해외 가릴 것 없이 K - 뷰티 에 대한 주문량이 감당하기 어려운 수준으로 밀려들고 있다\"며",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": false
+}

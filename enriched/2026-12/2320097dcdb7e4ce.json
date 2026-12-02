@@ -1,0 +1,42 @@
+{
+ "doc_id": "2320097dcdb7e4ce",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2400771",
+ "title": "역직구 수출 62.8% 급증… K - 뷰티 앞세워 유럽·신흥국으로 시장 다변화",
+ "summary": "K - 뷰티 수출 비중 74.7% K-뷰티 비중은 전년 동기 62.4%에서 74.7%로 높아졌다. 기초화장품 수출은 91.6% 증가한 11억7000만달러였으며 마스크팩·세정제품·헤어케어도 상위 10대 품목에 포함됐다. 조제 식료품...",
+ "published_at": "2026-12-02T23:28:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "역직구",
+   "기초화장품",
+   "시장 다변화"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "역직구 수출에서 K뷰티가 차지하는 비중이 커졌다.",
+  "key_fact_quote": "K-뷰티 비중은 전년 동기 62.4%에서 74.7%로 높아졌다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": false
+}

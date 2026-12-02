@@ -1,0 +1,44 @@
+{
+ "doc_id": "8f10b3a8cb078b31",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.kukinews.com/article/view/kuk202612020179",
+ "title": "거래액 반등한 G마켓, K-뷰티·유튜브로 신규유입 늘릴까",
+ "summary": "이어 “최근 출시 한 자체 어필리에이트 서비스는 상품 링크를 발급받아 공유하는 방식인데, 이와 달리... 색조 화장품 의 발색이나 스킨케어 제품의 제형처럼 영상으로 보여줄 수 있는 정보가 많고, 고객이 자신에게 맞는...",
+ "published_at": "2026-12-02T17:10:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "G마켓"
+  ],
+  "keywords": [
+   "뷰티 커머스",
+   "영상 커머스",
+   "어필리에이트 마케팅"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "G마켓이 K뷰티와 유튜브 영상을 활용해 신규 고객 유입을 늘리려 한다.",
+  "key_fact_quote": "거래액 반등한 G마켓, K-뷰티·유튜브로 신규유입 늘릴까",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-02T21:34:09+00:00",
+ "had_body": false
+}
