@@ -1,0 +1,98 @@
+{
+ "doc_id": "60cee2ec39ae4177",
+ "source": "premiumbeautynews",
+ "source_name": "Premium Beauty News",
+ "group": "global_trade",
+ "lang": "en",
+ "url": "https://www.premiumbeautynews.com/en/pantone-names-aqua-splash-a-water,28634",
+ "title": "Pantone names Aqua Splash, a water borne blue green, as Color of the Year 2027",
+ "summary": "Pantone has unveiled Pantone 14-4812 Aqua Splash as its Color of the Year 2027. A blend of blue and green, the shade is described by the Pantone Color Institute as a refreshing, revitalizing hue reflecting fluidity, agility and adaptability. According to Leatrice Eiseman, Executive Director of the Pantone Color Institute, Aqua Splash combines a soothing presence with a sense of openness to change and transformation. Laurie Pressman, Vice President of the Institute, also highlights the... - Industry buzz",
+ "published_at": "2026-12-03T19:55:20+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "makeup",
+  "event_type": "market_trend",
+  "countries": [
+   "US"
+  ],
+  "brands": [
+   "Bath & Body Works"
+  ],
+  "companies": [
+   "Pantone",
+   "Pantone Color Institute",
+   "Bath & Body Works",
+   "Water.org"
+  ],
+  "keywords": [
+   "올해의 컬러",
+   "블루 그린 컬러",
+   "컬러 협업 향",
+   "캔들"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "three-wick candle",
+    "brand": "Bath & Body Works",
+    "launch_date": "2026-12-01",
+    "launch_status": "launched",
+    "launch_quote": "The products became available online on December 1, through the brand’s website: www.bathandbodyworks.com",
+    "notes": [
+     "water lotus",
+     "ocean breeze",
+     "driftwood"
+    ],
+    "notes_quote": "The fragrance combines notes of water lotus, ocean breeze and driftwood."
+   },
+   {
+    "name": "hand soap",
+    "brand": "Bath & Body Works",
+    "launch_date": "2026-12-01",
+    "launch_status": "launched",
+    "launch_quote": "The products became available online on December 1, through the brand’s website: www.bathandbodyworks.com",
+    "notes": [
+     "water lotus",
+     "ocean breeze",
+     "driftwood"
+    ],
+    "notes_quote": "The fragrance combines notes of water lotus, ocean breeze and driftwood."
+   }
+  ],
+  "key_fact": "팬톤이 아쿠아 스플래시를 올해의 컬러로 정하고 배스앤바디웍스와 한정판 향 제품을 내놨다.",
+  "key_fact_quote": "Pantone has unveiled Pantone 14-4812 Aqua Splash as its Color of the Year 2027.",
+  "events": [
+   {
+    "name": "public exhibition",
+    "start_date": "2026-12-03",
+    "end_date": null,
+    "place": "Rubell Museum in Miami",
+    "quote": "Pantone is also putting Aqua Splash under the spotlight through a public exhibition at the Rubell Museum in Miami on December 3 ."
+   }
+  ],
+  "ingredients": [
+   {
+    "name": "vitamin E",
+    "quote": "The candle offers up to 45 hours of fragrance, while the hand soap contains vitamin E, shea extract and aloe."
+   },
+   {
+    "name": "shea extract",
+    "quote": "The candle offers up to 45 hours of fragrance, while the hand soap contains vitamin E, shea extract and aloe."
+   },
+   {
+    "name": "aloe",
+    "quote": "The candle offers up to 45 hours of fragrance, while the hand soap contains vitamin E, shea extract and aloe."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-03T21:32:40+00:00",
+ "had_body": true
+}

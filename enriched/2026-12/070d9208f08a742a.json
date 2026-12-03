@@ -1,0 +1,55 @@
+{
+ "doc_id": "070d9208f08a742a",
+ "source": "cosinkorea",
+ "source_name": "코스인코리아",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "http://www.cosinkorea.com/news/article.html?no=58864",
+ "title": "HA파마켐, 성형 화장품·다층 구형 파티클 기술 美·日 특허 등록",
+ "summary": "[코스인코리아닷컴 길태윤 기자] 화장품 소재 전문기업 Hamp;A파마켐(대표이사 유효경)이 자체 개발한 성형 화장품 제형과 다층 구형 파티클 제조 기술에 대한 미국과 일본 특허 등록을 완료했다고 밝혔다. 미국에서 취득한 특허는 ‘소성된 층상 이중 수산화물 및 폴리머를 포함하는 성형용 화장료…",
+ "published_at": "2026-12-03T13:23:56+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "ingredient",
+  "event_type": "ingredient",
+  "countries": [
+   "KR",
+   "US",
+   "JP"
+  ],
+  "brands": [],
+  "companies": [
+   "H&A파마켐"
+  ],
+  "keywords": [
+   "화장품 소재 특허",
+   "전달체 기술",
+   "성형 화장품"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "H&A파마켐이 성형 화장품 제형과 다층 구형 파티클 기술로 미국과 일본 특허를 받았다.",
+  "key_fact_quote": "화장품 소재 전문기업 H&A파마켐(대표이사 유효경)이 자체 개발한 성형 화장품 제형과 다층 구형 파티클 제조 기술에 대한 미국과 일본 특허 등록을 완료했다고 밝혔다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "층상 이중 수산화물",
+    "quote": "H&A파마켐은 층상 이중 수산화물과 나노 전달체, 기능성 활성물질 안정화 기술을 중심으로 국내외 특허 포트폴리오를 지속적으로 확대해 왔다."
+   },
+   {
+    "name": "다층 구형 파티클",
+    "quote": "코어-쉘(Core-Shell) 구조의 다층 구형 파티클을 활용해 기능성 성분을 안정적으로 담지하고 제형 내에서 균일하게 분산할 수 있도록 설계한 것이 특징이다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-03T21:32:40+00:00",
+ "had_body": true
+}

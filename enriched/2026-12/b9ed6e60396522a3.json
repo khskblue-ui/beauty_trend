@@ -1,0 +1,87 @@
+{
+ "doc_id": "b9ed6e60396522a3",
+ "source": "cosmorning",
+ "source_name": "코스모닝",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.cosmorning.com/news/article.html?no=54116",
+ "title": "‘돌고 돌아 정샘물’…올리브영 어워 6년 연속 수상",
+ "summary": "정샘물 ‘에센셜 스킨 누더 쿠션’이 2026 올리브영 어워즈에서 쿠션 부문 1위에 올랐다. 이 제품은 2015년 출시 후 오랜 기간 베이스 메이크업 시장에서 인지도를 확대했다. 메이크업아티스트 정샘물이 완성한 품질력을 바탕으로 재구매율이 높은 스테디셀러로 자리잡았다. ‘돌고 돌아 정샘물’, ‘환승 정…",
+ "published_at": "2026-12-03T19:30:47+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "makeup",
+  "event_type": "event",
+  "countries": [
+   "KR",
+   "US"
+  ],
+  "brands": [
+   "정샘물"
+  ],
+  "companies": [
+   "정샘물뷰티",
+   "올리브영",
+   "세포라"
+  ],
+  "keywords": [
+   "쿠션 파운데이션",
+   "뷰티 어워즈",
+   "한정 기획세트",
+   "챌린지 마케팅"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "에센셜 스킨 누더 쿠션",
+    "brand": "정샘물",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": "이 제품은 2015년 출시 후 오랜 기간 베이스 메이크업 시장에서 인지도를 확대했다.",
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "한정 기획세트",
+    "brand": "정샘물",
+    "launch_date": null,
+    "launch_status": "upcoming",
+    "launch_quote": "정샘물뷰티는 이번 수상을 기념해 ‘에센셜 스킨 누더 쿠션’ 한정 기획세트를 출시한다.",
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "블러쉬 블러 미니",
+    "brand": "정샘물",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "리커버 BB",
+    "brand": "정샘물",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "정샘물 쿠션이 올리브영 어워즈 쿠션 부문 정상에 올랐다.",
+  "key_fact_quote": "정샘물 ‘에센셜 스킨 누더 쿠션’이 2026 올리브영 어워즈에서 쿠션 부문 1위에 올랐다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-03T21:32:40+00:00",
+ "had_body": true
+}

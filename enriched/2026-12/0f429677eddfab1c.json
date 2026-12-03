@@ -1,0 +1,106 @@
+{
+ "doc_id": "0f429677eddfab1c",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100690",
+ "title": "웰라프로페셔널스, 한국트리니티와 국내 리테일 시장 재진출",
+ "summary": "살롱 컬러 브랜드인 웰라프로페셔널스(Wella Professionals)를 보유한 웰라 컴퍼니(Wella Company)가 지난 8월부터 공식 파트너 한국트리니티와 함께 한국 리테일 시장 공략에 속도를 내고 있다. 이로써 웰라프로페셔널스는 한국 시장에서 새로운 성장 단계에 본격적으로 들어섰다.웰라 컴퍼니는 1880년 프란츠 스트뢰어(Franz Ströher)가 설립한 헤어 기업에서 출발했다. 1924년 웰라 브랜드를 탄생시켰으며, 창립 이후 140년 넘게 헤어 전문성을 쌓아 왔다.오늘날 웰라프로페셔널스는 이 같은 헤리티지를 바탕으로",
+ "published_at": "2026-12-03T10:08:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "hair",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "웰라프로페셔널스",
+   "웰라톤"
+  ],
+  "companies": [
+   "웰라 컴퍼니",
+   "한국트리니티",
+   "시코르",
+   "쿠팡",
+   "올리브영"
+  ],
+  "keywords": [
+   "헤어 스키니피케이션",
+   "살롱 홈케어",
+   "헤어 리페어"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "얼티밋 리페어",
+    "brand": "웰라프로페셔널스",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "인비고 뉴트리인리치",
+    "brand": "웰라프로페셔널스",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "인비고 컬러 브릴리언스",
+    "brand": "웰라프로페셔널스",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "아이미",
+    "brand": "웰라프로페셔널스",
+    "launch_date": "2026-12",
+    "launch_status": "upcoming",
+    "launch_quote": "오는 12월에는 스타일링 라인 ‘아이미(EIMI)’도 출시한다.",
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "웰라톤 2+1",
+    "brand": "웰라톤",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "웰라 컴퍼니가 한국트리니티와 손잡고 국내 리테일 시장에 다시 진출했다.",
+  "key_fact_quote": "살롱 컬러 브랜드인 웰라프로페셔널스(Wella Professionals)를 보유한 웰라 컴퍼니(Wella Company)가 지난 8월부터 공식 파트너 한국트리니티와 함께 한국 리테일 시장 공략에 속도를 내고 있다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "알파하이드록시애시드",
+    "quote": "얼티밋 리페어는 알파하이드록시애시드(AHA)와 오메가-9을 결합한 특허 기술로 모발 안팎을 집중 케어해 강도와 매끄러움 등 전반적인 컨디션 개선에 도움을 준다."
+   },
+   {
+    "name": "오메가-9",
+    "quote": "얼티밋 리페어는 알파하이드록시애시드(AHA)와 오메가-9을 결합한 특허 기술로 모발 안팎을 집중 케어해 강도와 매끄러움 등 전반적인 컨디션 개선에 도움을 준다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-03T21:32:40+00:00",
+ "had_body": true
+}

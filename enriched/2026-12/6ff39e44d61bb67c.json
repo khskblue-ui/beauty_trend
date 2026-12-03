@@ -1,0 +1,51 @@
+{
+ "doc_id": "6ff39e44d61bb67c",
+ "source": "cosmeticsbusiness",
+ "source_name": "Cosmetics Business",
+ "group": "global_trade",
+ "lang": "en",
+ "url": "https://www.cosmeticsbusiness.com/gisou-and-sephora-open-the-gloss-shop",
+ "title": "Gisou and Sephora open doors to The Gloss Shop in New York",
+ "summary": "Honey-infused hair and beauty brand Gisou has partnered with retailer Sephora to host The Gloss Shop in New York City, US, inviting consumers to discover the brand through the immersive pop-up",
+ "published_at": "2026-12-03T21:24:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "headline",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "hair",
+  "event_type": "event",
+  "countries": [
+   "US"
+  ],
+  "brands": [
+   "Gisou"
+  ],
+  "companies": [
+   "Sephora"
+  ],
+  "keywords": [
+   "팝업스토어",
+   "체험형 매장",
+   "꿀 성분 헤어케어"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "Gisou가 세포라와 함께 뉴욕에 체험형 팝업 매장을 열었다.",
+  "key_fact_quote": "Honey-infused hair and beauty brand Gisou has partnered with retailer Sephora to host The Gloss Shop in New York City, US, inviting consumers to discover the brand through the immersive pop-up",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "Honey",
+    "quote": "Honey-infused hair and beauty brand Gisou has partnered with retailer Sephora to host The Gloss Shop in New York City, US, inviting consumers to discover the brand through the immersive pop-up"
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-03T21:32:40+00:00",
+ "had_body": false
+}

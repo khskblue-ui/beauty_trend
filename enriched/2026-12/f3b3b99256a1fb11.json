@@ -1,0 +1,45 @@
+{
+ "doc_id": "f3b3b99256a1fb11",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.econovill.com/news/articleView.html?idxno=759343",
+ "title": "[AWS 리인벤트 2026] 태국 센트럴백화점, AI 피부 분석으로 뷰티 쇼핑 바...",
+ "summary": "태국 최대 유통그룹 센트럴그룹의 센트럴백화점이 생성형 AI 피부 분석 서비스로 화장품 매장의 상담... AWS는 2일(현지시간) 리인벤트 현장에서 센트럴백화점이 아마존 베드록 기반의 센트럴 스킨 AI를 출시 했다고...",
+ "published_at": "2026-12-03T08:06:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "business",
+  "countries": [
+   "TH"
+  ],
+  "brands": [],
+  "companies": [
+   "센트럴백화점",
+   "센트럴그룹",
+   "AWS"
+  ],
+  "keywords": [
+   "AI 피부 분석",
+   "뷰티 리테일 테크"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "태국 센트럴백화점이 생성형 AI 피부 분석 서비스를 화장품 매장에 도입했다.",
+  "key_fact_quote": "AWS는 2일(현지시간) 리인벤트 현장에서 센트럴백화점이 아마존 베드록 기반의 센트럴 스킨 AI를 출시 했다고",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-03T21:32:39+00:00",
+ "had_body": false
+}

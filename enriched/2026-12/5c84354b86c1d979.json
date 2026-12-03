@@ -1,0 +1,49 @@
+{
+ "doc_id": "5c84354b86c1d979",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=371103",
+ "title": "애경산업, 생활용품 넘어 글로벌 뷰티로…'브랜드 재편' 속도",
+ "summary": "기초 화장품 포트폴리오를 보강했다. 시그닉(signiq)을 앞세운 미국 시장 공략과 원씽의 일본 유통망 확대 등... 출시 초기부터 아마존에 입점했고 이후 틱톡샵으로 판매 채널을 넓혔다. 회사 측에 따르면 지난해 아마존...",
+ "published_at": "2026-12-03T08:44:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR",
+   "US",
+   "JP"
+  ],
+  "brands": [
+   "시그닉",
+   "원씽"
+  ],
+  "companies": [
+   "애경산업"
+  ],
+  "keywords": [
+   "브랜드 재편",
+   "기초 화장품",
+   "글로벌 이커머스"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "애경산업이 생활용품을 넘어 글로벌 뷰티 기업으로 브랜드 재편에 속도를 내고 있다.",
+  "key_fact_quote": "애경산업, 생활용품 넘어 글로벌 뷰티로…'브랜드 재편' 속도",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-03T21:32:39+00:00",
+ "had_body": false
+}

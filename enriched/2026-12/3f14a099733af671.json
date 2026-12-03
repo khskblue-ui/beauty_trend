@@ -1,0 +1,47 @@
+{
+ "doc_id": "3f14a099733af671",
+ "source": "cosmeticsbusiness",
+ "source_name": "Cosmetics Business",
+ "group": "global_trade",
+ "lang": "en",
+ "url": "https://www.cosmeticsbusiness.com/from-demanding-hair-trends-to-smarter-protection",
+ "title": "From demanding hair trends to smarter protection",
+ "summary": "Consumers understand hair damage better than ever, yet they are not ready to give up the colouring, styling and transformation trends they love. At the same time, expectations for multifunctional products continue to rise. These seemingly conflicting demands inspired Gattefossé to create Protecticire MB, bringing together plant waxes, lipid chemistry and texture expertise to make protection an easy part of modern hair care",
+ "published_at": "2026-12-03T16:00:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "headline",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "hair",
+  "event_type": "ingredient",
+  "countries": [],
+  "brands": [],
+  "companies": [
+   "Gattefossé"
+  ],
+  "keywords": [
+   "모발 보호",
+   "다기능 헤어케어",
+   "식물성 왁스"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "Gattefossé가 모발 보호용 신규 원료 Protecticire MB를 내놨다.",
+  "key_fact_quote": "These seemingly conflicting demands inspired Gattefossé to create Protecticire MB, bringing together plant waxes, lipid chemistry and texture expertise",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "Protecticire MB",
+    "quote": "These seemingly conflicting demands inspired Gattefossé to create Protecticire MB, bringing together plant waxes, lipid chemistry and texture expertise"
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-03T21:32:40+00:00",
+ "had_body": false
+}

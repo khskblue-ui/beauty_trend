@@ -1,0 +1,49 @@
+{
+ "doc_id": "a185a4c9e189b364",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.dt.co.kr/article/12098827?ref=naver",
+ "title": "“나무 대신 미생물 활용”…화장품 원료 물질, 獨 기술 이전",
+ "summary": "화장품과 향료 업계에서는 나무를 베지 않고 동일한 성분을 얻을 수 있는 발효생산 기술을 개발해 왔다. 연구팀은 미생물인 대장균의 대사회로를 합성생물학 기술로 재설계해 비사볼올을 스스로 만들어 내는 ‘미생물...",
+ "published_at": "2026-12-03T17:32:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "향료",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "ingredient",
+  "event_type": "ingredient",
+  "countries": [
+   "KR",
+   "DE"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "발효생산",
+   "합성생물학",
+   "바이오 원료",
+   "기술 이전"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "미생물로 화장품 원료 물질을 만드는 기술이 독일로 이전됐다.",
+  "key_fact_quote": "“나무 대신 미생물 활용”…화장품 원료 물질, 獨 기술 이전",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "비사볼올",
+    "quote": "연구팀은 미생물인 대장균의 대사회로를 합성생물학 기술로 재설계해 비사볼올을 스스로 만들어 내는 ‘미생물..."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-03T21:32:40+00:00",
+ "had_body": false
+}

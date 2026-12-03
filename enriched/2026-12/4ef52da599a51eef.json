@@ -1,0 +1,43 @@
+{
+ "doc_id": "4ef52da599a51eef",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.viva100.com/article/20261203500205",
+ "title": "“10만원 이하 화장품 찾아줘”… G마켓, 오픈AI ‘닷츠’ 쇼핑 서비스...",
+ "summary": "예를 들어 이용자가 G마켓에서 10만원 이하의 보습 화장품 을 찾아달라고 하면 닷츠가 조건에 맞는 상품을... 지난 9월 상품 노출과 광고 입찰가 조정을 자동화하는 서비스를 출시 했고, 지난달 ‘빅스마일데이’에서는...",
+ "published_at": "2026-12-03T09:26:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": false,
+  "category": "retail",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "G마켓",
+   "오픈AI"
+  ],
+  "keywords": [
+   "AI 쇼핑 에이전트"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "G마켓이 오픈AI 기반 대화형 쇼핑 서비스를 도입했다.",
+  "key_fact_quote": "예를 들어 이용자가 G마켓에서 10만원 이하의 보습 화장품 을 찾아달라고 하면 닷츠가 조건에 맞는 상품을",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-03T21:32:39+00:00",
+ "had_body": false
+}

@@ -1,0 +1,59 @@
+{
+ "doc_id": "3068d248f838c92d",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.dailypop.kr/news/articleView.html?idxno=105321",
+ "title": "[뷰티&패션] 한섬 EQL 선물 17% 할인, 신성통상 탑텐 울산 디지털 매장,...",
+ "summary": "화장품 기획세트와 겨울 신제품 사진=동국제약 동국제약의 '멜라셋 기미 토닝 크림'은 '2026 올리브영 어워즈' 트렌드 부문 '어드밴스드 더마' 카테고리에 선정됐다. 동국제약 더마코스메틱 브랜드 센텔리안24의 '마데카...",
+ "published_at": "2026-12-03T11:20:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "other",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "센텔리안24"
+  ],
+  "companies": [
+   "동국제약",
+   "한섬",
+   "신성통상",
+   "올리브영"
+  ],
+  "keywords": [
+   "더마코스메틱",
+   "기미 케어",
+   "올리브영 어워즈"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "멜라셋 기미 토닝 크림",
+    "brand": "동국제약",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "동국제약 멜라셋 기미 토닝 크림이 올리브영 어워즈 트렌드 부문에 뽑혔다.",
+  "key_fact_quote": "동국제약의 '멜라셋 기미 토닝 크림'은 '2026 올리브영 어워즈' 트렌드 부문 '어드밴스드 더마' 카테고리에 선정됐다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-03T21:32:40+00:00",
+ "had_body": false
+}

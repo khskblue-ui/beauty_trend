@@ -1,0 +1,67 @@
+{
+ "doc_id": "cd48049e4711d13e",
+ "source": "cosinkorea",
+ "source_name": "코스인코리아",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "http://www.cosinkorea.com/news/article.html?no=58868",
+ "title": "‘2026 K-뷰티 글로벌 B2B 비즈니스 데이’ 개최... 7개 해외 거점 상담회에 150개사 몰려",
+ "summary": "[코스인코리아닷컴 권태흥 기자]한국보건산업진흥원이 지원하는 7개국 해외 거점 운영기관과 국내 중소 화장품기업이 직접 만나는 1대 1 입점 상담회가 3일 삼정호텔 아도니스홀에서 열렸다. 이날 행사에는 한국보건산업진흥원 황성은 의료 기기화장품산업단장과 국가바이오혁신위원회 김상희 바이오…",
+ "published_at": "2026-12-03T21:20:24+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "event",
+  "countries": [
+   "KR",
+   "VN",
+   "CL",
+   "DE",
+   "EE",
+   "ID",
+   "US",
+   "FR"
+  ],
+  "brands": [],
+  "companies": [
+   "한국보건산업진흥원",
+   "대한화장품산업연구원",
+   "네모브랜즈",
+   "케이원뷰티헬스",
+   "글로우업코리아",
+   "글로셀",
+   "디엘스킨",
+   "미니팝츠"
+  ],
+  "keywords": [
+   "K-뷰티 해외 거점",
+   "입점 상담회",
+   "화장품산업육성법",
+   "수출 지원 사업"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "보건산업진흥원이 해외 거점 운영기관과 중소 화장품기업을 잇는 입점 상담회를 열었다.",
+  "key_fact_quote": "한국보건산업진흥원이 지원하는 7개국 해외 거점 운영기관과 국내 중소 화장품기업이 직접 만나는 1대 1 입점 상담회가 3일 삼정호텔 아도니스홀에서 열렸다.",
+  "events": [
+   {
+    "name": "2026 K-뷰티 글로벌 B2B 비즈니스 데이",
+    "start_date": "2026-12-03",
+    "end_date": null,
+    "place": "삼정호텔 아도니스홀",
+    "quote": "한국보건산업진흥원이 지원하는 7개국 해외 거점 운영기관과 국내 중소 화장품기업이 직접 만나는 1대 1 입점 상담회가 3일 삼정호텔 아도니스홀에서 열렸다."
+   }
+  ],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-03T21:32:40+00:00",
+ "had_body": true
+}

@@ -1,0 +1,54 @@
+{
+ "doc_id": "7ba0ae20348fcf9e",
+ "source": "cosinkorea",
+ "source_name": "코스인코리아",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "http://www.cosinkorea.com/news/article.html?no=58861",
+ "title": "피부기반사업단, 한국 화장품 기술수준 88.4% 평가·선진국과 기술격차 축소",
+ "summary": "[코스인코리아닷컴 길태윤 기자] 피부 기반기술 개발 사업단(사업단장 황재성)이 '2026년 한국 화장품 기술수준 조사' 결과 국내 화장품 기술수준이 세계 최고기술 보유국 대비 88.4%로 평가됐으며 기술격차는 1.7년으로 단축됐다고 3일 밝혔다. 이번 조사에서 국내 화장품 기술수준은 지난 2022년 86…",
+ "published_at": "2026-12-02T14:59:39+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "피부 기반기술 개발 사업단",
+   "한국보건산업진흥원"
+  ],
+  "keywords": [
+   "화장품 기술수준",
+   "제형기술",
+   "AI 제형 예측",
+   "친환경 패키징"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "국내 화장품 기술수준이 세계 최고기술 보유국과의 격차를 좁혔다는 조사 결과가 나왔다.",
+  "key_fact_quote": "피부 기반기술 개발 사업단(사업단장 황재성)이 '2026년 한국 화장품 기술수준 조사' 결과 국내 화장품 기술수준이 세계 최고기술 보유국 대비 88.4%로 평가됐으며 기술격차는 1.7년으로 단축됐다고 3일 밝혔다.",
+  "events": [
+   {
+    "name": "2026년 K-뷰티 글로벌 B2B 비즈니스 데이",
+    "start_date": "2026-12-03",
+    "end_date": null,
+    "place": null,
+    "quote": "한편, 피부 기반기술 개발 사업단은 3일 한국보건산업진흥원이 주최하는 '2026년 K-뷰티 글로벌 B2B 비즈니스 데이'에서 이번 조사의 주요 내용을 소개할 예정이다."
+   }
+  ],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-03T21:32:39+00:00",
+ "had_body": true
+}

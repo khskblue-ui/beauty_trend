@@ -1,0 +1,41 @@
+{
+ "doc_id": "94473b42394eff65",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.the-today.com/news/articleView.html?idxno=94489",
+ "title": "[투데이온] 美 립스틱 24종 납 검사 '모두 기준치 이하'",
+ "summary": "선명한 빨간색(트루 레드) 색상이 출시 된 브랜드는 해당 색상을 검사 대상으로 삼았다. 립스틱은 입술에 직접 바르는 제품 특성상 사용 중 일부를 삼킬 수 있어 FDA가 입술용 화장품 의 납 불순물 최대 농도를 10ppm으로...",
+ "published_at": "2026-12-03T10:02:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "makeup",
+  "event_type": "regulation",
+  "countries": [
+   "US"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "립스틱 안전성",
+   "중금속 검사"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "미국에서 립스틱 제품의 납 검사 결과가 모두 기준치 이하로 나왔다.",
+  "key_fact_quote": "美 립스틱 24종 납 검사 '모두 기준치 이하'",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-03T21:32:39+00:00",
+ "had_body": false
+}

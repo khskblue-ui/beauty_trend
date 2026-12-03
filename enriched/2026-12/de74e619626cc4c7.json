@@ -1,0 +1,57 @@
+{
+ "doc_id": "de74e619626cc4c7",
+ "source": "cosmeticsbusiness",
+ "source_name": "Cosmetics Business",
+ "group": "global_trade",
+ "lang": "en",
+ "url": "https://www.cosmeticsbusiness.com/dcypher-enters-the-blush-category-with-influencer-georgia-habboo",
+ "title": "Dcypher enters the blush category with influencer Georgia Habboo collaboration",
+ "summary": "Dcypher’s new pigmented, long-wearing Custom Blush formula offers buildable, blendable colour, formulated with hyaluronic acid, as the Pure Beauty Award-winning complexion brand breaks into colour cosmetics for the first time",
+ "published_at": "2026-12-03T21:00:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "headline",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "makeup",
+  "event_type": "product_launch",
+  "countries": [],
+  "brands": [
+   "Dcypher"
+  ],
+  "companies": [],
+  "keywords": [
+   "블러셔",
+   "인플루언서 협업",
+   "스킨케어 성분 색조"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "Custom Blush",
+    "brand": "Dcypher",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "Dcypher’s new pigmented, long-wearing Custom Blush formula offers buildable, blendable colour, formulated with hyaluronic acid",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "Dcypher가 인플루언서와 협업해 블러셔 제품으로 색조 시장에 처음 진출했다.",
+  "key_fact_quote": "Dcypher enters the blush category with influencer Georgia Habboo collaboration",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "hyaluronic acid",
+    "quote": "Dcypher’s new pigmented, long-wearing Custom Blush formula offers buildable, blendable colour, formulated with hyaluronic acid"
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-03T21:32:40+00:00",
+ "had_body": false
+}

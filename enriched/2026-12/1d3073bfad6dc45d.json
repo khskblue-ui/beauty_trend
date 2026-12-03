@@ -1,0 +1,47 @@
+{
+ "doc_id": "1d3073bfad6dc45d",
+ "source": "thebk",
+ "source_name": "뷰티경제",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.thebk.co.kr/news/articleView.html?idxno=313207",
+ "title": "China’s Cosmetics Imports Rise 13% in October, Exports Jump Nearly 38%",
+ "summary": "China’s cosmetics market extended its recovery in October, with both imports and exports recording strong growth, underscoring renewed consumer demand and expanding international trade activity.According to data released by China Customs, the country’s cosmetics imports reached RMB 6.85 billion in O",
+ "published_at": "2026-12-03T11:39:57+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "CN",
+   "FR",
+   "JP",
+   "KR",
+   "GB",
+   "US"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "중국 화장품 수입",
+   "K-뷰티 중국 점유율",
+   "중국 화장품 수출"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "중국의 화장품 수입과 수출이 함께 늘었고 한국산 점유율도 올랐다.",
+  "key_fact_quote": "China’s cosmetics market extended its recovery in October, with both imports and exports recording strong growth, underscoring renewed consumer demand and expanding international trade activity.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-03T21:32:40+00:00",
+ "had_body": true
+}

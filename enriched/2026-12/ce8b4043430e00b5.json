@@ -1,0 +1,47 @@
+{
+ "doc_id": "ce8b4043430e00b5",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.ktnews.com/news/articleView.html?idxno=150665",
+ "title": "멜트헤일로, 백탁 줄인 선크림 등 해외 수요 반영한 스킨케어 6종",
+ "summary": "멜트헤일로 미백라인 제품샷 K-뷰티 스타트업 6펜스(대표 홍진석)가 스킨케어 브랜드 '멜트헤일로(Melthalo)'를 공식 론칭하고 제품 6종을 출시 했다고 3일 밝혔다. 국가별 소비자가 겪는 피부 고민과 화장품 사용 과정의...",
+ "published_at": "2026-12-03T16:36:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "멜트헤일로"
+  ],
+  "companies": [
+   "6펜스"
+  ],
+  "keywords": [
+   "K-뷰티 스타트업",
+   "스킨케어",
+   "선크림",
+   "미백"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "K-뷰티 스타트업이 해외 수요를 반영한 스킨케어 브랜드 멜트헤일로를 론칭했다.",
+  "key_fact_quote": "K-뷰티 스타트업 6펜스(대표 홍진석)가 스킨케어 브랜드 '멜트헤일로(Melthalo)'를 공식 론칭하고 제품 6종을 출시 했다고 3일 밝혔다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-03T21:32:40+00:00",
+ "had_body": false
+}

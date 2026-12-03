@@ -1,0 +1,45 @@
+{
+ "doc_id": "d641d94db074d307",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889952",
+ "title": "6펜스, 스킨케어 '멜트헤일로' 론칭",
+ "summary": "6종을 출시 했다고 3일 밝혔다. 국가별 소비자가 실제로 겪는 피부 고민에서 제품을 개발해 해당 국가 시장에... 성분이나 콘셉트보다 소비자의 피부 고민과 화장품 사용 중 겪는 불편을 해결하는 데서 개발을 시작하며...",
+ "published_at": "2026-12-03T16:42:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "멜트헤일로"
+  ],
+  "companies": [
+   "6펜스"
+  ],
+  "keywords": [
+   "글로벌 스킨케어 브랜드",
+   "현지화 제품 개발"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "6펜스가 국가별 소비자의 피부 고민에서 출발한 스킨케어 브랜드 멜트헤일로를 선보였다.",
+  "key_fact_quote": "6펜스, 스킨케어 '멜트헤일로' 론칭",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-03T21:32:40+00:00",
+ "had_body": false
+}

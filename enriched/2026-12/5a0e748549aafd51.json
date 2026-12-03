@@ -1,0 +1,46 @@
+{
+ "doc_id": "5a0e748549aafd51",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.4th.kr/news/articleView.html?idxno=2123316",
+ "title": "홈쇼핑의 새로운 성장동력, 기술 기반 K뷰티",
+ "summary": "박재룡 롯데홈쇼핑 H&B(헬스앤 뷰티 ) 부문장은 \"앞으로도 고객이 원하는 상품과 방송을 함께 기획하는 한편 자체 K브랜드 수출 플랫폼 '이설'을 통해 해외 소비자에게 세포랩을 소개할 기회도 넓혀가겠다\"고 말했다....",
+ "published_at": "2026-12-03T12:04:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "세포랩"
+  ],
+  "companies": [
+   "롯데홈쇼핑"
+  ],
+  "keywords": [
+   "홈쇼핑",
+   "기술 기반 뷰티",
+   "K브랜드 수출 플랫폼"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "롯데홈쇼핑이 자체 수출 플랫폼으로 세포랩을 해외 소비자에게 알릴 계획이다.",
+  "key_fact_quote": "박재룡 롯데홈쇼핑 H&B(헬스앤 뷰티 ) 부문장은 \"앞으로도 고객이 원하는 상품과 방송을 함께 기획하는 한편 자체 K브랜드 수출 플랫폼 '이설'을 통해 해외 소비자에게 세포랩을 소개할 기회도 넓혀가겠다\"고 말했다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-03T21:32:40+00:00",
+ "had_body": false
+}

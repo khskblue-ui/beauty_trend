@@ -1,0 +1,43 @@
+{
+ "doc_id": "b73772eac1dd47bb",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.segye.com/newsView/20261203511645?OutUrl=naver",
+ "title": "피부 노화 늦추는 '롱제비티' 뜬다…뷰티업계, 연구·제품 경쟁",
+ "summary": "피부 노화 연구의 과학적 검증 체계를 구축하고 전통 원료를 활용한 신제품 을 선보이는 등 제품 경쟁력을... 화장품 제조업자개발생산(ODM) 업계에서는 지속가능경영을 통한 글로벌 경쟁력 강화 움직임도 나타나고 있다....",
+ "published_at": "2026-12-03T14:15:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "롱제비티",
+   "안티에이징",
+   "전통 원료",
+   "ODM 지속가능경영"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "뷰티업계가 피부 노화를 늦추는 롱제비티 연구와 제품 경쟁에 나섰다.",
+  "key_fact_quote": "피부 노화 연구의 과학적 검증 체계를 구축하고 전통 원료를 활용한 신제품 을 선보이는 등 제품 경쟁력을",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-03T21:32:40+00:00",
+ "had_body": false
+}

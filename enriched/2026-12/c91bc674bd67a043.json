@@ -1,0 +1,44 @@
+{
+ "doc_id": "c91bc674bd67a043",
+ "source": "ifra_news",
+ "source_name": "IFRA News",
+ "group": "regulation",
+ "lang": "en",
+ "url": "https://ifrafragrance.org/latest-updates/ifra-news/ifra-attends-ispc-symposium-on-the-recognition-of-the-perfumer-creator-at-the-french-senate",
+ "title": "IFRA attends ISPC symposium on the recognition of the perfumer creator at the French Senate",
+ "summary": "Perfumers, legal experts, academics and policymakers met at the Palais du Luxembourg in Paris.",
+ "published_at": "2026-12-03T09:00:00+09:00",
+ "date_source": "page",
+ "evidence_grade": "headline",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "fragrance",
+  "event_type": "event",
+  "countries": [
+   "FR"
+  ],
+  "brands": [],
+  "companies": [
+   "IFRA",
+   "ISPC"
+  ],
+  "keywords": [
+   "조향사 권리",
+   "향수 창작 보호"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "IFRA가 프랑스 상원에서 열린 조향사 창작자 인정 심포지엄에 참석했다.",
+  "key_fact_quote": "IFRA attends ISPC symposium on the recognition of the perfumer creator at the French Senate",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-03T21:32:39+00:00",
+ "had_body": false
+}

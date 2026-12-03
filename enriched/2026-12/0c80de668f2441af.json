@@ -1,0 +1,43 @@
+{
+ "doc_id": "0c80de668f2441af",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.thegolftimes.co.kr/news/articleView.html?idxno=82409",
+ "title": "뷰애드, 화장품 ' K -문화 선봉장'으로 해외 수출 날개 달아",
+ "summary": "이처럼 강한 성장 국면의 K - 뷰티 수출 은 세계적인 K-문화 인기 상승과 무관하지 않다. 뷰애드는 해외 화장품의 국내 수입·유통 사업으로 출발해 제조‧수출로 성공 가도를 달리고 있는 유망 중소기업이다. 강 대표는...",
+ "published_at": "2026-12-03T17:50:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "뷰애드"
+  ],
+  "keywords": [
+   "K-뷰티 수출",
+   "화장품 제조"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "뷰애드가 수입 유통에서 출발해 화장품 제조와 수출로 사업을 키우고 있다.",
+  "key_fact_quote": "뷰애드는 해외 화장품의 국내 수입·유통 사업으로 출발해 제조‧수출로 성공 가도를 달리고 있는 유망 중소기업이다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-03T21:32:40+00:00",
+ "had_body": false
+}

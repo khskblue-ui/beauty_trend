@@ -1,0 +1,65 @@
+{
+ "doc_id": "1be131f9da0774f9",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.vegannews.co.kr/news/article.html?no=415515",
+ "title": "셀코어랩, 바디 스킨케어 브랜드 ‘더마에픽’ 공식 론칭",
+ "summary": "샤워 후 뿌리는 세럼 미스트와 밤에 바르는 버블 앰플 출시 셀코어랩이 12월 바디 스킨케어 전문 브랜드... 회사는 ‘바디 피부도, 얼굴만큼’을 콘셉트로 얼굴용 화장품 에 주로 쓰이던 성분을 바디 제품에 적용하고...",
+ "published_at": "2026-12-03T11:42:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "body",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "더마에픽"
+  ],
+  "companies": [
+   "셀코어랩"
+  ],
+  "keywords": [
+   "바디 스킨케어",
+   "바디 미스트",
+   "바디 앰플"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "세럼 미스트",
+    "brand": "더마에픽",
+    "launch_date": "2026-12",
+    "launch_status": "launched",
+    "launch_quote": "샤워 후 뿌리는 세럼 미스트와 밤에 바르는 버블 앰플 출시",
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "버블 앰플",
+    "brand": "더마에픽",
+    "launch_date": "2026-12",
+    "launch_status": "launched",
+    "launch_quote": "샤워 후 뿌리는 세럼 미스트와 밤에 바르는 버블 앰플 출시",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "셀코어랩이 바디 스킨케어 브랜드 더마에픽을 론칭하고 세럼 미스트와 버블 앰플을 출시했다.",
+  "key_fact_quote": "셀코어랩, 바디 스킨케어 브랜드 ‘더마에픽’ 공식 론칭",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-03T21:32:40+00:00",
+ "had_body": false
+}

@@ -1,0 +1,145 @@
+{
+ "doc_id": "61a6d88147b0a520",
+ "source": "cosmorning",
+ "source_name": "코스모닝",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.cosmorning.com/news/article.html?no=54113",
+ "title": "[코스모닝 × 미미라인] 11월 품목별 팔림세 분석",
+ "summary": "한곳에서 ‘바르고, 사고, 즐기는’ 원스톱 화장품 쇼핑이 새로운 소비 트렌드로 떠올랐다. 뷰티 유통 채널은 복합형·큐레이션 매장으로 빠르게 변신하는 추세다. 미미라인(MIMILINE)은 K-뷰티와 라이프스타일을 소개하는 편집매장이다. 2025년 9월 문을 연 명동점은 2층에서 4층까지 이어진 총 1500평…",
+ "published_at": "2026-12-03T11:49:30+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "센텔리안24",
+   "셀리맥스",
+   "닥터엘시아",
+   "라운드랩",
+   "조선미녀",
+   "스킨1004",
+   "티핏",
+   "투쿨포스쿨",
+   "롬앤",
+   "오프라",
+   "릴리이브",
+   "VT"
+  ],
+  "companies": [
+   "미미라인",
+   "코스모닝"
+  ],
+  "keywords": [
+   "뷰티 편집매장",
+   "PDRN 스킨케어",
+   "기능성 헤어케어",
+   "선케어 기획세트"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "센텔리안24 마데카 크림 타임 리버스",
+    "brand": "센텔리안24",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "셀리맥스 더 비타 에이 레티날 샷 타이트닝 부스터",
+    "brand": "셀리맥스",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "닥터엘시아 345 릴리프 크림",
+    "brand": "닥터엘시아",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "라운드랩 자작나무 수분 선크림",
+    "brand": "라운드랩",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "조선미녀 맑은쌀 선크림",
+    "brand": "조선미녀",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "스킨1004 히알루-시카 워터핏 선세럼",
+    "brand": "스킨1004",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "릴리이브 그로우턴 엑소좀 브러쉬 앰플",
+    "brand": "릴리이브",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "VT 피디알엔 리들샷 브러쉬 헤어 세럼",
+    "brand": "VT",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "미미라인 명동점 판매 순위에서 안티에이징 성분 제품과 기능성 헤어케어 제품이 인기를 끌었다.",
+  "key_fact_quote": "기초 부문에서는 레티날·PDRN·콜라겐 등 피부 탄력과 안티에이징을 겨냥한 성분 제품이 눈길을 끌었다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "레티날",
+    "quote": "기초 부문에서는 레티날·PDRN·콜라겐 등 피부 탄력과 안티에이징을 겨냥한 성분 제품이 눈길을 끌었다."
+   },
+   {
+    "name": "PDRN",
+    "quote": "기초 부문에서는 레티날·PDRN·콜라겐 등 피부 탄력과 안티에이징을 겨냥한 성분 제품이 눈길을 끌었다."
+   },
+   {
+    "name": "콜라겐",
+    "quote": "기초 부문에서는 레티날·PDRN·콜라겐 등 피부 탄력과 안티에이징을 겨냥한 성분 제품이 눈길을 끌었다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-03T21:32:40+00:00",
+ "had_body": true
+}

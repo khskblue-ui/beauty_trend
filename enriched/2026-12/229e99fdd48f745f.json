@@ -1,0 +1,51 @@
+{
+ "doc_id": "229e99fdd48f745f",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.ccnnews.co.kr/news/articleView.html?idxno=418887",
+ "title": "생명연, 친환경 화장품 원료 미생물 생산 기술 獨 기업에 이전",
+ "summary": "이에 화장품· 향료 업계에서는 식물자원에 대한 의존도를 낮추면서 동일한 성분을 생산할 수 있는 미생물 발효 기술에 주목해 왔다. 연구팀은 합성생물학과 대사공학 기술을 활용해 비사볼올을 생산하는 대장균을...",
+ "published_at": "2026-12-03T10:34:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "향료",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "ingredient",
+  "event_type": "ingredient",
+  "countries": [
+   "KR",
+   "DE"
+  ],
+  "brands": [],
+  "companies": [
+   "생명연"
+  ],
+  "keywords": [
+   "미생물 발효",
+   "합성생물학",
+   "친환경 화장품 원료",
+   "기술 이전"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "생명연이 친환경 화장품 원료를 미생물로 만드는 기술을 독일 기업에 이전했다.",
+  "key_fact_quote": "생명연, 친환경 화장품 원료 미생물 생산 기술 獨 기업에 이전",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "비사볼올",
+    "quote": "연구팀은 합성생물학과 대사공학 기술을 활용해 비사볼올을 생산하는 대장균을..."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-03T21:32:40+00:00",
+ "had_body": false
+}

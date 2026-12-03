@@ -1,0 +1,55 @@
+{
+ "doc_id": "acc7e04f1b247d4b",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.sentv.co.kr/article/view/sentv202612030093",
+ "title": "제너럴바이오, Y존 보습 화장품 ‘텔로지노 퀸즈나잇 7’ 출시",
+ "summary": "바이오테크 사회적기업 제너럴바이오는 사용 부위의 특성을 고려해 산도(pH)와 삼투환경을 설계한 여성 이너케어 보습 화장품 ‘텔로지노 퀸즈나잇 7(TELOGINO QUEEN'S NIGHT 7)’을 출시했다고 밝혔다. 신제품 은 세정 후...",
+ "published_at": "2026-12-03T11:28:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "body",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "텔로지노"
+  ],
+  "companies": [
+   "제너럴바이오"
+  ],
+  "keywords": [
+   "여성 이너케어",
+   "Y존 보습"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "텔로지노 퀸즈나잇 7",
+    "brand": "텔로지노",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "바이오테크 사회적기업 제너럴바이오는 사용 부위의 특성을 고려해 산도(pH)와 삼투환경을 설계한 여성 이너케어 보습 화장품 ‘텔로지노 퀸즈나잇 7(TELOGINO QUEEN'S NIGHT 7)’을 출시했다고 밝혔다.",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "제너럴바이오가 여성 이너케어 보습 화장품을 새로 내놨다.",
+  "key_fact_quote": "바이오테크 사회적기업 제너럴바이오는 사용 부위의 특성을 고려해 산도(pH)와 삼투환경을 설계한 여성 이너케어 보습 화장품 ‘텔로지노 퀸즈나잇 7(TELOGINO QUEEN'S NIGHT 7)’을 출시했다고 밝혔다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-03T21:32:40+00:00",
+ "had_body": false
+}
