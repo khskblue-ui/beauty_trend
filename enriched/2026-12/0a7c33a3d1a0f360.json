@@ -1,0 +1,43 @@
+{
+ "doc_id": "0a7c33a3d1a0f360",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://edu.donga.com/news/articleView.html?idxno=114273",
+ "title": "지디케이화장품, '2천만불 수출 의 탑' 수상… 글로벌 ODM 경쟁력 인정받...",
+ "summary": "바탕으로 수출 시장을 다변화하고, K - 뷰티 의 경쟁력을 세계에 알리는 글로벌 화장품 ODM 전문기업으로 성장해 나가겠다\"고 말했다. 이번 수상은 국내 화장품 ODM 기업이 지속적인 연구개발 투자와 고객 맞춤형 제품 개발...",
+ "published_at": "2026-12-04T13:54:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "지디케이화장품"
+  ],
+  "keywords": [
+   "화장품 ODM",
+   "수출의 탑"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "지디케이화장품이 수출의 탑을 받아 ODM 경쟁력을 인정받았다.",
+  "key_fact_quote": "지디케이화장품, '2천만불 수출 의 탑' 수상",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-04T21:31:59+00:00",
+ "had_body": false
+}

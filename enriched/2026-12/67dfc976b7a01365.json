@@ -1,0 +1,44 @@
+{
+ "doc_id": "67dfc976b7a01365",
+ "source": "ifra_news",
+ "source_name": "IFRA News",
+ "group": "regulation",
+ "lang": "en",
+ "url": "https://ifrafragrance.org/latest-updates/ifra-news/ifra-joins-caffci-in-beijing-on-esg-disclosure-and-womens-leadership",
+ "title": "IFRA joins CAFFCI in Beijing on ESG disclosure and women’s leadership",
+ "summary": "IFRA President Alexander Mohr PhD gave an opening remark at a CAFFCI session on how ESG disclosure can advance women’s leadership in the industry.",
+ "published_at": "2026-12-04T09:00:00+09:00",
+ "date_source": "page",
+ "evidence_grade": "headline",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "fragrance",
+  "event_type": "event",
+  "countries": [
+   "CN"
+  ],
+  "brands": [],
+  "companies": [
+   "IFRA",
+   "CAFFCI"
+  ],
+  "keywords": [
+   "ESG 공시",
+   "여성 리더십"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "IFRA 회장이 베이징 CAFFCI 세션에서 ESG 공시와 여성 리더십을 주제로 개회사를 했다.",
+  "key_fact_quote": "IFRA President Alexander Mohr PhD gave an opening remark at a CAFFCI session on how ESG disclosure can advance women’s leadership in the industry.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-04T21:31:59+00:00",
+ "had_body": false
+}

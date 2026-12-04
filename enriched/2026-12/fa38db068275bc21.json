@@ -1,0 +1,44 @@
+{
+ "doc_id": "fa38db068275bc21",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.etnews.com/20261204000115",
+ "title": "더코스코리아, 영유아 화장품 넘어 반려동물·생활용품으로 글로벌 포트...",
+ "summary": "K - 뷰티 를 넘어선 ' K -라이프스타일' 수출 영토 확장 본격화에 나섰다. 새롭게 글로벌 출격을 준비하는 두 브랜드는 시장 특성에 맞춘 차별화된 투트랙(Two-Track) 전략으로 바이어들의 이목을 사로잡을 예정이다. 우선...",
+ "published_at": "2026-12-04T10:46:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "더코스코리아"
+  ],
+  "keywords": [
+   "K-라이프스타일",
+   "영유아 화장품",
+   "반려동물 용품"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "더코스코리아가 영유아 화장품을 넘어 반려동물 용품과 생활용품으로 해외 진출을 넓히고 있다.",
+  "key_fact_quote": "K - 뷰티 를 넘어선 ' K -라이프스타일' 수출 영토 확장 본격화에 나섰다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-04T21:31:59+00:00",
+ "had_body": false
+}

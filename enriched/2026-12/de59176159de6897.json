@@ -1,0 +1,49 @@
+{
+ "doc_id": "de59176159de6897",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://daily.hankooki.com/news/articleView.html?idxno=1432247",
+ "title": "[신상브리핑] 이마트, 바디프랜드, 시몬스, 하이브, 삼립, 버거킹, 롯데...",
+ "summary": "사진=시몬스 제공 ◇시몬스, 신세계백화점 강남점에 ' 뷰티 레스트 팝업스토어' 오픈 시몬스가 오는 17일까지... 사진=삼립 제공 ◇삼립, 파로·제주 말차 활용한 '미각제빵소' 신제품 6종 출시 삼립이 프리미엄 베이커리...",
+ "published_at": "2026-12-04T14:02:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "뷰티 신제품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": false,
+  "category": "other",
+  "event_type": "other",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "이마트",
+   "바디프랜드",
+   "시몬스",
+   "하이브",
+   "삼립",
+   "버거킹",
+   "롯데"
+  ],
+  "keywords": [
+   "신제품 출시",
+   "팝업스토어"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "유통·식품·가구 기업들의 신제품과 팝업스토어 소식을 모은 기사다.",
+  "key_fact_quote": "삼립, 파로·제주 말차 활용한 '미각제빵소' 신제품 6종 출시",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-04T21:31:59+00:00",
+ "had_body": false
+}

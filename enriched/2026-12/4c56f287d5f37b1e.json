@@ -1,0 +1,42 @@
+{
+ "doc_id": "4c56f287d5f37b1e",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=180&CONTENTS_NO=1&bbsGbn=243&bbsSn=243&pNttSn=245432",
+ "title": "‘꾸민 듯 안 꾸민 듯’ 자연스러움이 이끄는 중국 색조 화장품 시장",
+ "summary": "제품이 출시 되고 있다. 소비자 선호 변화와 제품 트렌드 중국 화장품 소비자는 제품을 선택할 때 브랜드와 가격뿐 아니라 효능과 성분을 중요하게 고려하고 있다. 아이미디어리서치(艾媒咨询, iiMedia Research)에 따르면...",
+ "published_at": "2026-12-04T10:54:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "makeup",
+  "event_type": "market_trend",
+  "countries": [
+   "CN"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "색조 화장품",
+   "자연스러운 메이크업",
+   "성분 중시"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "중국 화장품 소비자는 브랜드와 가격뿐 아니라 효능과 성분을 중요하게 따진다.",
+  "key_fact_quote": "중국 화장품 소비자는 제품을 선택할 때 브랜드와 가격뿐 아니라 효능과 성분을 중요하게 고려하고 있다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-04T21:31:59+00:00",
+ "had_body": false
+}

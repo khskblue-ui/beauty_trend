@@ -1,0 +1,46 @@
+{
+ "doc_id": "55f6f190d83c42c4",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.popcornnews.net/news/articleView.html?idxno=142842",
+ "title": "이승민 어뮤즈 대표 \"K뷰티 대표 글로벌 브랜드로\"...첫 700만불 수출탑...",
+ "summary": "제품 포트폴리오도 색조 중심에서 스킨케어와 향수 , 핸드·헤어 케어 등으로 넓히고 있다. 핸드크림과 헤어... 특히 해외 유통 파트너사의 요청을 반영해 스킨케어 제품을 자체 개발하는 등 현지 시장의 수요를 신제품 ...",
+ "published_at": "2026-12-04T13:06:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "향수 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "어뮤즈"
+  ],
+  "companies": [
+   "어뮤즈"
+  ],
+  "keywords": [
+   "수출의 탑",
+   "제품 포트폴리오 확장",
+   "현지 맞춤 제품"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "어뮤즈가 수출의 탑을 받고 제품군을 색조에서 스킨케어와 향수 등으로 넓히고 있다.",
+  "key_fact_quote": "제품 포트폴리오도 색조 중심에서 스킨케어와 향수 , 핸드·헤어 케어 등으로 넓히고 있다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-04T21:31:59+00:00",
+ "had_body": false
+}

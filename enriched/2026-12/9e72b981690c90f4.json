@@ -1,0 +1,46 @@
+{
+ "doc_id": "9e72b981690c90f4",
+ "source": "cosmeticsbusiness",
+ "source_name": "Cosmetics Business",
+ "group": "global_trade",
+ "lang": "en",
+ "url": "https://www.cosmeticsbusiness.com/is-loreal-cutting-jobs-at-urban-decay-it-cosmetics-youth-to-the-people",
+ "title": "Is L’Oréal cutting jobs at Urban Decay, IT Cosmetics and Youth to the People?",
+ "summary": "The beauty giant is allegedly looking to reduce its workforce across these three brands due to underperformance, with the rumoured cuts being described as selective, according to new reports",
+ "published_at": "2026-12-04T21:11:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "headline",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [],
+  "brands": [
+   "Urban Decay",
+   "IT Cosmetics",
+   "Youth to the People"
+  ],
+  "companies": [
+   "L’Oréal"
+  ],
+  "keywords": [
+   "인력 감축",
+   "구조조정",
+   "브랜드 포트폴리오"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "로레알이 실적이 부진한 세 브랜드의 인력을 선별적으로 줄이려 한다는 보도가 나왔다.",
+  "key_fact_quote": "The beauty giant is allegedly looking to reduce its workforce across these three brands due to underperformance, with the rumoured cuts being described as selective, according to new reports",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-04T21:32:00+00:00",
+ "had_body": false
+}

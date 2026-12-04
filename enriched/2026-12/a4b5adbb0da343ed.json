@@ -1,0 +1,63 @@
+{
+ "doc_id": "a4b5adbb0da343ed",
+ "source": "thebk",
+ "source_name": "뷰티경제",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.thebk.co.kr/news/articleView.html?idxno=313088",
+ "title": "11월 티몰 K-뷰티 베이스메이크업 분석③: 판매량 15.6% 감소...라네즈 1위 유지",
+ "summary": "[편집자 주] 뷰티경제는 2019년부터 중국 티몰(Tmall) 한국관의 K-뷰티 8개 주요 품목의 판매 데이터를 추적·분석하고 있다. 이번 기사에서는 2026년 11월 베이스메이크업 카테고리 판매 현황을 통해 중국 시장의 변화와 소비 동향을 살펴본다.TOP10 판매량 4만5000개...전년 대비 15.6% 감소중국 티몰 한국관의 K-뷰티 베이스메이크업 시장이 감소세를 기록했다.베이스메이크업 TOP10 판매량은 2025년 11월 5만3300개에서 2026년 11월 4만5000개로 감소했다. 전년 동월 대비 감소율은 15.6%를 기록했",
+ "published_at": "2026-12-04T10:40:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "makeup",
+  "event_type": "market_trend",
+  "countries": [
+   "CN",
+   "KR"
+  ],
+  "brands": [
+   "라네즈",
+   "더마펌",
+   "에이지투웨니스",
+   "유니클럽",
+   "더페이스샵",
+   "비디비치",
+   "더블유랩",
+   "바브레아",
+   "키스마일"
+  ],
+  "companies": [],
+  "keywords": [
+   "베이스메이크업",
+   "톤업",
+   "피부 보정"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "라네즈 프라이머",
+    "brand": "라네즈",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "티몰 한국관 K-뷰티 베이스메이크업 판매량이 줄었지만 라네즈가 1위를 지켰다.",
+  "key_fact_quote": "중국 티몰 한국관의 K-뷰티 베이스메이크업 시장이 감소세를 기록했다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-04T21:31:59+00:00",
+ "had_body": true
+}

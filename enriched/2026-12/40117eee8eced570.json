@@ -1,0 +1,42 @@
+{
+ "doc_id": "40117eee8eced570",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.marieclairekorea.com/beauty/2026/12/k-beauty-not-in-korea/?utm_source=naver&utm_medium=partnership",
+ "title": "K-뷰티의 새로운 현상: 역직구",
+ "summary": "이제 글로벌 시장은 K-뷰티의 새로운 판매처인 동시에 신제품 을 기획하고 소비자의 반응을 확인하는 무대가 되고 있다. 한국에서 태어났지만 한국에서는 찾을 수 없는 화장품 . K-뷰티가 국경을 넘어 확장될수록 오히려...",
+ "published_at": "2026-12-04T16:02:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "역직구",
+   "글로벌 시장",
+   "해외 전용 제품"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "글로벌 시장이 K-뷰티의 판매처이자 신제품 반응을 확인하는 무대가 되고 있다.",
+  "key_fact_quote": "이제 글로벌 시장은 K-뷰티의 새로운 판매처인 동시에 신제품 을 기획하고 소비자의 반응을 확인하는 무대가 되고 있다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-04T21:31:59+00:00",
+ "had_body": false
+}

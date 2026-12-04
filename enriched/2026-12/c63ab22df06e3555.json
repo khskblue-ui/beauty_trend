@@ -1,0 +1,63 @@
+{
+ "doc_id": "c63ab22df06e3555",
+ "source": "cosinkorea",
+ "source_name": "코스인코리아",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "http://www.cosinkorea.com/news/article.html?no=58873",
+ "title": "실리콘투 8억불탑, 에이피알 7억불탑 수상... 금탑산업훈장 이경수 코스맥스 회장 수훈",
+ "summary": "[코스인코리아닷컴 김민석 기자]‘제63회 무역의 날’ 기념식이 4일 서울 코엑스에서 열렸다. 이날 산업통상부는 수출 1조달러를 이끈 무역인들을 포상하고, ‘세계가 찾는 대한민국, 온나라가 누리는 성장’을 목표로 한 신 무역·통상비전을 발표했다. 기념식에는 무역 유공자와 정부·유관기관장 등…",
+ "published_at": "2026-12-04T14:36:25+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "실리콘투",
+   "에이피알",
+   "구다이글로벌",
+   "더파운더즈",
+   "코스맥스",
+   "씨제이올리브영",
+   "달바글로벌",
+   "뷰티셀렉션",
+   "더퓨어랩",
+   "리만코리아",
+   "서린컴퍼니",
+   "토리든"
+  ],
+  "keywords": [
+   "K-뷰티 수출",
+   "화장품 ODM",
+   "수출의 탑"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "무역의 날 수출의 탑을 받은 기업 가운데 화장품 기업이 많았고 코스맥스 회장이 금탑산업훈장을 받았다.",
+  "key_fact_quote": "수출의 탑을 수상한 업체는 1,847개 사였으며, 이중 94개사가 화장품기업으로 나타났다.",
+  "events": [
+   {
+    "name": "제63회 무역의 날",
+    "start_date": "2026-12-04",
+    "end_date": null,
+    "place": "서울 코엑스",
+    "quote": "‘제63회 무역의 날’ 기념식이 4일 서울 코엑스에서 열렸다."
+   }
+  ],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-04T21:31:59+00:00",
+ "had_body": true
+}

@@ -1,0 +1,60 @@
+{
+ "doc_id": "2e0a09e0b97dffd7",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=403633",
+ "title": "K뷰티 , 화장품 넘어 메디컬 에스테틱 의료기기로 확장",
+ "summary": "가정용 뷰티 디바이스 시장에서 확보한 기술력과 브랜드 경쟁력을 바탕으로 메디컬 에스테틱 분야까지... 제너럴네트 관계자는 \"BODYDOCTOR-K는 일본·중국·미국·몽골·튀르키에·베트남 등에 수출 중\"이라며 \"현지...",
+ "published_at": "2026-12-04T14:08:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "other",
+  "event_type": "market_trend",
+  "countries": [
+   "KR",
+   "JP",
+   "CN",
+   "US",
+   "MN",
+   "TR",
+   "VN"
+  ],
+  "brands": [],
+  "companies": [
+   "제너럴네트"
+  ],
+  "keywords": [
+   "뷰티 디바이스",
+   "메디컬 에스테틱",
+   "의료기기"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "BODYDOCTOR-K",
+    "brand": null,
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "K뷰티 기업들이 가정용 뷰티 디바이스 기술을 바탕으로 메디컬 에스테틱 의료기기로 사업을 넓히고 있다.",
+  "key_fact_quote": "가정용 뷰티 디바이스 시장에서 확보한 기술력과 브랜드 경쟁력을 바탕으로 메디컬 에스테틱 분야까지",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-04T21:31:59+00:00",
+ "had_body": false
+}

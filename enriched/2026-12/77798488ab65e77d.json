@@ -1,0 +1,42 @@
+{
+ "doc_id": "77798488ab65e77d",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://health.chosun.com/site/data/html_dir/2026/12/03/2026120303299.html",
+ "title": "“ K뷰티 호황에 주문량 감당 어려운 수준” ODM 업계 증설 속도전",
+ "summary": "이처럼 생산시설 투자가 이어지는 배경에는 K - 뷰티 수출 성장세가 있다. 중소벤처기업부가 발표한 '중소기업 수출 동향'에 따르면 올해 3분기 화장품 수출액은 27억9000만달러로 전년 동기보다 28.6% 증가했다. 3년 연속...",
+ "published_at": "2026-12-04T08:31:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "화장품 ODM",
+   "생산설비 증설",
+   "K뷰티 수출"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "K-뷰티 수출이 늘면서 ODM 업계가 생산시설 증설에 속도를 내고 있다.",
+  "key_fact_quote": "이처럼 생산시설 투자가 이어지는 배경에는 K - 뷰티 수출 성장세가 있다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-04T21:31:59+00:00",
+ "had_body": false
+}

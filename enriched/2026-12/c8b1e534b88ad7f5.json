@@ -1,0 +1,52 @@
+{
+ "doc_id": "c8b1e534b88ad7f5",
+ "source": "thebk",
+ "source_name": "뷰티경제",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.thebk.co.kr/news/articleView.html?idxno=313098",
+ "title": "K-Beauty Sunscreen Sales Fall in China Despite Rising Demand for Daily UV Protection",
+ "summary": "The Korean sunscreen category on China\\'s Tmall Korea Pavilion recorded a year-on-year decline in November 2026, highlighting intensifying competition in one of China\\'s fastest-growing skincare segments.Combined sales of the top 10 Korean sunscreen brands totaled 25,000 units, down 19.4% from 31,000",
+ "published_at": "2026-12-04T12:55:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "market_trend",
+  "countries": [
+   "CN",
+   "KR"
+  ],
+  "brands": [
+   "Goongbe",
+   "Recipe",
+   "SKIN1004",
+   "Shangpree",
+   "Dr.G",
+   "Cell Fusion C",
+   "JMsolution"
+  ],
+  "companies": [],
+  "keywords": [
+   "선케어",
+   "데일리 자외선 차단",
+   "민감성 피부 케어",
+   "하이브리드 선케어"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "티몰 한국관에서 K-뷰티 선케어 판매가 전년보다 줄었다.",
+  "key_fact_quote": "Combined sales of the top 10 Korean sunscreen brands totaled 25,000 units, down 19.4% from 31,000 units recorded in November 2025.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-04T21:31:59+00:00",
+ "had_body": true
+}

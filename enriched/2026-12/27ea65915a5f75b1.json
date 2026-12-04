@@ -1,0 +1,72 @@
+{
+ "doc_id": "27ea65915a5f75b1",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100706",
+ "title": "오버랩스, ‘KIB 태국 시장개척 브랜드 우수상’ 수상",
+ "summary": "클리니컬 더마 코스메틱 브랜드 오버랩스(OVERLAPS)가 12월 3일 서울 JW 메리어트 호텔 그랜드볼룸에서 열린 ‘KIB AWARDS(Korea Influencer & Business Awards)’에서 ‘KIB 태국 시장개척 브랜드 우수상(KIB Thailand Market Development Brand Excellence Award)’을 수상했다고 밝혔다.오버랩스는 ‘피부 보호’를 핵심 가치로, 엑토인(Ectoin)을 중심으로 피부 보습과 장벽 보호에 집중하는 더마 스킨케어 브랜드다. 회사 측에 따르면 국내 최초로 엑토인",
+ "published_at": "2026-12-04T09:55:59+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "business",
+  "countries": [
+   "KR",
+   "TH",
+   "US"
+  ],
+  "brands": [
+   "오버랩스"
+  ],
+  "companies": [
+   "Found&Found",
+   "Konvy"
+  ],
+  "keywords": [
+   "더마 스킨케어",
+   "장벽 보호",
+   "동남아 시장 진출"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "디 얼티밋 7 엑토인 베리어 크림",
+    "brand": "오버랩스",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": "회사 측에 따르면 국내 최초로 엑토인 7% 함유 화장품인 ‘디 얼티밋 7 엑토인 베리어 크림’을 출시했으며, 크림과 세럼, 선케어 등으로 제품군을 구성해 엑토인 전문 더마 브랜드로서의 차별성을 구축해 왔다.",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "오버랩스가 태국 시장 개척 성과로 KIB 태국 시장개척 브랜드 우수상을 받았다.",
+  "key_fact_quote": "클리니컬 더마 코스메틱 브랜드 오버랩스(OVERLAPS)가 12월 3일 서울 JW 메리어트 호텔 그랜드볼룸에서 열린 ‘KIB AWARDS(Korea Influencer & Business Awards)’에서 ‘KIB 태국 시장개척 브랜드 우수상(KIB Thailand Market Development Brand Excellence Award)’을 수상했다고 밝혔다.",
+  "events": [
+   {
+    "name": "KIB AWARDS",
+    "start_date": "2026-12-03",
+    "end_date": null,
+    "place": "서울 JW 메리어트 호텔 그랜드볼룸",
+    "quote": "클리니컬 더마 코스메틱 브랜드 오버랩스(OVERLAPS)가 12월 3일 서울 JW 메리어트 호텔 그랜드볼룸에서 열린 ‘KIB AWARDS(Korea Influencer & Business Awards)’에서 ‘KIB 태국 시장개척 브랜드 우수상(KIB Thailand Market Development Brand Excellence Award)’을 수상했다고 밝혔다."
+   }
+  ],
+  "ingredients": [
+   {
+    "name": "엑토인",
+    "quote": "오버랩스는 ‘피부 보호’를 핵심 가치로, 엑토인(Ectoin)을 중심으로 피부 보습과 장벽 보호에 집중하는 더마 스킨케어 브랜드다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-04T21:31:59+00:00",
+ "had_body": true
+}

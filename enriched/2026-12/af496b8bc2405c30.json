@@ -1,0 +1,50 @@
+{
+ "doc_id": "af496b8bc2405c30",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=90&CONTENTS_NO=1&bbsGbn=244&bbsSn=244&pNttSn=245325",
+ "title": "돼지고기만 없으면 할랄일까? 단계별로 살펴보는 UAE 식품·화장품 수출...",
+ "summary": "생성되거나 향료 를 녹이는 용매로 사용된 뒤 제품에 남을 수 있다. UAE는 걸프표준화기구(GSO)가 제정한 에탄올 잔류한도 표준을 UAE.S GSO 2538:2021로 채택하고 있다. 이 표준은 자연발효로 생성되거나 향료 용 용매로...",
+ "published_at": "2026-12-04T10:20:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "향료",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "regulation",
+  "event_type": "regulation",
+  "countries": [
+   "AE",
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "걸프표준화기구"
+  ],
+  "keywords": [
+   "할랄 인증",
+   "에탄올 잔류한도",
+   "중동 수출"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "UAE는 걸프표준화기구가 정한 에탄올 잔류한도 표준을 채택하고 있다.",
+  "key_fact_quote": "UAE는 걸프표준화기구(GSO)가 제정한 에탄올 잔류한도 표준을 UAE.S GSO 2538:2021로 채택하고 있다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "에탄올",
+    "quote": "UAE는 걸프표준화기구(GSO)가 제정한 에탄올 잔류한도 표준을 UAE.S GSO 2538:2021로 채택하고 있다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-04T21:31:59+00:00",
+ "had_body": false
+}

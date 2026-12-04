@@ -1,0 +1,42 @@
+{
+ "doc_id": "d3af8e678eca5974",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.hankyung.com/article/2026120404871",
+ "title": "\" K뷰티 숨은 승자였네\"…화장품 하나 안 만들고 '매출 1조'",
+ "summary": "화장품 벤더사의 성장은 K뷰티 의 수출 구조가 달라지고 있음을 보여준다는 분석이다. 과거에는 일부 대형 브랜드가 자체 해외법인과 유통망을 구축해 수출 을 주도했다. 최근 수많은 중소·인디 브랜드가 세계 시장에...",
+ "published_at": "2026-12-04T17:27:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "화장품 벤더사",
+   "인디 브랜드",
+   "수출 구조 변화"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "화장품 벤더사의 성장은 K뷰티 수출 구조가 달라지고 있음을 보여 준다는 분석이 나왔다.",
+  "key_fact_quote": "화장품 벤더사의 성장은 K뷰티 의 수출 구조가 달라지고 있음을 보여준다는 분석이다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-04T21:31:59+00:00",
+ "had_body": false
+}

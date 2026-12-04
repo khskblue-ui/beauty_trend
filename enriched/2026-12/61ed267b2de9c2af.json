@@ -1,0 +1,51 @@
+{
+ "doc_id": "61ed267b2de9c2af",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://kr.aving.net/news/articleView.html?idxno=1817801",
+ "title": "벨펙스, 'KoVAC 2026' 글로벌 미디어 인터뷰서 K - 뷰티 AI 현지화 SaaS '뷰...",
+ "summary": "뷰티 테크 기업 벨펙스(VALPEX, 대표 김은지)는 11월 26일 'KoVAC 2026' 글로벌 미디어 인터뷰에 참가해 K - 뷰티 ... 2024년 5월 설립된 벨펙스는 미국 뉴욕에서 해외 수출 마케터로 일한 뒤 뷰티 브랜드 마케팅 총괄과 유통을...",
+ "published_at": "2026-12-04T16:18:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "event",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "벨펙스"
+  ],
+  "keywords": [
+   "뷰티 테크",
+   "AI 현지화"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "벨펙스가 KoVAC 2026 글로벌 미디어 인터뷰에 참가해 K-뷰티 AI 현지화 서비스를 소개했다.",
+  "key_fact_quote": "뷰티 테크 기업 벨펙스(VALPEX, 대표 김은지)는 11월 26일 'KoVAC 2026' 글로벌 미디어 인터뷰에 참가해",
+  "events": [
+   {
+    "name": "KoVAC 2026",
+    "start_date": "2026-11-26",
+    "end_date": null,
+    "place": null,
+    "quote": "뷰티 테크 기업 벨펙스(VALPEX, 대표 김은지)는 11월 26일 'KoVAC 2026' 글로벌 미디어 인터뷰에 참가해"
+   }
+  ],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-04T21:31:59+00:00",
+ "had_body": false
+}

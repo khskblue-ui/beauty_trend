@@ -1,0 +1,55 @@
+{
+ "doc_id": "9ba2569a17e429f2",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100699",
+ "title": "영진노에비아㈜, 2026년 우수전문점 대상 제53기 일본연수 성료",
+ "summary": "영진노에비아㈜가 지난 11월 24일부터 28일까지 4박 5일간 전국 화장품 전문점주들을 대상으로 제53기 일본연수를 진행했다.이번 연수는 노에비아 화장품의 연구개발 과정과 생산 현장을 직접 살펴봄으로써 제품에 대한 이해와 신뢰를 높이고, 전문점주 간 판매 노하우 및 경영 정보를 공유하기 위해 마련됐다. 특히 어려운 시장 환경 속에서도 지속적인 성장을 모색할 수 있는 소통의 장이자, 일상에서 벗어나 재충전하는 힐링의 시간으로 참가자들에게 큰 호응을 얻었다.연수 프로그램은 노에비아 중앙연구소와 제1공장이 위치한 시가 연수원 및 고베 본",
+ "published_at": "2026-12-04T09:19:20+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "other",
+  "countries": [
+   "KR",
+   "JP"
+  ],
+  "brands": [
+   "노에비아"
+  ],
+  "companies": [
+   "영진노에비아㈜",
+   "노에비아"
+  ],
+  "keywords": [
+   "화장품 전문점",
+   "전문점주 교육"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "영진노에비아가 화장품 전문점주들을 대상으로 일본 연구소와 공장을 둘러보는 연수를 진행했다.",
+  "key_fact_quote": "영진노에비아㈜가 지난 11월 24일부터 28일까지 4박 5일간 전국 화장품 전문점주들을 대상으로 제53기 일본연수를 진행했다.",
+  "events": [
+   {
+    "name": "제53기 일본연수",
+    "start_date": "2026-11-24",
+    "end_date": "2026-11-28",
+    "place": null,
+    "quote": "영진노에비아㈜가 지난 11월 24일부터 28일까지 4박 5일간 전국 화장품 전문점주들을 대상으로 제53기 일본연수를 진행했다."
+   }
+  ],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-04T21:31:59+00:00",
+ "had_body": true
+}

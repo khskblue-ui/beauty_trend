@@ -1,0 +1,46 @@
+{
+ "doc_id": "fc00be4e57eb542f",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.popcornnews.net/news/articleView.html?idxno=142774",
+ "title": "시몬스, 신세계百 강남점서 뷰티 레스트 팝업...초프리미엄 매트리스 공...",
+ "summary": "대표 매트리스 컬렉션인 ' 뷰티 레스트'를 전면에 내세우고 최상위 라인업부터 신제품 프레임까지 한자리에서... 2016년 출시 된 뷰티 레스트 블랙은 국내 초프리미엄 매트리스 시장을 겨냥한 제품군으로 국내 주요 특급호텔...",
+ "published_at": "2026-12-04T09:32:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "뷰티 신제품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": false,
+  "category": "other",
+  "event_type": "other",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "시몬스"
+  ],
+  "companies": [
+   "시몬스",
+   "신세계百"
+  ],
+  "keywords": [
+   "매트리스",
+   "팝업스토어"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "시몬스가 신세계백화점 강남점에서 매트리스 브랜드 팝업을 연다.",
+  "key_fact_quote": "2016년 출시 된 뷰티 레스트 블랙은 국내 초프리미엄 매트리스 시장을 겨냥한 제품군으로 국내 주요 특급호텔",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-04T21:31:59+00:00",
+ "had_body": false
+}

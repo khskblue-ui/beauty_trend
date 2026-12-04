@@ -1,0 +1,43 @@
+{
+ "doc_id": "f9f1739cf9d3febe",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611302149448480108661",
+ "title": "[더벨][뷰티 디바이스 2라운드] 기획부터 손잡는 브랜드·제조사…존재...",
+ "summary": "이들이 생산을 도맡아 주면서 제품 기획과 마케팅 아이디어만으로도 제품 출시 가 가능해졌기 때문이다.... 방식과 화장품 사가 외부 업체에 생산을 맡기는 방식이 함께 자리 잡았다. LG전자는 2017년 LED 마스크를 비롯한...",
+ "published_at": "2026-12-04T15:02:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "LG전자"
+  ],
+  "keywords": [
+   "뷰티 디바이스",
+   "위탁 생산"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "전문 제조사가 생산을 맡으면서 브랜드는 기획과 마케팅만으로도 뷰티 디바이스를 낼 수 있게 됐다.",
+  "key_fact_quote": "이들이 생산을 도맡아 주면서 제품 기획과 마케팅 아이디어만으로도 제품 출시 가 가능해졌기 때문이다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-04T21:31:59+00:00",
+ "had_body": false
+}

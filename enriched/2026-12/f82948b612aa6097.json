@@ -1,0 +1,95 @@
+{
+ "doc_id": "f82948b612aa6097",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100710",
+ "title": "더파운더즈, ‘3억불 수출의 탑’ 및 ‘브랜드 탑’ 동시 수상",
+ "summary": "글로벌 브랜드 빌더 기업 더파운더즈가 제63회 무역의 날 기념식에서 ‘3억불 수출의 탑’과 ‘브랜드 탑’을 동시에 수상했다.‘수출의 탑’은 산업통상자원부가 주관하고 한국무역협회가 주최해 매년 직전 1년(7월 1일~다음 해 6월 30일)간 수출 증대에 기여한 기업에 수여하는 상이다. 더파운더즈는 2024년 ‘5천만불 수출의 탑’을 수상한 지 불과 2년 만에 수출 규모를 6배 이상 키우며 ‘3억불 수출의 탑’을 품에 안았다. 최근 3년간 연평균 수출 신장률은 121%에 달한다.또한 대표 브랜드 ‘아누아(Anua)’의 견조한 글로벌 흥행",
+ "published_at": "2026-12-04T11:20:34+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR",
+   "US",
+   "GB",
+   "JP",
+   "CA",
+   "SG",
+   "MY",
+   "TH"
+  ],
+  "brands": [
+   "아누아",
+   "프롬랩스"
+  ],
+  "companies": [
+   "더파운더즈"
+  ],
+  "keywords": [
+   "K-뷰티 수출",
+   "글로벌 유통망",
+   "더마 헤어케어"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "어성초 77 수딩 토너",
+    "brand": "아누아",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "PDRN 히알루론산 캡슐 100 세럼",
+    "brand": "아누아",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "프로틴 캡슐 헤어 리페어 트리트먼트",
+    "brand": "프롬랩스",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "더파운더즈가 무역의 날 기념식에서 수출의 탑과 브랜드 탑을 함께 받았다.",
+  "key_fact_quote": "글로벌 브랜드 빌더 기업 더파운더즈가 제63회 무역의 날 기념식에서 ‘3억불 수출의 탑’과 ‘브랜드 탑’을 동시에 수상했다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "어성초",
+    "quote": "아누아는 ‘어성초 77 수딩 토너’, ‘PDRN 히알루론산 캡슐 100 세럼’ 등 핵심 제품군을 앞세워 지난 7월 아마존 프라임데이에서 매출이 전년 동기 대비 130% 급증했다."
+   },
+   {
+    "name": "PDRN",
+    "quote": "아누아는 ‘어성초 77 수딩 토너’, ‘PDRN 히알루론산 캡슐 100 세럼’ 등 핵심 제품군을 앞세워 지난 7월 아마존 프라임데이에서 매출이 전년 동기 대비 130% 급증했다."
+   },
+   {
+    "name": "히알루론산",
+    "quote": "아누아는 ‘어성초 77 수딩 토너’, ‘PDRN 히알루론산 캡슐 100 세럼’ 등 핵심 제품군을 앞세워 지난 7월 아마존 프라임데이에서 매출이 전년 동기 대비 130% 급증했다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-04T21:31:59+00:00",
+ "had_body": true
+}

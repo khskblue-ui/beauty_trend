@@ -1,0 +1,45 @@
+{
+ "doc_id": "641e312a9d899413",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.beyondpost.co.kr/view.php?ud=2026120414285090646cf2d78c68_30",
+ "title": "퍼스트센트 대표 조향사, 한국마사회 말박물관 향기마케팅 변화 주도",
+ "summary": "단순히 기존 향료 를 교체하는 차원을 넘어 공간의 변화에 부합하는 후각적 경험을 설계하는 것이 핵심이다.... 아울러 정기적인 현장 방문을 통해 발향 장비 점검과 향료 보충을 진행하고 와이파이 기반 원격 제어...",
+ "published_at": "2026-12-04T14:32:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "향료",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "fragrance",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "퍼스트센트",
+   "한국마사회"
+  ],
+  "keywords": [
+   "향기 마케팅",
+   "공간 향기",
+   "후각 경험"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "퍼스트센트 조향사가 한국마사회 말박물관의 공간 향기 마케팅을 새로 설계했다.",
+  "key_fact_quote": "단순히 기존 향료 를 교체하는 차원을 넘어 공간의 변화에 부합하는 후각적 경험을 설계하는 것이 핵심이다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-04T21:31:59+00:00",
+ "had_body": false
+}

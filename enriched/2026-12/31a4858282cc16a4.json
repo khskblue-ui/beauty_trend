@@ -1,0 +1,46 @@
+{
+ "doc_id": "31a4858282cc16a4",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612040139&t=NN",
+ "title": "에이피알 이어 구다이도... K - 뷰티 수장들이 호주에 눈 돌린 이유",
+ "summary": "에이피알과 구다이글로벌 등 신흥 K뷰티 강자들이 잇달아 현지 법인을 설립하며 호주 시장으로 눈을... 한국 화장품의 대호주 수출 액도 2023년 7,300만달러에서 2024년 1억1,200만달러, 2025년 1억6,600만달러로 증가했다. 특히...",
+ "published_at": "2026-12-04T21:00:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR",
+   "AU"
+  ],
+  "brands": [],
+  "companies": [
+   "에이피알",
+   "구다이글로벌"
+  ],
+  "keywords": [
+   "호주 시장",
+   "해외 법인 설립",
+   "화장품 수출"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "신흥 K뷰티 기업들이 현지 법인을 세우며 호주 시장에 진출하고 있다.",
+  "key_fact_quote": "에이피알과 구다이글로벌 등 신흥 K뷰티 강자들이 잇달아 현지 법인을 설립하며 호주 시장으로 눈을",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-04T21:32:00+00:00",
+ "had_body": false
+}

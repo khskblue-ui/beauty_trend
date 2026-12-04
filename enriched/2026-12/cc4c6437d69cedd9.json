@@ -1,0 +1,57 @@
+{
+ "doc_id": "cc4c6437d69cedd9",
+ "source": "cosmorning",
+ "source_name": "코스모닝",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.cosmorning.com/news/article.html?no=54124",
+ "title": "에이피알, 7억불 수출의 탑 수상…3년 새 수출 7.3배 성장",
+ "summary": "에이피알이 7억불 수출의 탑을 수상했다. 에이피알(대표 김병훈)은 4일 서울 코엑스에서 열린 ‘제63회 무역의 날 기념식’에서 7억불 수출의 탑을 받았다. 지난해 7월부터 올해 6월까지 수출액은 7억8,335만달러를 기록했다. 에이피알의 수출액은 2023년 1억724만달러에서 2024년 3억3,416만달러, 20…",
+ "published_at": "2026-12-04T11:18:13+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR",
+   "NL",
+   "AU"
+  ],
+  "brands": [
+   "메디큐브",
+   "에이지알"
+  ],
+  "companies": [
+   "에이피알"
+  ],
+  "keywords": [
+   "K뷰티 수출",
+   "뷰티 디바이스",
+   "수출의 탑"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "에이피알이 무역의 날 기념식에서 수출의 탑을 받았고 메디큐브와 에이지알이 수출 확대를 이끌었다.",
+  "key_fact_quote": "에이피알(대표 김병훈)은 4일 서울 코엑스에서 열린 ‘제63회 무역의 날 기념식’에서 7억불 수출의 탑을 받았다.",
+  "events": [
+   {
+    "name": "제63회 무역의 날 기념식",
+    "start_date": "2026-12-04",
+    "end_date": null,
+    "place": "서울 코엑스",
+    "quote": "에이피알(대표 김병훈)은 4일 서울 코엑스에서 열린 ‘제63회 무역의 날 기념식’에서 7억불 수출의 탑을 받았다."
+   }
+  ],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-04T21:31:59+00:00",
+ "had_body": true
+}

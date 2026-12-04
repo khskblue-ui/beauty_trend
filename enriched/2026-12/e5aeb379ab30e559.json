@@ -1,0 +1,56 @@
+{
+ "doc_id": "e5aeb379ab30e559",
+ "source": "wwd",
+ "source_name": "WWD Beauty",
+ "group": "global_trade",
+ "lang": "en",
+ "url": "https://wwd.com/beauty-industry-news/wellness/kourtney-kardashian-barker-lemme-lymphatic-drainage-target-1239479379/",
+ "title": "Kourtney Kardashian Barker’s Lemme Debuts Lymphatic Drainage Drink Mix Exclusively at Target",
+ "summary": "Lemme Depuff launches exclusively at Target on Dec. 10.",
+ "published_at": "2026-12-04T14:01:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "headline",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "other",
+  "event_type": "product_launch",
+  "countries": [
+   "US"
+  ],
+  "brands": [
+   "Lemme"
+  ],
+  "companies": [
+   "Target"
+  ],
+  "keywords": [
+   "이너뷰티",
+   "붓기 관리",
+   "기능성 음료"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "Lemme Depuff",
+    "brand": "Lemme",
+    "launch_date": "2026-12-10",
+    "launch_status": "upcoming",
+    "launch_quote": "Lemme Depuff launches exclusively at Target on Dec. 10.",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "Lemme가 림프 순환을 내세운 음료 믹스를 Target에서 단독으로 선보인다.",
+  "key_fact_quote": "Lemme Depuff launches exclusively at Target on Dec. 10.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-04T21:31:59+00:00",
+ "had_body": false
+}

@@ -1,0 +1,44 @@
+{
+ "doc_id": "f8c5c0bbae33ce40",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.k-health.com/news/articleView.html?idxno=102632",
+ "title": "美·中·동남아 화장품 규제 동시 강화…'신고=실제' 일치 요구",
+ "summary": "신규 화장품 공고 접수를 6개월간 중단했다. 수입사는 같은 제품의 다른 로트도 모두 점검해 위반이 있으면 자진 회수하고 결과를 호찌민시 보건국에 보고해야 한다. 한 번의 처방 불일치가 현지 파트너의 신제품 ...",
+ "published_at": "2026-12-04T10:52:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "regulation",
+  "event_type": "regulation",
+  "countries": [
+   "US",
+   "CN",
+   "VN"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "화장품 규제",
+   "처방 일치",
+   "자진 회수"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "미국과 중국, 동남아가 신고 내용과 실제 제품의 일치를 요구하며 화장품 규제를 함께 강화하고 있다.",
+  "key_fact_quote": "美·中·동남아 화장품 규제 동시 강화…'신고=실제' 일치 요구",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-04T21:31:59+00:00",
+ "had_body": false
+}

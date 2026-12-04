@@ -1,0 +1,45 @@
+{
+ "doc_id": "87b268bc753e7549",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.meconomynews.com/news/articleView.html?idxno=204533",
+ "title": "\"550개사 몰렸다\"... K뷰티 해외 진출 열기, 수출 상담회도 후끈",
+ "summary": "정부가 국내 중소 화장품 기업들의 해외 판로 개척을 위해 마련한 수출 상담회에 550개사가 신청하는 등 K - 뷰티 의 글로벌 영토 확장에 대한 뜨거운 관심이 확인됐다. 보건복지부가 주최하고 한국보건산업진흥원이 주관한...",
+ "published_at": "2026-12-04T19:36:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "보건복지부",
+   "한국보건산업진흥원"
+  ],
+  "keywords": [
+   "수출 상담회",
+   "해외 판로 개척",
+   "중소 화장품 기업"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "정부가 마련한 화장품 수출 상담회에 많은 중소기업이 신청했다.",
+  "key_fact_quote": "정부가 국내 중소 화장품 기업들의 해외 판로 개척을 위해 마련한 수출 상담회에 550개사가 신청하는 등 K - 뷰티 의 글로벌 영토 확장에 대한 뜨거운 관심이 확인됐다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-04T21:32:00+00:00",
+ "had_body": false
+}

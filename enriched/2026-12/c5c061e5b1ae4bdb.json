@@ -1,0 +1,55 @@
+{
+ "doc_id": "c5c061e5b1ae4bdb",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.newsverse.kr/news/articleView.html?idxno=12123",
+ "title": "[K-뷰티를 만든 사람들 ⑥] 웨딩업체에서 K-뷰티 강자로...김태욱, 소비...",
+ "summary": "색조 브랜드 '롬앤(rom&nd)'을 키운 아이패밀리에스씨의 출발점은 화장품 이 아닌 웨딩 사업이었다. 서울... 그 결과물이 2017년 출시 한 '쥬시 래스팅 틴트'다. 바른 직후와 입술에 남는 색의 차이를 줄이고 광택을 살려...",
+ "published_at": "2026-12-04T07:24:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "makeup",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "롬앤"
+  ],
+  "companies": [
+   "아이패밀리에스씨"
+  ],
+  "keywords": [
+   "색조 화장품",
+   "립 틴트"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "쥬시 래스팅 틴트",
+    "brand": "롬앤",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": "그 결과물이 2017년 출시 한 '쥬시 래스팅 틴트'다.",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "롬앤을 키운 아이패밀리에스씨는 웨딩 사업에서 출발해 색조 브랜드로 성장했다.",
+  "key_fact_quote": "색조 브랜드 '롬앤(rom&nd)'을 키운 아이패밀리에스씨의 출발점은 화장품 이 아닌 웨딩 사업이었다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-04T21:31:59+00:00",
+ "had_body": false
+}

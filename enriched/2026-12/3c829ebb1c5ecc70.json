@@ -1,0 +1,44 @@
+{
+ "doc_id": "3c829ebb1c5ecc70",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.edaily.co.kr/News/Read?newsId=03132406645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+ "title": "립틴트 전문 제조기업 코스랩코리아, 전자동화 생산 기반 OEM·ODM 사업 확...",
+ "summary": "립틴트 전문 화장품 제조기업 코스랩코리아가 전자동화 생산 시스템을 기반으로 국내 화장품 브랜드 대상... 이를 통해 신규 브랜드의 제품 출시와 기존 브랜드의 신제품 개발 및 생산 확대에 대응할 방침이다. OEM·ODM...",
+ "published_at": "2026-12-04T14:42:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "makeup",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "코스랩코리아"
+  ],
+  "keywords": [
+   "립틴트",
+   "OEM·ODM",
+   "생산 자동화"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "립틴트 전문 제조사 코스랩코리아가 자동화 생산을 바탕으로 OEM·ODM 사업을 넓힌다.",
+  "key_fact_quote": "립틴트 전문 화장품 제조기업 코스랩코리아가 전자동화 생산 시스템을 기반으로 국내 화장품 브랜드 대상",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-04T21:31:59+00:00",
+ "had_body": false
+}

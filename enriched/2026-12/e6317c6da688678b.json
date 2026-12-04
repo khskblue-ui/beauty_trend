@@ -1,0 +1,61 @@
+{
+ "doc_id": "e6317c6da688678b",
+ "source": "cosinkorea",
+ "source_name": "코스인코리아",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "http://www.cosinkorea.com/news/article.html?no=58876",
+ "title": "[12월 1주 화장품 주가] 주초 5일 연속 상승분, 금요일 대부분 반납... 4분기 실적 ‘수익성’에 관심",
+ "summary": "[코스인코리아닷컴 김민석 기자]이번 주 연속 5일 주가가 상승하며 3일 5,518.27까지 상승했으나 4일 금요일 하루에 5.01% 급락하며 5,241.55로 마감했다. 코스닥도 4일 5.92% 하락했다. 11월 화장품 수출이 14억 5천만달러로 52.8% 증가해 역대 11월 최고치를 기록했다. 미국·중국·아세안·EU…",
+ "published_at": "2026-12-04T17:58:56+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR",
+   "US",
+   "CN"
+  ],
+  "brands": [
+   "메디큐브",
+   "아누아",
+   "바이오던스"
+  ],
+  "companies": [
+   "한국콜마",
+   "코스맥스",
+   "코스메카코리아",
+   "에이피알",
+   "달바글로벌",
+   "아모레퍼시픽",
+   "실리콘투",
+   "제닉",
+   "엔에프씨",
+   "제이투케이바이오",
+   "에셋플러스자산운용"
+  ],
+  "keywords": [
+   "화장품 수출",
+   "화장품 주가",
+   "ODM 생산 증설",
+   "블랙프라이데이"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "화장품 수출 호조로 주초 화장품 주가가 올랐으나 금요일 급락으로 상승분을 대부분 반납했다.",
+  "key_fact_quote": "수출 실적에 힘입어 주초 화장품 주가는 큰 폭 올랐으나 금요일에 상승분을 대부분 반납했다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-04T21:31:59+00:00",
+ "had_body": true
+}

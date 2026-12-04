@@ -1,0 +1,54 @@
+{
+ "doc_id": "149d25c333169089",
+ "source": "cosinkorea",
+ "source_name": "코스인코리아",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "http://www.cosinkorea.com/news/article.html?no=58877",
+ "title": "‘제2회 대한민국 웰니스 브랜드 대상’ 7일 개최…18개 브랜드 시상",
+ "summary": "[코스인코리아닷컴 길태윤 기자]‘제2회 대한민국 웰니스 브랜드 대상’이 오는 12월 7일 서울 광진구 풀만 앰배서더 서울 이스트폴 그랜드볼룸에서 열린다. 스포츠서울이 주최하고 국제웰니스협회(이사장 김수미)가 주관하며 한국관광공사가 후원한다. 올해 행사의 주제는 ‘웰니스, 브랜드의 미래를…",
+ "published_at": "2026-12-04T18:50:21+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "other",
+  "event_type": "event",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "스포츠서울",
+   "국제웰니스협회",
+   "한국관광공사"
+  ],
+  "keywords": [
+   "웰니스",
+   "수면 웰니스",
+   "기후 웰니스"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "대한민국 웰니스 브랜드 대상이 열려 웰니스 가치를 반영한 브랜드를 시상한다.",
+  "key_fact_quote": "‘제2회 대한민국 웰니스 브랜드 대상’이 오는 12월 7일 서울 광진구 풀만 앰배서더 서울 이스트폴 그랜드볼룸에서 열린다.",
+  "events": [
+   {
+    "name": "제2회 대한민국 웰니스 브랜드 대상",
+    "start_date": "2026-12-07",
+    "end_date": null,
+    "place": "서울 광진구 풀만 앰배서더 서울 이스트폴 그랜드볼룸",
+    "quote": "‘제2회 대한민국 웰니스 브랜드 대상’이 오는 12월 7일 서울 광진구 풀만 앰배서더 서울 이스트폴 그랜드볼룸에서 열린다."
+   }
+  ],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-04T21:32:00+00:00",
+ "had_body": true
+}

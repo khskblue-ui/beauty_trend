@@ -1,0 +1,47 @@
+{
+ "doc_id": "711c6becb72c70ee",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://it.donga.com/110080/",
+ "title": "K - 뷰티 B2B 마케팅 플랫폼 ‘슬록’, 중소 뷰티 기업 해외 판로 개척 돕는...",
+ "summary": "김기현 대표는 “ 수출 인증 장벽이 비교적 낮아 초기 수출 경험을 쌓기 좋은 싱가포르·조지아와, K - 뷰티 수요 및 성장 잠재력이 큰 UAE를 동시에 공략할 것”이라며, “향후 기업별 제품 특성과 현지 수요에 맞춰 진출...",
+ "published_at": "2026-12-04T17:58:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR",
+   "SG",
+   "GE",
+   "AE"
+  ],
+  "brands": [],
+  "companies": [
+   "슬록"
+  ],
+  "keywords": [
+   "B2B 마케팅 플랫폼",
+   "해외 판로",
+   "중소 뷰티 기업"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "K-뷰티 B2B 마케팅 플랫폼 슬록이 중소 뷰티 기업의 싱가포르와 조지아, UAE 진출을 돕는다.",
+  "key_fact_quote": "김기현 대표는 “ 수출 인증 장벽이 비교적 낮아 초기 수출 경험을 쌓기 좋은 싱가포르·조지아와, K - 뷰티 수요 및 성장 잠재력이 큰 UAE를 동시에 공략할 것”이라며",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-04T21:31:59+00:00",
+ "had_body": false
+}

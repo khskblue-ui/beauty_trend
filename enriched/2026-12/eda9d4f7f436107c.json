@@ -1,0 +1,47 @@
+{
+ "doc_id": "eda9d4f7f436107c",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.cnbnews.com/news/articleView.html?idxno=1026681",
+ "title": "에이피알, '7억불 수출 의 탑' 수상…\" K뷰티 글로벌 경쟁력 입증\"",
+ "summary": "메디큐브 화장품과 메디큐브 '에이지알' 뷰티 디바이스를 중심으로 글로벌 시장에서 제품 경쟁력을 인정받으며 수출 규모를 빠르게 확대해 왔다. 에이피알의 주요 수출 시장은 북미와 유럽 등이다. 특히 올해 3분기...",
+ "published_at": "2026-12-04T11:38:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "메디큐브",
+   "에이지알"
+  ],
+  "companies": [
+   "에이피알"
+  ],
+  "keywords": [
+   "수출의 탑",
+   "뷰티 디바이스",
+   "K-뷰티 수출"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "에이피알이 메디큐브 화장품과 뷰티 디바이스를 앞세워 수출의 탑을 받았다.",
+  "key_fact_quote": "메디큐브 화장품과 메디큐브 '에이지알' 뷰티 디바이스를 중심으로 글로벌 시장에서 제품 경쟁력을 인정받으며 수출 규모를 빠르게 확대해 왔다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-04T21:31:59+00:00",
+ "had_body": false
+}

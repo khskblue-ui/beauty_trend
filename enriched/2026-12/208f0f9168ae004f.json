@@ -1,0 +1,65 @@
+{
+ "doc_id": "208f0f9168ae004f",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890334",
+ "title": "EOA, 풀써마 프로 전용 세럼 출시",
+ "summary": "(이오에이)가 뷰티 디바이스 '풀써마 프로' 전용 스킨 부스터 '엑소펩 써마 세럼(30mL)'을 4일 출시 했다. '역노화세럼'을 콘셉트로 내세운 이번 신제품 은 '풀써마 프로'와 함께 쓰도록 개발됐다. 디바이스를 사용하는...",
+ "published_at": "2026-12-04T14:36:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "뷰티 신제품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "EOA"
+  ],
+  "companies": [
+   "EOA"
+  ],
+  "keywords": [
+   "스킨 부스터",
+   "뷰티 디바이스",
+   "역노화 세럼"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "엑소펩 써마 세럼",
+    "brand": "EOA",
+    "launch_date": "2026-12-04",
+    "launch_status": "launched",
+    "launch_quote": "(이오에이)가 뷰티 디바이스 '풀써마 프로' 전용 스킨 부스터 '엑소펩 써마 세럼(30mL)'을 4일 출시 했다.",
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "풀써마 프로",
+    "brand": "EOA",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "EOA가 뷰티 디바이스 풀써마 프로 전용 세럼을 출시했다.",
+  "key_fact_quote": "(이오에이)가 뷰티 디바이스 '풀써마 프로' 전용 스킨 부스터 '엑소펩 써마 세럼(30mL)'을 4일 출시 했다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-04T21:31:59+00:00",
+ "had_body": false
+}

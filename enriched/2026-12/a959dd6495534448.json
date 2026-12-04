@@ -1,0 +1,45 @@
+{
+ "doc_id": "a959dd6495534448",
+ "source": "cosmeticsbusiness",
+ "source_name": "Cosmetics Business",
+ "group": "global_trade",
+ "lang": "en",
+ "url": "https://www.cosmeticsbusiness.com/ulta-beauty-s-q3-26-sales-top-3-billion",
+ "title": "Ulta Beauty’s Q3 26 sales top $3 billion as fragrance demand and Space NK drive performance",
+ "summary": "Ulta Beauty CEO Kecia Steelman reported a net sales increase of 7.8% for Ulta Beauty during its third quarter of trading in 2026, stating ‘we intend to be the number one destination for fragrance, and we are playing to win’",
+ "published_at": "2026-12-04T21:15:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "headline",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "business",
+  "countries": [
+   "US"
+  ],
+  "brands": [],
+  "companies": [
+   "Ulta Beauty",
+   "Space NK"
+  ],
+  "keywords": [
+   "향수 수요",
+   "뷰티 리테일",
+   "분기 실적"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "얼타 뷰티가 향수 수요와 Space NK에 힘입어 분기 매출을 늘렸고 향수 1위 판매처를 목표로 내세웠다.",
+  "key_fact_quote": "we intend to be the number one destination for fragrance, and we are playing to win",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-04T21:32:00+00:00",
+ "had_body": false
+}

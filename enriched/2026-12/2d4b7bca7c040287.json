@@ -1,0 +1,43 @@
+{
+ "doc_id": "2d4b7bca7c040287",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.donga.com/news/Society/article/all/20261204/135145006/2",
+ "title": "“받은 도움 다시 나눌게요”…자립준비청년 꿈 키우는 ‘원더마켓’",
+ "summary": "제가 배우고 성장하는 과정에서 얻은 것들을 다시 나누는 사람이 되고 싶어요.” 자립준비청년으로 향수 브랜드 ‘로스라센’을 운영 중인 하상원 대표는 4일 서울 강서구 센터스퀘어에서 열린 국제구호개발 비정부기구...",
+ "published_at": "2026-12-04T17:59:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "향수 브랜드",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "fragrance",
+  "event_type": "other",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "로스라센"
+  ],
+  "companies": [],
+  "keywords": [
+   "인디 향수 브랜드",
+   "사회공헌 마켓"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "자립준비청년이 운영하는 향수 브랜드가 나눔 행사 원더마켓에 참여했다.",
+  "key_fact_quote": "자립준비청년으로 향수 브랜드 ‘로스라센’을 운영 중인 하상원 대표는 4일 서울 강서구 센터스퀘어에서 열린 국제구호개발 비정부기구",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-04T21:31:59+00:00",
+ "had_body": false
+}

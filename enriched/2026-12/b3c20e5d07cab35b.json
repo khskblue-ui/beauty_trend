@@ -1,0 +1,42 @@
+{
+ "doc_id": "b3c20e5d07cab35b",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://kr.aving.net/news/articleView.html?idxno=1817813",
+ "title": "[CES 2027 혁신상 수상 특집] 완벽한 피부를 꿈꾸는 뷰티 얼리어답터들...",
+ "summary": "화장품 에 관한 한 웬만한 뷰티 에디터 못지않은 김 과장. 백화점 코스메틱 브랜드의 신제품 출시 일정부터 SNS에서 입소문을 타기 시작한 인디 뷰티 브랜드까지 꿰고 있다. 화장대에는 피부 컨디션에 따라 골라 쓰는...",
+ "published_at": "2026-12-04T19:10:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "other",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "뷰티테크",
+   "뷰티 얼리어답터",
+   "인디 뷰티"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "CES 혁신상 특집 기사로 뷰티 얼리어답터 소비자를 다뤘다.",
+  "key_fact_quote": "[CES 2027 혁신상 수상 특집] 완벽한 피부를 꿈꾸는 뷰티 얼리어답터들",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-04T21:32:00+00:00",
+ "had_body": false
+}

@@ -1,0 +1,46 @@
+{
+ "doc_id": "7e25a6bfbc17a104",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.newsmap.co.kr/news/articleView.html?idxno=6305",
+ "title": "3년 만에 수출 액 7.3배 폭풍 성장…에이피알, 북미·유럽 휩쓸며 K뷰티 ...",
+ "summary": "글로벌 뷰티 기업 에이피알이 메디큐브 화장품과 뷰티 디바이스의 전 세계적인 흥행에 힘입어 7억불 수출의 탑을 거머쥐며 K뷰티 수출 의 핵심 주자로 우뚝 섰다. 에이피알은 서울 강남구 삼성동 코엑스에서 열린...",
+ "published_at": "2026-12-04T11:32:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "메디큐브"
+  ],
+  "companies": [
+   "에이피알"
+  ],
+  "keywords": [
+   "뷰티 디바이스",
+   "K뷰티 수출",
+   "수출의 탑"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "에이피알이 메디큐브 화장품과 뷰티 디바이스 흥행으로 수출의 탑을 받았다.",
+  "key_fact_quote": "글로벌 뷰티 기업 에이피알이 메디큐브 화장품과 뷰티 디바이스의 전 세계적인 흥행에 힘입어 7억불 수출의 탑을 거머쥐며 K뷰티 수출 의 핵심 주자로 우뚝 섰다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-04T21:31:59+00:00",
+ "had_body": false
+}
