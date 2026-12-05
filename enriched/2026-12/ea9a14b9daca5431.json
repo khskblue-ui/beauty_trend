@@ -1,0 +1,44 @@
+{
+ "doc_id": "ea9a14b9daca5431",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453508",
+ "title": "펌텍코리아 K뷰티 수출 고공행진에 웃는다, 이도훈 증설 카드 주효하며...",
+ "summary": "다만 K뷰티 수출 이 가파르게 늘며 화장품 용기 공급 부족 현상까지 나타나자, 이 대표가 적극적으로 추진해 온 증설의 효과를 보고 있는 것으로 보인다. 6일 화장품업계 상황을 종합하면 K뷰티 수출 ...",
+ "published_at": "2026-12-06T06:02:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "펌텍코리아"
+  ],
+  "keywords": [
+   "화장품 용기",
+   "K뷰티 수출",
+   "생산 설비 증설"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "K뷰티 수출 증가로 화장품 용기 공급이 부족해지자 펌텍코리아가 증설 효과를 보고 있다.",
+  "key_fact_quote": "다만 K뷰티 수출 이 가파르게 늘며 화장품 용기 공급 부족 현상까지 나타나자, 이 대표가 적극적으로 추진해 온 증설의 효과를 보고 있는 것으로 보인다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-05T21:28:18+00:00",
+ "had_body": false
+}

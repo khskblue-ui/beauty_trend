@@ -1,0 +1,54 @@
+{
+ "doc_id": "eb375cd10563f0c2",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.etnews.com/20261204000214",
+ "title": "미러로이드, AI 기반 맞춤형 뷰티 상담 확대…50일간 누적 상담 3,828건",
+ "summary": "향후 배터리 충전식 이동형 스마트미러 신제품 '미러바이미'를 출시하고 미용실과 뷰티샵, 유통사를 대상으로 무상 시범 운영과 화장품 브랜드의 매장 실증(PoC)을 확대할 계획이다. 유영상 미러로이드 AI뷰티테크팀...",
+ "published_at": "2026-12-05T09:01:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "other",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "미러로이드"
+  ],
+  "keywords": [
+   "AI 뷰티 상담",
+   "뷰티 테크",
+   "스마트미러"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "미러바이미",
+    "brand": "미러로이드",
+    "launch_date": null,
+    "launch_status": "upcoming",
+    "launch_quote": "향후 배터리 충전식 이동형 스마트미러 신제품 '미러바이미'를 출시하고 미용실과 뷰티샵, 유통사를 대상으로 무상 시범 운영과 화장품 브랜드의 매장 실증(PoC)을 확대할 계획이다.",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "미러로이드가 AI 기반 맞춤형 뷰티 상담을 넓히고 이동형 스마트미러 신제품 출시를 계획하고 있다.",
+  "key_fact_quote": "향후 배터리 충전식 이동형 스마트미러 신제품 '미러바이미'를 출시하고 미용실과 뷰티샵, 유통사를 대상으로 무상 시범 운영과 화장품 브랜드의 매장 실증(PoC)을 확대할 계획이다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-05T21:28:18+00:00",
+ "had_body": false
+}

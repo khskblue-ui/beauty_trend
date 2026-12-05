@@ -1,0 +1,42 @@
+{
+ "doc_id": "7e896b3d22d8c48d",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.mk.co.kr/article/12220224",
+ "title": "女 탈모 걱정…조용히 해결했더니 [K뷰티 숨은 거인]",
+ "summary": "조 대표는 이 빈틈을 화장품 이 채울 수 있다고 봤다. 그는 곧 개발팀에 바르기 편한 제품을 한번 만들어보면... 조 대표는 “올해는 신제품 을 신중하게 냈지만, 내년에는 이것저것 다 시도해볼 생각”이라고 말했다....",
+ "published_at": "2026-12-05T10:01:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "hair",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "여성 탈모",
+   "탈모 케어 화장품",
+   "두피 케어"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "한 업체 대표가 여성 탈모 관리의 빈틈을 화장품으로 채울 수 있다고 보고 제품을 개발했다.",
+  "key_fact_quote": "조 대표는 이 빈틈을 화장품 이 채울 수 있다고 봤다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-05T21:28:18+00:00",
+ "had_body": false
+}

@@ -1,0 +1,63 @@
+{
+ "doc_id": "52b5639f28bccd77",
+ "source": "thebk",
+ "source_name": "뷰티경제",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.thebk.co.kr/news/articleView.html?idxno=313101",
+ "title": "K-Beauty Base Makeup Holds Steady in China as Consumers Prioritize Value and Skin-Enhancing Performance",
+ "summary": "Korean base makeup products on China\\'s Tmall Korea Pavilion showed greater resilience than several skincare categories in November 2026, highlighting the continued importance of complexion-focused beauty products among Chinese consumers.Sales across the category\\'s top 10 brands reached 45,000 units,",
+ "published_at": "2026-12-05T13:00:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "makeup",
+  "event_type": "market_trend",
+  "countries": [
+   "CN",
+   "KR"
+  ],
+  "brands": [
+   "Laneige",
+   "Dermafirm",
+   "Age 20's",
+   "Uniclub",
+   "The Face Shop",
+   "Vidivici"
+  ],
+  "companies": [
+   "Tmall"
+  ],
+  "keywords": [
+   "베이스 메이크업",
+   "가성비",
+   "피부 보정",
+   "중국 이커머스"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "Laneige Primer",
+    "brand": "Laneige",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "중국 티몰 한국관에서 한국 베이스 메이크업이 여러 기초 화장품 품목보다 판매 감소 폭이 작아 상대적으로 견조했다.",
+  "key_fact_quote": "Korean base makeup products on China's Tmall Korea Pavilion showed greater resilience than several skincare categories in November 2026, highlighting the continued importance of complexion-focused beauty products among Chinese consumers.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-05T21:28:18+00:00",
+ "had_body": true
+}
