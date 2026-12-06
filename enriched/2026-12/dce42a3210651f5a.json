@@ -1,0 +1,44 @@
+{
+ "doc_id": "dce42a3210651f5a",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.sedaily.com/article/20123308?ref=naver",
+ "title": "[단독] ‘의류 OEM 강자’ 세아상역, 화장품 시장 뛰어든다",
+ "summary": "세아상역이 화장품 사업에 뛰어드는 배경으로는 K뷰티 의 수출 성장세가 꼽힌다. 한국무역협회에 따르면 올해 1~10월 화장품 수출 액은 약 124억 4670만 달러로 전년 동기 대비 32.4% 증가했다. 이 중에서도 미국 수출 액은 26억...",
+ "published_at": "2026-12-06T17:52:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR",
+   "US"
+  ],
+  "brands": [],
+  "companies": [
+   "세아상역"
+  ],
+  "keywords": [
+   "화장품 신사업 진출",
+   "K뷰티 수출"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "의류 OEM 기업 세아상역이 화장품 사업에 뛰어든다.",
+  "key_fact_quote": "세아상역이 화장품 사업에 뛰어드는 배경으로는 K뷰티 의 수출 성장세가 꼽힌다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-06T21:28:48+00:00",
+ "had_body": false
+}

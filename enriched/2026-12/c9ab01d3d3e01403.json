@@ -1,0 +1,43 @@
+{
+ "doc_id": "c9ab01d3d3e01403",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1338680",
+ "title": "[특징주] 동국제약(086450), 의약품 받치고 화장품 끌고…성장 가속",
+ "summary": "개량신약 '유레스코'는 출시 10개월 만에 동일 성분 시장 점유율 70%를 넘어섰다. 2036년 65세 이상 인구 비중이 30%를 넘어서는 만큼 의약품 수요는 꾸준히 이어질 전망이다. 둘째, 화장품 사업의 고성장이다. 3분기...",
+ "published_at": "2026-12-06T17:40:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "동국제약"
+  ],
+  "keywords": [
+   "화장품 사업 성장",
+   "제약사 화장품 사업"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "동국제약은 의약품 사업을 바탕으로 화장품 사업이 성장을 이끌고 있다.",
+  "key_fact_quote": "[특징주] 동국제약(086450), 의약품 받치고 화장품 끌고…성장 가속",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-06T21:28:48+00:00",
+ "had_body": false
+}

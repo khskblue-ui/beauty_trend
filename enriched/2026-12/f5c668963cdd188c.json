@@ -1,0 +1,43 @@
+{
+ "doc_id": "f5c668963cdd188c",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.inews24.com/view/2034328",
+ "title": "K-뷰티, 특허등록도 세계 1위…중국 제치고 점유율 26.8%",
+ "summary": "화장품 브랜드사와 ODM 기업, 용기 전문업체가 협업하는 산업 생태계를 기반으로 짧은 신제품 출시 주기에 대응하는 과정에서 다양한 용기 기술이 축적됐다는 분석이다. 화장품 의 성분과 제형뿐 아니라 이를 담고...",
+ "published_at": "2026-12-06T14:17:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR",
+   "CN"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "화장품 특허",
+   "화장품 용기 기술",
+   "화장품 ODM"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "케이뷰티가 화장품 특허 등록에서 중국을 제치고 세계 1위에 올랐다.",
+  "key_fact_quote": "K-뷰티, 특허등록도 세계 1위…중국 제치고 점유율 26.8%",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-06T21:28:48+00:00",
+ "had_body": false
+}

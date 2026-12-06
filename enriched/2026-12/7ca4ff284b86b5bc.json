@@ -1,0 +1,42 @@
+{
+ "doc_id": "7ca4ff284b86b5bc",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.fnnews.com/news/202612060915581210",
+ "title": "수출 2위 'K-뷰티'의 힘은 특허...등록 점유율 세계 1위",
+ "summary": "지난해 화장품 수출액 114억 달러를 기록하며 프랑스에 이어 세계 2위 수출국으로 도약한 'K-뷰티' 경쟁력은... 짧은 신제품 출시 주기에 맞춰 혁신적인 패키징을 빠르게 설계해 온 경험이 특허 성과로 이어졌다는...",
+ "published_at": "2026-12-06T12:01:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "화장품 특허",
+   "화장품 패키징",
+   "K-뷰티 수출"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "K-뷰티 경쟁력의 바탕으로 특허 등록 성과가 꼽혔다.",
+  "key_fact_quote": "수출 2위 'K-뷰티'의 힘은 특허...등록 점유율 세계 1위",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-06T21:28:48+00:00",
+ "had_body": false
+}

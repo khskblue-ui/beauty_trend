@@ -1,0 +1,43 @@
+{
+ "doc_id": "c6a8d6853fece493",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.news1.kr/industry/general-industry/6376673",
+ "title": "中, 8년 만에 수입 화장품 검사·검역 개편…K뷰티 반등 기대감",
+ "summary": "소비자 반응에 따라 제품별 공급 물량을 수시로 조정하고 신제품 을 빠르게 선보이는 국내 뷰티 기업들에는 물류 운영의 효율성을 높일 수 있는 변화다. 중국에 처음 수입되는 화장품 에 적용하던 특별관리 요건도...",
+ "published_at": "2026-12-07T06:10:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "regulation",
+  "event_type": "regulation",
+  "countries": [
+   "CN",
+   "KR"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "수입 화장품 검사",
+   "화장품 검역",
+   "K뷰티 수출"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "중국이 수입 화장품 검사와 검역 제도를 개편한다.",
+  "key_fact_quote": "中, 8년 만에 수입 화장품 검사·검역 개편…K뷰티 반등 기대감",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-06T21:28:48+00:00",
+ "had_body": false
+}

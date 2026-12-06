@@ -1,0 +1,59 @@
+{
+ "doc_id": "33f64ac83dea8b63",
+ "source": "thebk",
+ "source_name": "뷰티경제",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.thebk.co.kr/news/articleView.html?idxno=313102",
+ "title": "Skin Barrier Care Fuels Boom in China's K-Beauty Cream Market as Sales Surge 62%",
+ "summary": "The Korean cream category emerged as one of the strongest-performing segments on China\\'s Tmall Korea Pavilion in November 2026, highlighting a significant shift in consumer skincare priorities.Combined sales of the category\\'s top 10 brands reached 28,000 units, up 61.8% from 17,300 units a year earl",
+ "published_at": "2026-12-06T10:35:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "market_trend",
+  "countries": [
+   "CN",
+   "KR"
+  ],
+  "brands": [
+   "Torriden",
+   "Goongbe",
+   "Dermafirm",
+   "Acwell",
+   "Bioheal Boh",
+   "Hesskin",
+   "Dr. Jart+",
+   "AHC Homme",
+   "Cell Fusion C",
+   "AHC",
+   "Dr.G",
+   "Guerisson"
+  ],
+  "companies": [
+   "Tmall"
+  ],
+  "keywords": [
+   "피부 장벽 케어",
+   "기능성 크림",
+   "진정 케어",
+   "안티에이징"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "중국 티몰 한국관에서 피부 장벽 케어 수요에 힘입어 한국 크림 판매가 크게 늘었다.",
+  "key_fact_quote": "The Korean cream category emerged as one of the strongest-performing segments on China's Tmall Korea Pavilion in November 2026, highlighting a significant shift in consumer skincare priorities.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-06T21:28:48+00:00",
+ "had_body": true
+}

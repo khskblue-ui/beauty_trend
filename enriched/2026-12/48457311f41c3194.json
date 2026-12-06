@@ -1,0 +1,42 @@
+{
+ "doc_id": "48457311f41c3194",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.etnews.com/20261204000085",
+ "title": "K-뷰티 화장품 특허도 세계 정상…'만드는 기술' 글로벌 경쟁력 키웠다",
+ "summary": "고체 화장품 을 담는 다양한 용기 기술에서 모두 선두를 차지했다. 업계 분업 구조가 경쟁력의 원동력으로 분석된다. 브랜드사와 ODM 업체, 용기 전문기업이 각자의 영역에서 협력하면서 빠르게 변화하는 신제품 출시...",
+ "published_at": "2026-12-06T12:01:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "화장품 특허",
+   "화장품 용기",
+   "ODM 분업"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "K-뷰티가 화장품 용기 특허에서 세계 정상에 올랐다.",
+  "key_fact_quote": "K-뷰티 화장품 특허도 세계 정상…'만드는 기술' 글로벌 경쟁력 키웠다",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-06T21:28:48+00:00",
+ "had_body": false
+}

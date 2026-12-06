@@ -1,0 +1,41 @@
+{
+ "doc_id": "0dd8f959e12b8cdd",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.hidomin.com/news/articleView.html?idxno=732466",
+ "title": "경북 유통 세정용 화장품 , 중금속·메탄올 모두 기준 적합…경북보건환...",
+ "summary": "또 2023년부터 4년간 진행한 화장품 검사 결과를 2026년 대한 화장품 학회 추계학술대회에서 포스터로 발표하는 등 검사 결과의 학술적 공유에도 나섰다. 연구원 관계자는 \" 신제품 출시와 유통 환경 변화에 맞춰 제품...",
+ "published_at": "2026-12-06T14:16:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "regulation",
+  "event_type": "regulation",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "화장품 안전성 검사",
+   "세정용 화장품"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "경북에 유통되는 세정용 화장품이 중금속과 메탄올 모두 기준에 적합했다.",
+  "key_fact_quote": "경북 유통 세정용 화장품 , 중금속·메탄올 모두 기준 적합…경북보건환...",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-06T21:28:48+00:00",
+ "had_body": false
+}

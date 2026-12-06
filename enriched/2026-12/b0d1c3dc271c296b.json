@@ -1,0 +1,84 @@
+{
+ "doc_id": "b0d1c3dc271c296b",
+ "source": "thebk",
+ "source_name": "뷰티경제",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.thebk.co.kr/news/articleView.html?idxno=313090",
+ "title": "11월 티몰 K-뷰티 클렌징폼 분석⑤: 판매량 9.8% 증가...저자극 클렌징 강세",
+ "summary": "[편집자 주] 뷰티경제는 2019년부터 중국 티몰(Tmall) 한국관의 K-뷰티 8개 주요 품목의 판매 데이터를 추적·분석하고 있다. 이번 기사에서는 2026년 11월 클렌징폼 카테고리 판매 현황을 통해 중국 시장의 변화와 소비 동향을 살펴본다.TOP10 판매량 4만5000개...전년 대비 9.8% 증가중국 티몰 한국관의 K-뷰티 클렌징폼 시장이 성장세를 기록했다.클렌징폼 TOP10 판매량은 2025년 11월 4만1000개에서 2026년 11월 4만5000개로 증가했다. 전년 동월 대비 증가율은 9.8%를 달성했다.기초 스킨케어의",
+ "published_at": "2026-12-06T10:25:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "market_trend",
+  "countries": [
+   "CN",
+   "KR"
+  ],
+  "brands": [
+   "더마펌",
+   "비디비치",
+   "토리든",
+   "VT",
+   "더후",
+   "더페이스샵",
+   "AHC",
+   "라네즈",
+   "조아조타"
+  ],
+  "companies": [
+   "티몰"
+  ],
+  "keywords": [
+   "클렌징폼",
+   "저자극 클렌징",
+   "피부장벽 관리",
+   "중국 이커머스"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "AHC 옴므",
+    "brand": "AHC",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "AHC 하이드라",
+    "brand": "AHC",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "AHC 히아루로닉",
+    "brand": "AHC",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "중국 티몰 한국관에서 K-뷰티 클렌징폼 판매가 늘었고 피부 진정과 저자극 세안을 내세운 브랜드가 상위권을 차지했다.",
+  "key_fact_quote": "특히 더마펌, 토리든, VT 등 피부 진정과 저자극 세안을 강조한 브랜드들이 상위권에 포진하며 소비자 선호를 이끌었다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-06T21:28:48+00:00",
+ "had_body": true
+}
