@@ -1,0 +1,47 @@
+{
+ "doc_id": "9548a6a563d4e67d",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.ibabynews.com/news/articleView.html?idxno=157671",
+ "title": "[뷰티 트렌드] 졸스, 글로벌 유통기업 프라이스스마트 공급 추진…K-뷰...",
+ "summary": "국내외 뷰티·생활건강 기업들이 발표한 신제품 출시, 성분·기술 연구, 캠페인, 사회공헌 활동 등 다양한... 졸스(대표이사 배정현)는 미국 종속법인 뷰티브릿지(Beauty Bridge)를 통해 프라이스스마트에 국내 화장품 및 뷰티...",
+ "published_at": "2026-12-07T14:32:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "business",
+  "countries": [
+   "KR",
+   "US"
+  ],
+  "brands": [],
+  "companies": [
+   "졸스",
+   "뷰티브릿지",
+   "프라이스스마트"
+  ],
+  "keywords": [
+   "K뷰티 수출",
+   "글로벌 유통",
+   "해외 공급"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "졸스가 미국 종속법인을 통해 글로벌 유통기업 프라이스스마트에 화장품 공급을 추진한다.",
+  "key_fact_quote": "졸스(대표이사 배정현)는 미국 종속법인 뷰티브릿지(Beauty Bridge)를 통해 프라이스스마트에 국내 화장품 및 뷰티",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-07T21:31:51+00:00",
+ "had_body": false
+}

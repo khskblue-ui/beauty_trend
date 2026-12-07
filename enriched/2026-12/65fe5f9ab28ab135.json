@@ -1,0 +1,64 @@
+{
+ "doc_id": "65fe5f9ab28ab135",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100722",
+ "title": "아모레몰, ‘2026 Winter 아모레 세일 페스타’ 개최",
+ "summary": "아모레퍼시픽 공식 온라인 쇼핑몰 아모레몰에서 12월 7일부터 22일까지 ‘2026 Winter 아모레 세일 페스타(이하 아세페)’를 개최한다. 이번 아세페는 ‘올겨울, 끝없는 혜택이 쌓인다!’를 콘셉트로 기획했다. 영국 프리미엄 웨더웨어 브랜드 헌터(HUNTER)와 협업한 시즌 한정 컬렉션을 비롯해 아모레몰 단독 상품과 다양한 쇼핑 혜택, 고객 참여형 이벤트를 선보인다.이번 헌터 협업 컬렉션은 ‘WINTER WONDER COLOR’를 테마로 기획됐다. 헌터 특유의 브랜드 감성에 아모레몰만의 컬러와 패딩 소재를 더한 푸퍼 파우치 백,",
+ "published_at": "2026-12-07T09:53:45+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "event",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "헌터",
+   "설화수",
+   "헤라",
+   "아이오페",
+   "바이탈뷰티",
+   "프리메라",
+   "에스트라",
+   "라네즈",
+   "한율",
+   "에이피 뷰티"
+  ],
+  "companies": [
+   "아모레퍼시픽"
+  ],
+  "keywords": [
+   "온라인 쇼핑 행사",
+   "브랜드 협업",
+   "한정 기획 세트",
+   "주 7일 배송"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "아모레몰이 헌터 협업 컬렉션과 단독 상품을 앞세운 겨울 세일 행사를 연다.",
+  "key_fact_quote": "아모레퍼시픽 공식 온라인 쇼핑몰 아모레몰에서 12월 7일부터 22일까지 ‘2026 Winter 아모레 세일 페스타(이하 아세페)’를 개최한다.",
+  "events": [
+   {
+    "name": "2026 Winter 아모레 세일 페스타",
+    "start_date": "2026-12-07",
+    "end_date": "2026-12-22",
+    "place": "아모레몰",
+    "quote": "아모레퍼시픽 공식 온라인 쇼핑몰 아모레몰에서 12월 7일부터 22일까지 ‘2026 Winter 아모레 세일 페스타(이하 아세페)’를 개최한다."
+   }
+  ],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-07T21:31:51+00:00",
+ "had_body": true
+}

@@ -1,0 +1,49 @@
+{
+ "doc_id": "856f3cb86a05261f",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.the-stock.kr/news/articleView.html?idxno=34016",
+ "title": "씨티케이, 뷰티 브랜드 '몽클로스' 미국 타겟 611개 점포 공급…북미 리...",
+ "summary": "회사는 연말 성수기 수요에 이어 내년 3월 후속 신제품 추가 입점을 추진해 매장 내 취급 품목을 늘릴 예정이다. 씨티케이는 기존 화장품 기획·개발·생산(ODM) 기반과 미국 현지 풀필먼트 물류 거점에 씨티케이커넥트의...",
+ "published_at": "2026-12-07T13:44:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "business",
+  "countries": [
+   "KR",
+   "US"
+  ],
+  "brands": [
+   "몽클로스"
+  ],
+  "companies": [
+   "씨티케이",
+   "타겟",
+   "씨티케이커넥트"
+  ],
+  "keywords": [
+   "미국 오프라인 유통",
+   "북미 진출",
+   "화장품 ODM"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "씨티케이가 뷰티 브랜드 몽클로스를 미국 타겟 매장에 공급한다.",
+  "key_fact_quote": "회사는 연말 성수기 수요에 이어 내년 3월 후속 신제품 추가 입점을 추진해 매장 내 취급 품목을 늘릴 예정이다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-07T21:31:51+00:00",
+ "had_body": false
+}

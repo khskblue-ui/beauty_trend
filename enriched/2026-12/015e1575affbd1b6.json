@@ -1,0 +1,53 @@
+{
+ "doc_id": "015e1575affbd1b6",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.k-health.com/news/articleView.html?idxno=102667",
+ "title": "수출 1조 달러 시대, K - 뷰티 ·제약바이오·의료기기 힘 보탰다",
+ "summary": "우리나라가 수출 1조달러 시대를 맞았다. 특히 화장품과 의료기기, 제약·바이오 관련 기업의 수출 견인이 큰 성과를 거둔 것으로 나타났다. 산업통상부와 한국무역협회는 지난 4일 서울 코엑스에서 '제63회 무역의 날...",
+ "published_at": "2026-12-07T09:30:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "산업통상부",
+   "한국무역협회"
+  ],
+  "keywords": [
+   "K뷰티 수출",
+   "무역의 날",
+   "수출 성장"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "수출 실적에서 화장품과 의료기기, 제약바이오 기업이 큰 기여를 했다.",
+  "key_fact_quote": "특히 화장품과 의료기기, 제약·바이오 관련 기업의 수출 견인이 큰 성과를 거둔 것으로 나타났다.",
+  "events": [
+   {
+    "name": "제63회 무역의 날",
+    "start_date": "2026-12-04",
+    "end_date": null,
+    "place": "서울 코엑스",
+    "quote": "산업통상부와 한국무역협회는 지난 4일 서울 코엑스에서 '제63회 무역의 날"
+   }
+  ],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-07T21:31:51+00:00",
+ "had_body": false
+}

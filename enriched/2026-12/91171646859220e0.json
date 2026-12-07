@@ -1,0 +1,66 @@
+{
+ "doc_id": "91171646859220e0",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453828",
+ "title": "신세계몰 연말 선물 기획전 진행, 패션·뷰티 제품 최대 70% 할인",
+ "summary": "먼저 연말 인기 상품인 입생로랑 홀리데이 립 세트와 딥티크 한정판 향수 오르페옹 등을 준비했다. 가격대별... 인기 브랜드 상품을 엄선했다\"며 \"선물하기 서비스를 이용하면 상대방의 연락처만으로 신뢰도 높은 백화점...",
+ "published_at": "2026-12-07T10:56:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "향수 브랜드",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "other",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "입생로랑",
+   "딥티크"
+  ],
+  "companies": [
+   "신세계몰"
+  ],
+  "keywords": [
+   "연말 선물",
+   "홀리데이 세트",
+   "한정판 향수"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "입생로랑 홀리데이 립 세트",
+    "brand": "입생로랑",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "오르페옹",
+    "brand": "딥티크",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "신세계몰이 연말 선물 기획전에서 패션·뷰티 제품을 할인 판매한다.",
+  "key_fact_quote": "먼저 연말 인기 상품인 입생로랑 홀리데이 립 세트와 딥티크 한정판 향수 오르페옹 등을 준비했다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-07T21:31:51+00:00",
+ "had_body": false
+}

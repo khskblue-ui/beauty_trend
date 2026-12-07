@@ -1,0 +1,57 @@
+{
+ "doc_id": "58813f6417995679",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://health.chosun.com/site/data/html_dir/2026/12/07/2026120701712.html",
+ "title": "[ 뷰티 업계 이모저모] 원텍, 북미 시장 성장·B2C 사업 확대로 글로벌 시...",
+ "summary": "최근에는 ‘올리지오 브이핏’ 라인을 선보였으며, 홈 디바이스 출시 도 준비 중이다. 이를 통해 수출... 특히 페이셜 폼 워시는 화해 뷰티 어워드와 클래식 더마 어워드, 베스트 신제품 어워드에서 모두 1위를...",
+ "published_at": "2026-12-07T13:18:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "뷰티 신제품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "business",
+  "countries": [
+   "KR",
+   "US",
+   "CA"
+  ],
+  "brands": [],
+  "companies": [
+   "원텍",
+   "화해"
+  ],
+  "keywords": [
+   "뷰티 디바이스",
+   "홈 디바이스",
+   "북미 시장"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "올리지오 브이핏",
+    "brand": null,
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "최근에는 ‘올리지오 브이핏’ 라인을 선보였으며, 홈 디바이스 출시 도 준비 중이다.",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "원텍이 북미 시장 성장과 소비자 대상 사업 확대로 글로벌 시장을 넓히고 있다.",
+  "key_fact_quote": "최근에는 ‘올리지오 브이핏’ 라인을 선보였으며, 홈 디바이스 출시 도 준비 중이다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-07T21:31:51+00:00",
+ "had_body": false
+}

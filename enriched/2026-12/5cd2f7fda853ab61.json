@@ -1,0 +1,58 @@
+{
+ "doc_id": "5cd2f7fda853ab61",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100723",
+ "title": "사이노슈어 루트로닉 ‘세르프’, 글로벌 누적 판매 4,000대 돌파",
+ "summary": "미국에 본사를 둔 글로벌 메디컬 에스테틱 기업 사이노슈어 루트로닉(Cynosure Lutronic)은 자사 듀얼 모노폴라 고주파(RF) 의료기기 ‘세르프(XERF)’가 글로벌 누적 판매 4,000대를 돌파했다고 밝혔다. 지난 9월 3,000대 달성 후 불과 3개월 만의 성과다.세르프는 사이노슈어 루트로닉 통합 출범 후 첫 제품으로, 2024년 5월 국내에 출시됐다. 지난해 11월 누적 판매 1,000대를 달성했으며, 올해 5월 2,000대, 9월 3,000대 기록을 세웠다. 이후 3개월 사이에 1,000대를 추가 판매했다. 1,00",
+ "published_at": "2026-12-07T09:55:22+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "other",
+  "event_type": "business",
+  "countries": [
+   "US",
+   "KR",
+   "ES"
+  ],
+  "brands": [
+   "세르프"
+  ],
+  "companies": [
+   "사이노슈어 루트로닉"
+  ],
+  "keywords": [
+   "고주파 의료기기",
+   "메디컬 에스테틱",
+   "에너지 기반 디바이스"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "세르프",
+    "brand": "사이노슈어 루트로닉",
+    "launch_date": "2024-05",
+    "launch_status": "unknown",
+    "launch_quote": "세르프는 사이노슈어 루트로닉 통합 출범 후 첫 제품으로, 2024년 5월 국내에 출시됐다.",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "사이노슈어 루트로닉의 고주파 의료기기 세르프가 글로벌 누적 판매 기록을 새로 썼다.",
+  "key_fact_quote": "미국에 본사를 둔 글로벌 메디컬 에스테틱 기업 사이노슈어 루트로닉(Cynosure Lutronic)은 자사 듀얼 모노폴라 고주파(RF) 의료기기 ‘세르프(XERF)’가 글로벌 누적 판매 4,000대를 돌파했다고 밝혔다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-07T21:31:51+00:00",
+ "had_body": true
+}

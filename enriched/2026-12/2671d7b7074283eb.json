@@ -1,0 +1,59 @@
+{
+ "doc_id": "2671d7b7074283eb",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.newsprime.co.kr/news/article.html?no=757945",
+ "title": "에이피알, 美 블랙프라이데이 얼타뷰티·아마존 '상위권 선점'…\"사업 포...",
+ "summary": "중심의 화장품 전문 브랜드로 육성할 계획\"이라고 덧붙였다. 아울러 \"동사는 고강도 집속 초음파(HIFU) 의료기기 메디큐브 맥스트리의 국내 공식 출시 를 통해 피부미용 의료기기 시장에 진입했다\"며 \" 출시 초기 약 40개...",
+ "published_at": "2026-12-07T07:40:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "business",
+  "countries": [
+   "KR",
+   "US"
+  ],
+  "brands": [
+   "메디큐브"
+  ],
+  "companies": [
+   "에이피알",
+   "얼타뷰티",
+   "아마존"
+  ],
+  "keywords": [
+   "뷰티 디바이스",
+   "피부미용 의료기기",
+   "블랙프라이데이"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "메디큐브 맥스트리",
+    "brand": "메디큐브",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "동사는 고강도 집속 초음파(HIFU) 의료기기 메디큐브 맥스트리의 국내 공식 출시 를 통해 피부미용 의료기기 시장에 진입했다",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "에이피알이 미국 블랙프라이데이에 얼타뷰티와 아마존에서 상위권을 차지했다.",
+  "key_fact_quote": "에이피알, 美 블랙프라이데이 얼타뷰티·아마존 '상위권 선점'…\"사업 포...",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-07T21:31:51+00:00",
+ "had_body": false
+}

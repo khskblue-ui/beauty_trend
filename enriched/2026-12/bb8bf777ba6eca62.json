@@ -1,0 +1,63 @@
+{
+ "doc_id": "bb8bf777ba6eca62",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://theviewers.co.kr/View.aspx?No=4346943",
+ "title": "[Biz뷰] 화장품 다음은 옷…다이소, 패션시장까지 넘보는 이유",
+ "summary": "뷰어스 내미림 기­자 mirim705@viewers.co.kr 화장품 가격의 문턱을 낮춘 아성다이소(이하 다이소)가 이번에는... 2023년에는 냉감 의류 '이지쿨'과 발열 의류 '이지웜'을 출시 하며 계절별 의류 수요를 공략했다. 최근에는 집...",
+ "published_at": "2026-12-07T15:56:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "아성다이소"
+  ],
+  "keywords": [
+   "저가 화장품",
+   "유통 다각화",
+   "생활용품 매장"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "이지쿨",
+    "brand": "아성다이소",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "이지웜",
+    "brand": "아성다이소",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "화장품 가격 문턱을 낮춘 다이소가 의류 시장으로 사업을 넓히고 있다.",
+  "key_fact_quote": "화장품 가격의 문턱을 낮춘 아성다이소(이하 다이소)가 이번에는",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-07T21:31:51+00:00",
+ "had_body": false
+}

@@ -1,0 +1,71 @@
+{
+ "doc_id": "4701191ba4dfd178",
+ "source": "cosmeticsbusiness",
+ "source_name": "Cosmetics Business",
+ "group": "global_trade",
+ "lang": "en",
+ "url": "https://www.cosmeticsbusiness.com/firn-chooses-stick-reuse-by-cosmogen-asquan",
+ "title": "FIRN chooses Stick ReUse by COSMOGEN & ASQUAN for its Invisible Sun Stick with STM30: a premium, watertight, refillable stick",
+ "summary": "FIRN, a French skincare brand founded on STM30 biotechnology, has selected the Stick ReUse developed by COSMOGEN & ASQUAN GROUP for its Invisible Sun Stick with STM30 (SPF50+), saving 56% of plastic with every refill",
+ "published_at": "2026-12-07T18:34:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "headline",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "business",
+  "countries": [
+   "FR"
+  ],
+  "brands": [
+   "FIRN"
+  ],
+  "companies": [
+   "COSMOGEN",
+   "ASQUAN GROUP"
+  ],
+  "keywords": [
+   "리필 패키지",
+   "플라스틱 저감",
+   "선스틱"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "Invisible Sun Stick with STM30",
+    "brand": "FIRN",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "Stick ReUse",
+    "brand": null,
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "FIRN이 선스틱에 COSMOGEN과 ASQUAN의 리필 스틱 용기를 채택했다.",
+  "key_fact_quote": "FIRN, a French skincare brand founded on STM30 biotechnology, has selected the Stick ReUse developed by COSMOGEN & ASQUAN GROUP for its Invisible Sun Stick with STM30 (SPF50+)",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "STM30",
+    "quote": "FIRN, a French skincare brand founded on STM30 biotechnology, has selected the Stick ReUse developed by COSMOGEN & ASQUAN GROUP for its Invisible Sun Stick with STM30 (SPF50+)"
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-07T21:31:51+00:00",
+ "had_body": false
+}

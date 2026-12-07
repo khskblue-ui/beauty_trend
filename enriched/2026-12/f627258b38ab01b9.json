@@ -1,0 +1,56 @@
+{
+ "doc_id": "f627258b38ab01b9",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100725",
+ "title": "파마리서치, 리쥬란 정품인증 전용 앱 ‘MY REJURAN’ 출시",
+ "summary": "재생의학 전문기업 파마리서치(대표이사 손지훈)는 소비자의 정품 확인 편의성을 높이고 체계적인 고객관계관리(CRM) 환경을 구축하기 위해 리쥬란 정품인증 전용 애플리케이션 ‘MY REJURAN(마이 리쥬란)’을 출시했다고 7일 밝혔다.‘MY REJURAN’은 국내외 소비자가 리쥬란의 정품 여부를 보다 쉽게 확인할 수 있도록 기획됐다. 한 번의 로그인으로 여러 제품을 연속으로 인증할 수 있어 소비자의 참여를 활성화하고, 이를 통해 안전한 시술 문화 조성에 기여한다는 취지다. 또한 인증 이력과 혜택을 한곳에 모아 관리할 수 있어, 인증",
+ "published_at": "2026-12-07T09:59:37+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "other",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "리쥬란"
+  ],
+  "companies": [
+   "파마리서치"
+  ],
+  "keywords": [
+   "정품인증",
+   "고객관계관리",
+   "리워드 앱"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "MY REJURAN",
+    "brand": "리쥬란",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "재생의학 전문기업 파마리서치(대표이사 손지훈)는 소비자의 정품 확인 편의성을 높이고 체계적인 고객관계관리(CRM) 환경을 구축하기 위해 리쥬란 정품인증 전용 애플리케이션 ‘MY REJURAN(마이 리쥬란)’을 출시했다고 7일 밝혔다.",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "파마리서치가 리쥬란 정품인증 전용 앱을 출시했다.",
+  "key_fact_quote": "재생의학 전문기업 파마리서치(대표이사 손지훈)는 소비자의 정품 확인 편의성을 높이고 체계적인 고객관계관리(CRM) 환경을 구축하기 위해 리쥬란 정품인증 전용 애플리케이션 ‘MY REJURAN(마이 리쥬란)’을 출시했다고 7일 밝혔다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-07T21:31:51+00:00",
+ "had_body": true
+}

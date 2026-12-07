@@ -1,0 +1,47 @@
+{
+ "doc_id": "055662d5deefa08f",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.ddaily.co.kr/page/view/2026120715275690346",
+ "title": "“뉴욕서 통했다고 파리서도 통하는 건 아냐”…K뷰티 글로벌 성공 조건...",
+ "summary": "원 대표와 일본 기업이 합작해 선보인 화장품 브랜드 ‘원정요’는 일본 시장에 먼저 진출했다. 트와이스 멤버 모모를 모델로 내세웠으며 출시 2년 만에 단일 브랜드 누적 매출 1000억원을 돌파했다. 애교살 메이크업 제품...",
+ "published_at": "2026-12-07T15:53:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "makeup",
+  "event_type": "market_trend",
+  "countries": [
+   "KR",
+   "JP",
+   "US",
+   "FR"
+  ],
+  "brands": [
+   "원정요"
+  ],
+  "companies": [],
+  "keywords": [
+   "K뷰티 글로벌 진출",
+   "현지화 전략",
+   "애교살 메이크업"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "원 대표와 일본 기업이 합작한 화장품 브랜드 원정요가 일본 시장에 먼저 진출했다.",
+  "key_fact_quote": "원 대표와 일본 기업이 합작해 선보인 화장품 브랜드 ‘원정요’는 일본 시장에 먼저 진출했다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-07T21:31:51+00:00",
+ "had_body": false
+}

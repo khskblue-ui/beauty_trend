@@ -1,0 +1,62 @@
+{
+ "doc_id": "e66d259055af85c3",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251176",
+ "title": "태영코스메틱 '보토시카', 신제품 9일 NS홈쇼핑 론칭",
+ "summary": "안티에이징 전문 화장품 기업 ㈜태영코스메틱(대표 황창주)이 콜라겐 100% 동결건조 실과 고농축 앰플을 결합한 보토시카(BOTOCICA)의 신제품 '실 리프팅 듀얼 액티베이션 앰플'을 오는 12월 9일 수요일 오후 10시 50분...",
+ "published_at": "2026-12-07T15:22:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "보토시카"
+  ],
+  "companies": [
+   "태영코스메틱",
+   "NS홈쇼핑"
+  ],
+  "keywords": [
+   "안티에이징",
+   "홈쇼핑 론칭",
+   "콜라겐 실 앰플"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "실 리프팅 듀얼 액티베이션 앰플",
+    "brand": "보토시카",
+    "launch_date": "2026-12-09",
+    "launch_status": "upcoming",
+    "launch_quote": "안티에이징 전문 화장품 기업 ㈜태영코스메틱(대표 황창주)이 콜라겐 100% 동결건조 실과 고농축 앰플을 결합한 보토시카(BOTOCICA)의 신제품 '실 리프팅 듀얼 액티베이션 앰플'을 오는 12월 9일 수요일 오후 10시 50분...",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "태영코스메틱이 보토시카 신제품 앰플을 NS홈쇼핑에서 처음 선보인다.",
+  "key_fact_quote": "안티에이징 전문 화장품 기업 ㈜태영코스메틱(대표 황창주)이 콜라겐 100% 동결건조 실과 고농축 앰플을 결합한 보토시카(BOTOCICA)의 신제품 '실 리프팅 듀얼 액티베이션 앰플'을 오는 12월 9일 수요일 오후 10시 50분...",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "콜라겐",
+    "quote": "안티에이징 전문 화장품 기업 ㈜태영코스메틱(대표 황창주)이 콜라겐 100% 동결건조 실과 고농축 앰플을 결합한 보토시카(BOTOCICA)의 신제품 '실 리프팅 듀얼 액티베이션 앰플'을 오는 12월 9일 수요일 오후 10시 50분..."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-07T21:31:51+00:00",
+ "had_body": false
+}

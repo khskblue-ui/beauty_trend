@@ -1,0 +1,63 @@
+{
+ "doc_id": "505488b1a7b332a6",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.ktnews.com/news/articleView.html?idxno=150724",
+ "title": "몽블랑 퍼퓸, 사막의 낮과 밤을 하나의 향으로",
+ "summary": "럭셔리 라이프스타일 브랜드 몽블랑(MONTBLANC)이 신제품 '익스플로러 인피니트' 출시를 기념해 알파... 우디 아로마틱 계열의 향수 로 레몬 에센셜 오일의 시트러스 향으로 시작해 익스플로러 컬렉션을 위해 독점 개발한...",
+ "published_at": "2026-12-07T13:44:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "향수 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "fragrance",
+  "event_type": "product_launch",
+  "countries": [],
+  "brands": [
+   "몽블랑"
+  ],
+  "companies": [
+   "몽블랑"
+  ],
+  "keywords": [
+   "럭셔리 향수",
+   "우디 아로마틱 향수",
+   "시트러스 향"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "익스플로러 인피니트",
+    "brand": "몽블랑",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "럭셔리 라이프스타일 브랜드 몽블랑(MONTBLANC)이 신제품 '익스플로러 인피니트' 출시를 기념해 알파...",
+    "notes": [
+     "우디 아로마틱",
+     "시트러스",
+     "레몬 에센셜 오일"
+    ],
+    "notes_quote": "우디 아로마틱 계열의 향수 로 레몬 에센셜 오일의 시트러스 향으로 시작해 익스플로러 컬렉션을 위해 독점 개발한..."
+   }
+  ],
+  "key_fact": "몽블랑이 우디 아로마틱 계열의 신규 향수 익스플로러 인피니트를 출시했다.",
+  "key_fact_quote": "럭셔리 라이프스타일 브랜드 몽블랑(MONTBLANC)이 신제품 '익스플로러 인피니트' 출시를 기념해 알파...",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "레몬 에센셜 오일",
+    "quote": "우디 아로마틱 계열의 향수 로 레몬 에센셜 오일의 시트러스 향으로 시작해 익스플로러 컬렉션을 위해 독점 개발한..."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-07T21:31:51+00:00",
+ "had_body": false
+}

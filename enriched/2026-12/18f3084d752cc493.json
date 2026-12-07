@@ -1,0 +1,54 @@
+{
+ "doc_id": "18f3084d752cc493",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.sentv.co.kr/article/view/sentv202612040208",
+ "title": "자빈드서울, ‘인씨’ 협업 ‘윙크 쿠션 쉐이드 프라이머’ 신규 컬러 ...",
+ "summary": "화장품 브랜드 자빈드서울(JAVIN DE SEOUL)은 뷰티 크리에이터 ‘인씨(INSSI)’와 공동 개발한 ‘윙크 쿠션... 자빈드서울은 지난 6일까지 네이버 브랜드스토어에서 인씨 협업 마켓을 열어 정식 출시에 앞서 신제품 을...",
+ "published_at": "2026-12-07T09:02:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "makeup",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "자빈드서울"
+  ],
+  "companies": [],
+  "keywords": [
+   "크리에이터 협업",
+   "쿠션 프라이머",
+   "신규 컬러"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "윙크 쿠션 쉐이드 프라이머",
+    "brand": "자빈드서울",
+    "launch_date": null,
+    "launch_status": "upcoming",
+    "launch_quote": "자빈드서울은 지난 6일까지 네이버 브랜드스토어에서 인씨 협업 마켓을 열어 정식 출시에 앞서 신제품 을",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "자빈드서울이 뷰티 크리에이터와 함께 개발한 프라이머의 신규 컬러를 선보인다.",
+  "key_fact_quote": "화장품 브랜드 자빈드서울(JAVIN DE SEOUL)은 뷰티 크리에이터 ‘인씨(INSSI)’와 공동 개발한",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-07T21:31:51+00:00",
+ "had_body": false
+}

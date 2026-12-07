@@ -1,0 +1,116 @@
+{
+ "doc_id": "abe6f8b932c5ef4d",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100731",
+ "title": "달바, 해외 이커머스 ‘1위’ 이어 ‘1억불 수출의 탑’ 수상",
+ "summary": "프리미엄 비건 뷰티 브랜드 ‘달바(d'Alba)’를 운영하는 달바글로벌(대표이사 반성연)이 금년 하반기에 일본, 아세안, 유럽, 북미 등 주요 권역의 대표 이커머스 플랫폼에서 잇따라 1위에 오르고 현지 어워드를 수상하며 글로벌 시장 내 존재감을 넓히고 있다고 7일 밝혔다. 대표 제품 '퍼스트 스프레이 세럼'을 필두로 멀티밤, 톤업 선크림 등 주력 제품이 국가별 카테고리 상위권에 고르게 이름을 올리며, 특정 국가나 채널에 치우치지 않은 글로벌 성장 구조를 갖춰가고 있다는 설명이다. 아울러 달바글로벌은 2026년",
+ "published_at": "2026-12-07T12:31:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "business",
+  "countries": [
+   "KR",
+   "JP",
+   "VN",
+   "PH",
+   "MY",
+   "SG",
+   "DE",
+   "ES",
+   "FR",
+   "GB",
+   "IT",
+   "CA",
+   "AU",
+   "IN",
+   "CN"
+  ],
+  "brands": [
+   "달바"
+  ],
+  "companies": [
+   "달바글로벌"
+  ],
+  "keywords": [
+   "비건 뷰티",
+   "미스트 세럼",
+   "글로벌 이커머스",
+   "톤업 선크림"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "퍼스트 스프레이 세럼",
+    "brand": "달바",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "멀티밤",
+    "brand": "달바",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "톤업 선크림",
+    "brand": "달바",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "핑크 톤업 선크림",
+    "brand": "달바",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "아이패치",
+    "brand": "달바",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "보르피린 그라인딩 크림",
+    "brand": "달바",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "달바가 해외 이커머스 플랫폼에서 잇따라 1위에 오르고 수출의 탑을 받았다.",
+  "key_fact_quote": "아울러 달바글로벌은 2026년 무역의 날을 맞아 '1억불 수출의 탑'을 수상하며 해외 성과를 공식적으로 인정받았다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-07T21:31:51+00:00",
+ "had_body": true
+}

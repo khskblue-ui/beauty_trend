@@ -1,0 +1,43 @@
+{
+ "doc_id": "91b8ce9413d42f56",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/07/2026120750033.html",
+ "title": "이경수 코스맥스 회장, 금탑산업훈장 수훈 … K뷰티 세계화 이끌었다",
+ "summary": "뉴데일리 김보라 기자 = 국내 화장품 제조자개발생산(ODM) 산업을 개척한 이경수 코스맥스그룹 회장이 K뷰티 의 글로벌 경쟁력 강화와 수출 확대에 기여한 공로로 금탑산업훈장을 받았다. 코스맥스도 국내 화장품...",
+ "published_at": "2026-12-07T08:56:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "코스맥스"
+  ],
+  "keywords": [
+   "화장품 ODM",
+   "K뷰티 수출"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "이경수 코스맥스그룹 회장이 K뷰티 수출 확대에 기여한 공로로 금탑산업훈장을 받았다.",
+  "key_fact_quote": "뉴데일리 김보라 기자 = 국내 화장품 제조자개발생산(ODM) 산업을 개척한 이경수 코스맥스그룹 회장이 K뷰티 의 글로벌 경쟁력 강화와 수출 확대에 기여한 공로로 금탑산업훈장을 받았다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-07T21:31:51+00:00",
+ "had_body": false
+}

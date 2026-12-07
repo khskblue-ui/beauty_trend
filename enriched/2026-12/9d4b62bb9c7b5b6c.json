@@ -1,0 +1,49 @@
+{
+ "doc_id": "9d4b62bb9c7b5b6c",
+ "source": "cosmorning",
+ "source_name": "코스모닝",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.cosmorning.com/news/article.html?no=54127",
+ "title": "씨티케이, ‘몽클로스’ 美 타겟 유통 시작",
+ "summary": "씨티케이가 K-뷰티 브랜드 몽클로스를 미국 타겟에 선보였다. 이 회사는 6월 신설한 유통사업부 씨티케이커넥트(CTKonnect)를 통해 몽클로스(MONCLOS) 18개 품목을 ‘타겟 뷰티 스튜디오(Target Beauty Studio)’에 입점시켰다고 밝혔다. 제품은 헤어부터 보디, 립케어, 홈프래그런…",
+ "published_at": "2026-12-07T08:21:03+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "business",
+  "countries": [
+   "KR",
+   "US"
+  ],
+  "brands": [
+   "몽클로스"
+  ],
+  "companies": [
+   "씨티케이",
+   "씨티케이커넥트",
+   "타겟"
+  ],
+  "keywords": [
+   "미국 유통",
+   "리테일 입점",
+   "홈프래그런스"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "씨티케이가 유통사업부를 통해 몽클로스를 미국 타겟 매장에 입점시켰다.",
+  "key_fact_quote": "씨티케이가 K-뷰티 브랜드 몽클로스를 미국 타겟에 선보였다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-07T21:31:51+00:00",
+ "had_body": true
+}

@@ -1,0 +1,70 @@
+{
+ "doc_id": "4688154197f4c3d2",
+ "source": "cosinkorea",
+ "source_name": "코스인코리아",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "http://www.cosinkorea.com/news/article.html?no=58888",
+ "title": "대한화장품산업연구원, 제8차 규제 세미나서 中·日 등 4개국 화장품 수출 실무 점검",
+ "summary": "[코스인코리아닷컴 길태윤 기자] 대한화장품산업연구원은 지난 3일 오후 1시 서울 강남구 스페이스쉐어 강남센터 비너스홀에서 ‘2026 글로벌 화장품 규제 동향 세미나’ 제8차 아시아 권역 행사를 열었다. 이날 세미나는 바뀐 인허가 절차와 기업이 계속 챙겨야 할 의무를 짚었다. 중국은 원료 안전정보…",
+ "published_at": "2026-12-07T18:05:07+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "regulation",
+  "event_type": "regulation",
+  "countries": [
+   "KR",
+   "CN",
+   "JP",
+   "ID",
+   "AE"
+  ],
+  "brands": [],
+  "companies": [
+   "대한화장품산업연구원",
+   "윈게이트코리아"
+  ],
+  "keywords": [
+   "화장품 수출 규제",
+   "할랄 인증",
+   "제품정보파일",
+   "안전성 평가"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "대한화장품산업연구원이 규제 세미나에서 중국, 일본, 인도네시아, 아랍에미리트의 화장품 수출 실무를 점검했다.",
+  "key_fact_quote": "이날 세미나는 바뀐 인허가 절차와 기업이 계속 챙겨야 할 의무를 짚었다.",
+  "events": [
+   {
+    "name": "2026 글로벌 화장품 규제 동향 세미나",
+    "start_date": "2026-12-03",
+    "end_date": null,
+    "place": "서울 강남구 스페이스쉐어 강남센터 비너스홀",
+    "quote": "[코스인코리아닷컴 길태윤 기자] 대한화장품산업연구원은 지난 3일 오후 1시 서울 강남구 스페이스쉐어 강남센터 비너스홀에서 ‘2026 글로벌 화장품 규제 동향 세미나’ 제8차 아시아 권역 행사를 열었다."
+   },
+   {
+    "name": "제9차 유럽·아메리카 권역 행사",
+    "start_date": "2026-12-10",
+    "end_date": null,
+    "place": "서울 강남구 스페이스쉐어 강남센터 비너스홀",
+    "quote": "대한화장품산업연구원은 오는 10일 오후 1시부터 5시 10분까지 같은 장소에서 이달 두 번째 세미나인 제9차 유럽·아메리카 권역 행사를 연다."
+   }
+  ],
+  "ingredients": [
+   {
+    "name": "글리세린",
+    "quote": "글리세린의 경우 BPOM 기준에서는 사용 적합성과 품질을 검토하지만 할랄 심사에서는 식물성·동물성 등 원료의 유래와 제조공정, 비할랄 물질과의 혼입 가능성까지 살핀다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-07T21:31:51+00:00",
+ "had_body": true
+}

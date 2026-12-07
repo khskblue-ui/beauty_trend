@@ -1,0 +1,60 @@
+{
+ "doc_id": "ea8b22354fc460d9",
+ "source": "premiumbeautynews",
+ "source_name": "Premium Beauty News",
+ "group": "global_trade",
+ "lang": "en",
+ "url": "https://www.premiumbeautynews.com/en/basf-secures-fairwild,28651",
+ "title": "BASF secures FairWild certification for shea butter emollient",
+ "summary": "BASF has obtained FairWild certification for Cegesoft SB 45 TR, a naturally derived shea butter emollient for personal care applications. The certification strengthens the company's portfolio of responsibly sourced ingredients. Following an independent third-party audit, the certification confirms that the ingredient meets the FairWild standard, which is specifically designed for wild-collected plant resources. The standard's seven principles address environmental stewardship, social... - Industry buzz",
+ "published_at": "2026-12-08T03:38:42+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "ingredient",
+  "event_type": "ingredient",
+  "countries": [],
+  "brands": [],
+  "companies": [
+   "BASF"
+  ],
+  "keywords": [
+   "지속가능 원료",
+   "공정 채집 인증",
+   "시어버터 유연제",
+   "추적 가능한 원료 조달"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "바스프가 시어버터 유래 유연제 원료에 페어와일드 인증을 받았다.",
+  "key_fact_quote": "BASF has obtained FairWild certification for Cegesoft SB 45 TR, a naturally derived shea butter emollient for personal care applications.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "Cegesoft SB 45 TR",
+    "quote": "BASF has obtained FairWild certification for Cegesoft SB 45 TR, a naturally derived shea butter emollient for personal care applications."
+   },
+   {
+    "name": "shea butter",
+    "quote": "BASF has obtained FairWild certification for Cegesoft SB 45 TR, a naturally derived shea butter emollient for personal care applications."
+   },
+   {
+    "name": "Oximony",
+    "quote": "Cegesoft SB 45 TR is the second BASF Personal Care ingredient to receive FairWild certification, following Oximony , an extract of FairWild-certified Lysimachia christinae designed to support skin longevity ."
+   },
+   {
+    "name": "Lysimachia christinae",
+    "quote": "Cegesoft SB 45 TR is the second BASF Personal Care ingredient to receive FairWild certification, following Oximony , an extract of FairWild-certified Lysimachia christinae designed to support skin longevity ."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-07T21:31:51+00:00",
+ "had_body": true
+}

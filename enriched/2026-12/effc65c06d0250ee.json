@@ -1,0 +1,45 @@
+{
+ "doc_id": "effc65c06d0250ee",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.newspim.com/news/view/20261207000910",
+ "title": "\"피엔케이피부임상, K뷰티 타고 실적 도약…저평가 매력 부각\" - 다올",
+ "summary": "독립 화장품 브랜드(인디브랜드)의 연중 신제품 출시와 제품 리뉴얼 주기 단축으로 수주가 분산된 영향이다. 3분기 말 수주잔고는 86억원으로 전년 동기 대비 59% 증가하며 역대 최대치를 경신했다. 건강기능식품 시험의...",
+ "published_at": "2026-12-07T15:27:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "피엔케이피부임상",
+   "다올"
+  ],
+  "keywords": [
+   "피부 임상",
+   "인디 브랜드",
+   "K뷰티 수혜"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "피엔케이피부임상의 수주잔고가 역대 최대치를 경신했다.",
+  "key_fact_quote": "3분기 말 수주잔고는 86억원으로 전년 동기 대비 59% 증가하며 역대 최대치를 경신했다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-07T21:31:51+00:00",
+ "had_body": false
+}

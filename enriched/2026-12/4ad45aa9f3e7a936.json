@@ -1,0 +1,47 @@
+{
+ "doc_id": "4ad45aa9f3e7a936",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002764",
+ "title": "K푸드· K뷰티 열풍에도…CJ제일제당·LG생건 등 전통 소비재주 '만년 저...",
+ "summary": "글로벌 K푸드· K뷰티 열풍 속에서도 CJ제일제당·동원산업·LG생활건강 등 국내 전통 소비재 기업들의 상당수 주가순자산비율(PBR)이 1배를 밑도는 것으로 나타났다. 삼양식품·에이피알 같은 수출 중심 고성장 기업과의...",
+ "published_at": "2026-12-07T15:40:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "CJ제일제당",
+   "동원산업",
+   "LG생활건강",
+   "삼양식품",
+   "에이피알"
+  ],
+  "keywords": [
+   "소비재 주가",
+   "K뷰티 열풍"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "K뷰티 열풍에도 전통 소비재 기업 상당수의 주가순자산비율이 낮은 수준에 머물렀다.",
+  "key_fact_quote": "글로벌 K푸드· K뷰티 열풍 속에서도 CJ제일제당·동원산업·LG생활건강 등 국내 전통 소비재 기업들의 상당수 주가순자산비율(PBR)이 1배를 밑도는 것으로 나타났다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-07T21:31:51+00:00",
+ "had_body": false
+}

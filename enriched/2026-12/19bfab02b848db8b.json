@@ -1,0 +1,48 @@
+{
+ "doc_id": "19bfab02b848db8b",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.newsis.com/view/NISX20261207_0003898240",
+ "title": "애드바이오텍 子 케이 뷰티 엑스, 라비오뜨와 중앙亞 시장 공략 MOU",
+ "summary": "애드바이오텍 자회사 케이 뷰티 엑스는 화장품 전문기업 라비오뜨와 카자흐스탄·독립국가연합(CIS) 지역 내... 애드바이오텍은 국내 화장품 브랜드 발굴과 제품 소싱, 공급계약· 수출 업무를 총괄하고, 베스티는 현지...",
+ "published_at": "2026-12-07T10:39:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR",
+   "KZ"
+  ],
+  "brands": [],
+  "companies": [
+   "애드바이오텍",
+   "케이 뷰티 엑스",
+   "라비오뜨",
+   "베스티"
+  ],
+  "keywords": [
+   "중앙아시아 진출",
+   "K뷰티 수출",
+   "업무협약"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "애드바이오텍 자회사 케이 뷰티 엑스가 라비오뜨와 중앙아시아 시장 공략 업무협약을 맺었다.",
+  "key_fact_quote": "애드바이오텍 자회사 케이 뷰티 엑스는 화장품 전문기업 라비오뜨와 카자흐스탄·독립국가연합(CIS) 지역 내",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-07T21:31:51+00:00",
+ "had_body": false
+}

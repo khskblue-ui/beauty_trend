@@ -1,0 +1,48 @@
+{
+ "doc_id": "3179abde82d2f4e8",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://platum.kr/archives/300330",
+ "title": "K - 뷰티 북미 수출 플랫폼 '더픽스' 운영사 가이드웨이, 시리즈벤처스서...",
+ "summary": "K - 뷰티 수출 은 2025년 114억 달러로 역대 최대를 기록했고 미국이 처음으로 중국을 제치고 최대 수출국이 됐지만, 미국에 진출하려는 국내 중소 브랜드 상당수는 아마존과 틱톡샵 같은 온라인 플랫폼에 기대고 있다....",
+ "published_at": "2026-12-07T11:36:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR",
+   "US"
+  ],
+  "brands": [],
+  "companies": [
+   "가이드웨이",
+   "시리즈벤처스",
+   "아마존",
+   "틱톡샵"
+  ],
+  "keywords": [
+   "K-뷰티 북미 수출",
+   "수출 플랫폼",
+   "중소 브랜드 해외 진출"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "K-뷰티 북미 수출 플랫폼 더픽스 운영사 가이드웨이가 시리즈벤처스에서 투자를 받았다.",
+  "key_fact_quote": "K - 뷰티 북미 수출 플랫폼 '더픽스' 운영사 가이드웨이, 시리즈벤처스서...",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-07T21:31:51+00:00",
+ "had_body": false
+}

@@ -1,0 +1,67 @@
+{
+ "doc_id": "fe29313bf0d3570b",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100729",
+ "title": "로레알코리아, 랑콤 합타 첫 공개…장애인 국가대표 선수단에 전달",
+ "summary": "로레알코리아(대표이사 로드리고 피자로)가 4일 서울 서대문구 주한 프랑스대사관에서 ‘로레알코리아 랑콤 HAPTA 장애인 국가대표 선수 전달식’을 개최하고, 국내에 처음 실물을 공개하는 포용적 뷰티테크 기기 ‘합타(HAPTA)’를 대한민국 장애인 국가대표 선수에게 전달했다고 밝혔다.이번 행사는 2026년 한·불 수교 140주년을 기념해 로레알코리아와 주한 프랑스대사관이 공동 주최하고 대한장애인체육회가 파트너로 참여했다. 로레알은 매년 매출의 3% 이상을 연구혁신(R&I)에 투자하는 글로벌 뷰티테크 선도기업으로서, 첨단 기술을 통해 신",
+ "published_at": "2026-12-07T12:24:37+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "makeup",
+  "event_type": "event",
+  "countries": [
+   "KR",
+   "FR"
+  ],
+  "brands": [
+   "랑콤"
+  ],
+  "companies": [
+   "로레알코리아",
+   "로레알",
+   "베릴리"
+  ],
+  "keywords": [
+   "포용적 뷰티",
+   "뷰티테크",
+   "메이크업 기기"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "합타",
+    "brand": "랑콤",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "로레알코리아가 포용적 뷰티테크 기기 합타를 국내에 처음 공개하고 장애인 국가대표 선수에게 전달했다.",
+  "key_fact_quote": "로레알코리아는 선수들에게 한국어 사용 가이드가 포함된 합타 기기와 호환 립스틱을 비롯한 랑콤 기프트 세트를 함께 전달하며 경기장 밖 일상 속 새로운 뷰티 경험을 응원했다.",
+  "events": [
+   {
+    "name": "로레알코리아 랑콤 HAPTA 장애인 국가대표 선수 전달식",
+    "start_date": "2026-12-04",
+    "end_date": null,
+    "place": "서울 서대문구 주한 프랑스대사관",
+    "quote": "로레알코리아(대표이사 로드리고 피자로)가 4일 서울 서대문구 주한 프랑스대사관에서 ‘로레알코리아 랑콤 HAPTA 장애인 국가대표 선수 전달식’을 개최하고, 국내에 처음 실물을 공개하는 포용적 뷰티테크 기기 ‘합타(HAPTA)’를 대한민국 장애인 국가대표 선수에게 전달했다고 밝혔다."
+   }
+  ],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-07T21:31:51+00:00",
+ "had_body": true
+}

@@ -1,0 +1,51 @@
+{
+ "doc_id": "1cab9dd1f9726e81",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51232",
+ "title": "이경수 코스맥스 회장 금탑산업훈장…화장품 ODM 첫 3억불 수출 탑",
+ "summary": "K뷰티 가 세계 시장에서 지속적으로 성장할 수 있도록 최선을 다하겠다\"고 말했다. 한편 무역의 날은 1964년 수출 1억달러 달성을 기념해 제정된 법정기념일로 매년 수출 과 해외시장 개척에 기여한 무역인을...",
+ "published_at": "2026-12-07T10:52:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR",
+   "CN",
+   "US",
+   "ID",
+   "TH",
+   "IT"
+  ],
+  "brands": [],
+  "companies": [
+   "코스맥스"
+  ],
+  "keywords": [
+   "화장품 ODM",
+   "K뷰티 수출",
+   "피부 마이크로바이옴",
+   "인디 브랜드 지원"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "events": [],
+  "ingredients": [],
+  "key_fact": null,
+  "key_fact_quote": null,
+  "dropped": []
+ },
+ "model": null,
+ "prompt_version": "enrich-v3",
+ "copied_from": "f3fb583adf8c0814",
+ "enriched_at": "2026-12-07T21:31:51+00:00",
+ "had_body": false
+}

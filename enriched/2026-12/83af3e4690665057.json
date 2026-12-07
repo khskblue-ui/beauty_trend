@@ -1,0 +1,46 @@
+{
+ "doc_id": "83af3e4690665057",
+ "source": "wwd",
+ "source_name": "WWD Beauty",
+ "group": "global_trade",
+ "lang": "en",
+ "url": "https://wwd.com/beauty-industry-news/color-cosmetics/jane-iredale-launch-target-beauty-studio-1239481438/",
+ "title": "Jane Iredale to Launch at Target Beauty Studio",
+ "summary": "The brand enters Target Beauty Studio with 100 stock keeping units, marking its first major retail partnership, while maintaining its professional channel roots.",
+ "published_at": "2026-12-07T14:01:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "headline",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "business",
+  "countries": [
+   "US"
+  ],
+  "brands": [
+   "Jane Iredale"
+  ],
+  "companies": [
+   "Target"
+  ],
+  "keywords": [
+   "리테일 입점",
+   "메이크업 브랜드",
+   "유통 확대"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "제인 아이어데일이 첫 대형 리테일 파트너십으로 타깃 뷰티 스튜디오에 입점한다.",
+  "key_fact_quote": "The brand enters Target Beauty Studio with 100 stock keeping units, marking its first major retail partnership, while maintaining its professional channel roots.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-07T21:31:51+00:00",
+ "had_body": false
+}

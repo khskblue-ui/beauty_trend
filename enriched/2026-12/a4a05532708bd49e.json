@@ -1,0 +1,43 @@
+{
+ "doc_id": "a4a05532708bd49e",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.newsdream.kr/news/articleView.html?idxno=123750",
+ "title": "신세계몰, '윈터 위시리스트' 개막…뷰티·패션·리빙 상품 \"최대 70% 할...",
+ "summary": "세부 품목별로는 바디·헤어케어와 메이크업 제품 주문량이 가장 많았으며 스킨케어, 향수 순으로... 신세계몰 관계자는 \"연말과 크리스마스 시기에 맞춰 소비자가 예산과 취향에 따라 고를 수 있도록 인기 브랜드 ...",
+ "published_at": "2026-12-07T08:56:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "향수 브랜드",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "신세계몰"
+  ],
+  "keywords": [
+   "연말 선물",
+   "뷰티 할인 기획전"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "신세계몰이 뷰티와 패션 상품 연말 기획전을 열었다.",
+  "key_fact_quote": "세부 품목별로는 바디·헤어케어와 메이크업 제품 주문량이 가장 많았으며 스킨케어, 향수 순으로",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-07T21:31:51+00:00",
+ "had_body": false
+}

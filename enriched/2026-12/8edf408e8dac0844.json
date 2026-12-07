@@ -1,0 +1,54 @@
+{
+ "doc_id": "8edf408e8dac0844",
+ "source": "cosmorning",
+ "source_name": "코스모닝",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.cosmorning.com/news/article.html?no=54128",
+ "title": "라곰, ‘블러링 퍼플 톤업 선’",
+ "summary": "라곰(LAGOM)이 피부 톤과 결을 보정하는 ‘블러링 퍼플 톤업 선(SPF 50+, PA++++)’을 선보였다. 이 제품은 라곰의 컬러 조합인 ‘샤이닝 퍼플’과 특허 공법 ‘컬러 락 파우더(Color Lock Powder)’를 적용했다. 피부의 불균일한 톤을 보정하고 명도를 자연스럽게 밝혀 맑고 깨끗한 인상을 연출…",
+ "published_at": "2026-12-07T08:33:51+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "라곰"
+  ],
+  "companies": [],
+  "keywords": [
+   "톤업 선크림",
+   "선케어",
+   "블러링"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "블러링 퍼플 톤업 선",
+    "brand": "라곰",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "라곰(LAGOM)이 피부 톤과 결을 보정하는 ‘블러링 퍼플 톤업 선(SPF 50+, PA++++)’을 선보였다.",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "라곰이 피부 톤과 결을 보정하는 톤업 선 제품을 선보였다.",
+  "key_fact_quote": "라곰(LAGOM)이 피부 톤과 결을 보정하는 ‘블러링 퍼플 톤업 선(SPF 50+, PA++++)’을 선보였다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-07T21:31:51+00:00",
+ "had_body": true
+}

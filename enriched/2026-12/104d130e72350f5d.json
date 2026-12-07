@@ -1,0 +1,47 @@
+{
+ "doc_id": "104d130e72350f5d",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://daily.hankooki.com/news/articleView.html?idxno=1432773",
+ "title": "애드바이오텍 자회사 케이 뷰티 엑스, 라비오뜨와 맞손…중앙아 화장품 유...",
+ "summary": "애드바이오텍은 자회사 케이 뷰티 엑스( K -BEAUTYX)가 화장품 전문기업 라비오뜨와 카자흐스탄 및 독립국가연합... 국내 화장품 브랜드의 해외 진출 과정에서 필요한 마케팅과 판매, 물류 기능을 일원화하는 것이 기존 수출 ...",
+ "published_at": "2026-12-07T10:18:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR",
+   "KZ"
+  ],
+  "brands": [],
+  "companies": [
+   "애드바이오텍",
+   "케이 뷰티 엑스",
+   "라비오뜨"
+  ],
+  "keywords": [
+   "해외 유통",
+   "중앙아시아 진출",
+   "수출 지원"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "애드바이오텍 자회사 케이 뷰티 엑스가 라비오뜨와 중앙아시아 화장품 유통 협력을 맺었다.",
+  "key_fact_quote": "애드바이오텍은 자회사 케이 뷰티 엑스( K -BEAUTYX)가 화장품 전문기업 라비오뜨와 카자흐스탄 및 독립국가연합",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-07T21:31:51+00:00",
+ "had_body": false
+}

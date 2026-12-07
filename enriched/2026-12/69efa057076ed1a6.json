@@ -1,0 +1,43 @@
+{
+ "doc_id": "69efa057076ed1a6",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.bizwnews.com/news/articleView.html?idxno=154249",
+ "title": "[페이턴트] ' K - 뷰티 용품 특허등록 세계 1위'…화장품 용기 기술력 주목",
+ "summary": "포함되며 K - 뷰티 대표기업이 글로벌 특허경쟁에서 강세를 보였다. 표=지식재산처 화장품 분야에서는 분업... 한편 한국은 2025년 화장품 수출 114억 달러로 프랑스에 이어 세계 2위 수출 국에 올랐다. 제조사가 제품 개발...",
+ "published_at": "2026-12-07T23:20:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR",
+   "FR"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "화장품 용기",
+   "뷰티 특허",
+   "K-뷰티 수출"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "한국 뷰티 기업이 글로벌 특허 경쟁에서 강세를 보이며 화장품 용기 기술력이 주목받고 있다.",
+  "key_fact_quote": "포함되며 K - 뷰티 대표기업이 글로벌 특허경쟁에서 강세를 보였다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-07T21:31:51+00:00",
+ "had_body": false
+}

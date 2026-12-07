@@ -1,0 +1,45 @@
+{
+ "doc_id": "8f71dcc8eb5ace32",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.hankyung.com/article/2026120748141",
+ "title": "현지 유통망 뚫었더니… K뷰티 , 中서 회복 신호",
+ "summary": "한국 화장품의 중국 수출 에 회복 신호가 나타나고 있다. 국내 기업들이 현지 대형마트와 뷰티 편집숍에 적극적으로 제품을 공급하면서 판로를 넓힌 영향이다. 7일 애경산업에 따르면 중국 최대 쇼핑 행사인 광군제...",
+ "published_at": "2026-12-07T17:56:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR",
+   "CN"
+  ],
+  "brands": [],
+  "companies": [
+   "애경산업"
+  ],
+  "keywords": [
+   "K뷰티 중국 수출",
+   "현지 유통망",
+   "광군제"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "국내 기업들이 현지 대형마트와 뷰티 편집숍에 제품을 공급하며 중국 수출에 회복 신호가 나타났다.",
+  "key_fact_quote": "한국 화장품의 중국 수출 에 회복 신호가 나타나고 있다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-07T21:31:51+00:00",
+ "had_body": false
+}

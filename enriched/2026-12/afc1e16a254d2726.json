@@ -1,0 +1,44 @@
+{
+ "doc_id": "afc1e16a254d2726",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.bizwnews.com/news/articleView.html?idxno=154314",
+ "title": "[마켓 HOT 뉴스] 코스맥스, 'K뷰티 수출신화' 또 썼다…이경수 회장, 금...",
+ "summary": "이날 코스맥스는 화장품 ODM 업계 최초로 '3억불 수출의 탑'을 동시에 수상하며, 수출 확대와 해외시장... 코스맥스 측은 신생 인디브랜드의 해외 진출을 위한 신제품 개발, 시장 트렌드 분석, 국가별 수출 규제 대응 등...",
+ "published_at": "2026-12-07T17:12:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "코스맥스"
+  ],
+  "keywords": [
+   "화장품 ODM",
+   "K뷰티 수출",
+   "인디 브랜드 지원"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "코스맥스가 화장품 ODM 업계 최초로 수출의 탑을 받았다.",
+  "key_fact_quote": "이날 코스맥스는 화장품 ODM 업계 최초로 '3억불 수출의 탑'을 동시에 수상하며, 수출 확대와 해외시장...",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-07T21:31:51+00:00",
+ "had_body": false
+}

@@ -1,0 +1,44 @@
+{
+ "doc_id": "67741b1770046589",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://thetracker.co.kr/View.aspx?No=4345876",
+ "title": "신세계몰, 연말 선물 수요 공략…명품 뷰티 중심 기획전",
+ "summary": "바디·헤어케어와 메이크업 상품의 주문이 많았고 스킨케어와 향수 가 뒤를 이었다. 패션과 리빙 상품 역시... 백화점 입점 브랜드 상품을 온라인에서 간편하게 선물할 수 있다는 점을 강조했다. 신세계몰 관계자는...",
+ "published_at": "2026-12-07T08:39:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "향수 브랜드",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "신세계몰"
+  ],
+  "keywords": [
+   "연말 선물",
+   "명품 뷰티",
+   "선물하기"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "신세계몰이 명품 뷰티 중심의 연말 선물 기획전을 연다.",
+  "key_fact_quote": "바디·헤어케어와 메이크업 상품의 주문이 많았고 스킨케어와 향수 가 뒤를 이었다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-07T21:31:51+00:00",
+ "had_body": false
+}

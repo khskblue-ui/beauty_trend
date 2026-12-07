@@ -1,0 +1,41 @@
+{
+ "doc_id": "6cbd53f0cd14a7a7",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.consumernews.co.kr/news/articleView.html?idxno=769784",
+ "title": "[2026 소비자 10대 뉴스] AI· K - 뷰티 날았지만…해킹·전쟁발 고물가에 ...",
+ "summary": "K -푸드와 K - 뷰티 의 글로벌 인기가 높아지면서 외국인 소비자가 국내 유통시장의 새로운 성장 동력으로... K -푸드도 수출 성장세를 이어갔다. 농림축산식품부에 따르면 올해 1~10월 농식품 수출 액은 90억6810만 달러로 지난해...",
+ "published_at": "2026-12-08T06:20:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "K뷰티",
+   "외국인 소비자"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "K뷰티의 글로벌 인기로 외국인 소비자가 국내 유통시장의 새 성장 동력이 됐다.",
+  "key_fact_quote": "K -푸드와 K - 뷰티 의 글로벌 인기가 높아지면서 외국인 소비자가 국내 유통시장의 새로운 성장 동력으로",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-07T21:31:51+00:00",
+ "had_body": false
+}

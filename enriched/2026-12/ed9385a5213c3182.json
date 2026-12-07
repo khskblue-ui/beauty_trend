@@ -1,0 +1,45 @@
+{
+ "doc_id": "ed9385a5213c3182",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7197612",
+ "title": "신세계몰, 연말 선물 수요 공략…뷰티·패션·리빙 기획전 진행",
+ "summary": "세부 품목별로는 바디·헤어케어와 메이크업 상품의 주문량이 많았으며 스킨케어와 향수 가 뒤를 이었다.... 인기 브랜드 상품을 엄선했다\"며 \"선물하기 서비스를 이용하면 상대방의 연락처만으로 신뢰도 높은 백화점...",
+ "published_at": "2026-12-07T14:14:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "향수 브랜드",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "신세계몰"
+  ],
+  "keywords": [
+   "연말 선물",
+   "명품 뷰티",
+   "선물하기"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "events": [],
+  "ingredients": [],
+  "key_fact": null,
+  "key_fact_quote": null,
+  "dropped": []
+ },
+ "model": null,
+ "prompt_version": "enrich-v3",
+ "copied_from": "67741b1770046589",
+ "enriched_at": "2026-12-07T21:31:51+00:00",
+ "had_body": false
+}

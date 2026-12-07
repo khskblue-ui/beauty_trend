@@ -1,0 +1,65 @@
+{
+ "doc_id": "47bdebfe84250c51",
+ "source": "cosmeticsbusiness",
+ "source_name": "Cosmetics Business",
+ "group": "global_trade",
+ "lang": "en",
+ "url": "https://www.cosmeticsbusiness.com/uniproma-compares-bakuchiol-with-retinol-in-four-laboratory",
+ "title": "Uniproma compares bakuchiol with retinol in four laboratory tests",
+ "summary": "PromaCare BKL showed 92.35% elastase inhibition compared with 17.12% for retinol in one of four in vitro assays evaluating the oil-soluble skincare ingredient",
+ "published_at": "2026-12-07T20:58:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "headline",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "ingredient",
+  "event_type": "ingredient",
+  "countries": [],
+  "brands": [],
+  "companies": [
+   "Uniproma"
+  ],
+  "keywords": [
+   "바쿠치올",
+   "레티놀 대체 성분",
+   "유용성 원료"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "PromaCare BKL",
+    "brand": "Uniproma",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "Uniproma가 바쿠치올과 레티놀을 실험실 시험으로 비교했다.",
+  "key_fact_quote": "Uniproma compares bakuchiol with retinol in four laboratory tests",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "bakuchiol",
+    "quote": "Uniproma compares bakuchiol with retinol in four laboratory tests"
+   },
+   {
+    "name": "retinol",
+    "quote": "Uniproma compares bakuchiol with retinol in four laboratory tests"
+   },
+   {
+    "name": "PromaCare BKL",
+    "quote": "PromaCare BKL showed 92.35% elastase inhibition compared with 17.12% for retinol in one of four in vitro assays evaluating the oil-soluble skincare ingredient"
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-07T21:31:51+00:00",
+ "had_body": false
+}

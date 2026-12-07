@@ -1,0 +1,43 @@
+{
+ "doc_id": "32efafb00f83c2b0",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.meconomynews.com/news/articleView.html?idxno=204609",
+ "title": "K뷰티 , 새로운 성장 무기 장착 분주... 연말 프로모션도 눈길",
+ "summary": "K - 뷰티 의 글로벌 영향력이 확대되면서 차별화된 제품 개발을 넘어 업무 효율화와 브랜드 보호, 해외 유통... 거래처별 수출 선적 서류를 자동으로 작성하고 입력 오류를 점검하는 글로벌물류팀의 프로젝트와 홈쇼핑...",
+ "published_at": "2026-12-07T20:46:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "K뷰티",
+   "브랜드 보호",
+   "업무 효율화",
+   "연말 프로모션"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "K뷰티 기업들이 제품 개발을 넘어 업무 효율화와 브랜드 보호에 나서고 있다.",
+  "key_fact_quote": "K - 뷰티 의 글로벌 영향력이 확대되면서 차별화된 제품 개발을 넘어 업무 효율화와 브랜드 보호, 해외 유통",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-07T21:31:51+00:00",
+ "had_body": false
+}

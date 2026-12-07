@@ -1,0 +1,101 @@
+{
+ "doc_id": "f62654d19a46e5e9",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100715",
+ "title": "글로벌 30개국 사로잡은 어뮤즈, 700만불 수출의 탑 수상",
+ "summary": "글로벌 사업을 확대해 온 어뮤즈가 전 세계 30개국에서 존재감을 키우며 첫 수출의 탑을 수상했다. K뷰티 열풍에 힘입은 단기적인 성장에 그치지 않고 브랜드 고유의 정체성과 차별화된 제품 기획력을 바탕으로 해외 시장에서 입지를 다져온 성과다.㈜어뮤즈코리아의 비건&웰니스 라이프스타일 브랜드 어뮤즈(AMUSE)는 4일 서울 코엑스에서 열린 한국무역협회 주관 '제63회 무역의 날' 기념식에서 '700만불 수출의 탑'을 수상했다고 밝혔다. 이번 수상은 어뮤즈의 브랜드 경쟁력과 제품 기획력이 글로벌 시장에서 실질적",
+ "published_at": "2026-12-07T09:41:21+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR",
+   "US",
+   "GB",
+   "RU",
+   "TR",
+   "CA",
+   "AU"
+  ],
+  "brands": [
+   "어뮤즈"
+  ],
+  "companies": [
+   "어뮤즈코리아",
+   "한국무역협회",
+   "타겟",
+   "노드스트롬"
+  ],
+  "keywords": [
+   "비건 뷰티",
+   "웰니스 뷰티",
+   "헤어 퍼퓸",
+   "솔리드 퍼퓸"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "스킨레디(SKINREADY)",
+    "brand": "어뮤즈",
+    "launch_date": "2026-08",
+    "launch_status": "launched",
+    "launch_quote": "핸드크림과 헤어 퍼퓸 미스트, 솔리드 퍼퓸 바에 이어 올해 8월에는 첫 스킨케어 라인 '스킨레디(SKINREADY)'를 출시했다.",
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "핸드크림",
+    "brand": "어뮤즈",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "헤어 퍼퓸 미스트",
+    "brand": "어뮤즈",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "솔리드 퍼퓸 바",
+    "brand": "어뮤즈",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "어뮤즈가 무역의 날 기념식에서 첫 수출의 탑을 받았다.",
+  "key_fact_quote": "㈜어뮤즈코리아의 비건&웰니스 라이프스타일 브랜드 어뮤즈(AMUSE)는 4일 서울 코엑스에서 열린 한국무역협회 주관 '제63회 무역의 날' 기념식에서 '700만불 수출의 탑'을 수상했다고 밝혔다.",
+  "events": [
+   {
+    "name": "제63회 무역의 날",
+    "start_date": "2026-12-04",
+    "end_date": null,
+    "place": "서울 코엑스",
+    "quote": "㈜어뮤즈코리아의 비건&웰니스 라이프스타일 브랜드 어뮤즈(AMUSE)는 4일 서울 코엑스에서 열린 한국무역협회 주관 '제63회 무역의 날' 기념식에서 '700만불 수출의 탑'을 수상했다고 밝혔다."
+   }
+  ],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-07T21:31:51+00:00",
+ "had_body": true
+}

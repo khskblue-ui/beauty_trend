@@ -1,0 +1,62 @@
+{
+ "doc_id": "175b9a2772adcb08",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.mt.co.kr/industry/2026/12/07/2026120716524876203",
+ "title": "러뷰, 홍콩 '코스모프로프 아시아 2026'서 선인장 스킨케어 출품",
+ "summary": "회사는 이번 박람회에서 ' K - 뷰티 온( K -Beauty ON)' 전시관 내 부스를 마련하고, △파룰 효소 파우더 워시... 러뷰 관계자는 \"이번 박람회에서 구축한 글로벌 네트워크를 바탕으로 수출 판로를 확대하겠다\"고 말했다.",
+ "published_at": "2026-12-07T18:00:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "event",
+  "countries": [
+   "KR",
+   "HK"
+  ],
+  "brands": [
+   "러뷰"
+  ],
+  "companies": [
+   "러뷰"
+  ],
+  "keywords": [
+   "선인장 스킨케어",
+   "해외 박람회",
+   "효소 클렌저"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "파룰 효소 파우더 워시",
+    "brand": "러뷰",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "러뷰가 홍콩 코스모프로프 아시아에 선인장 스킨케어 제품을 출품했다.",
+  "key_fact_quote": "러뷰, 홍콩 '코스모프로프 아시아 2026'서 선인장 스킨케어 출품",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "선인장",
+    "quote": "러뷰, 홍콩 '코스모프로프 아시아 2026'서 선인장 스킨케어 출품"
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-07T21:31:51+00:00",
+ "had_body": false
+}

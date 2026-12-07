@@ -1,0 +1,58 @@
+{
+ "doc_id": "f3fb583adf8c0814",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100713",
+ "title": "이경수 코스맥스 회장, 금탑산업훈장·3억불 수출의 탑 동시 석권",
+ "summary": "국내 화장품 ODM(연구·개발·생산) 산업을 개척한 이경수 코스맥스그룹 회장이 K뷰티 세계화와 수출 확대에 기여한 공로로 금탑산업훈장을 수훈했다. 코스맥스도 같은 자리에서 화장품 ODM 업계 최초로 ‘3억불 수출의 탑’을 수상하며 겹경사를 맞았다.글로벌 화장품 ODM 1위 기업 코스맥스는 지난 4일 서울 강남구 코엑스에서 열린 ‘제63회 무역의 날’ 기념식에서 이 회장이 금탑산업훈장을 수훈하고 회사가 ‘3억불 수출의 탑’을 수상했다고 7일 밝혔다.금탑산업훈장은 국가 산업 발전에 기여한 공로가 큰 인물에게 수여하는 산업훈장 중 최고",
+ "published_at": "2026-12-07T09:02:51+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR",
+   "CN",
+   "US",
+   "ID",
+   "TH",
+   "IT"
+  ],
+  "brands": [],
+  "companies": [
+   "코스맥스"
+  ],
+  "keywords": [
+   "화장품 ODM",
+   "K뷰티 수출",
+   "피부 마이크로바이옴",
+   "인디 브랜드 지원"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "코스맥스가 화장품 ODM 업계 최초로 수출의 탑을 받고 이경수 회장이 금탑산업훈장을 받았다.",
+  "key_fact_quote": "글로벌 화장품 ODM 1위 기업 코스맥스는 지난 4일 서울 강남구 코엑스에서 열린 ‘제63회 무역의 날’ 기념식에서 이 회장이 금탑산업훈장을 수훈하고 회사가 ‘3억불 수출의 탑’을 수상했다고 7일 밝혔다.",
+  "events": [
+   {
+    "name": "제63회 무역의 날",
+    "start_date": "2026-12-04",
+    "end_date": null,
+    "place": "서울 강남구 코엑스",
+    "quote": "글로벌 화장품 ODM 1위 기업 코스맥스는 지난 4일 서울 강남구 코엑스에서 열린 ‘제63회 무역의 날’ 기념식에서 이 회장이 금탑산업훈장을 수훈하고 회사가 ‘3억불 수출의 탑’을 수상했다고 7일 밝혔다."
+   }
+  ],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-07T21:31:51+00:00",
+ "had_body": true
+}

@@ -1,0 +1,44 @@
+{
+ "doc_id": "7a8b2ad61338259f",
+ "source": "ifra_news",
+ "source_name": "IFRA News",
+ "group": "regulation",
+ "lang": "en",
+ "url": "https://ifrafragrance.org/latest-updates/ifra-news/ifra-and-caffci-hold-fragrance-safety-seminar-in-beijing",
+ "title": "IFRA and CAFFCI hold fragrance safety seminar in Beijing",
+ "summary": "More than 100 regulatory experts, toxicologists and industry representatives joined IFRA and CAFFCI in Beijing to advance science-based fragrance safety in China.",
+ "published_at": "2026-12-07T09:00:00+09:00",
+ "date_source": "page",
+ "evidence_grade": "headline",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "regulation",
+  "event_type": "event",
+  "countries": [
+   "CN"
+  ],
+  "brands": [],
+  "companies": [
+   "IFRA",
+   "CAFFCI"
+  ],
+  "keywords": [
+   "향료 안전성",
+   "과학 기반 규제"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "IFRA와 CAFFCI가 베이징에서 향료 안전 세미나를 열었다.",
+  "key_fact_quote": "More than 100 regulatory experts, toxicologists and industry representatives joined IFRA and CAFFCI in Beijing to advance science-based fragrance safety in China.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-07T21:31:51+00:00",
+ "had_body": false
+}

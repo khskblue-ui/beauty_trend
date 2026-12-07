@@ -1,0 +1,49 @@
+{
+ "doc_id": "0d5eb715fba59293",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612070945017620176",
+ "title": "[ 뷰티 톡톡] CJ온스타일ㆍ일리윤ㆍ마크비전ㆍ애경산업ㆍ아모레몰",
+ "summary": "▲CJ온스타일 투자사 슈엘로, 중기부 팁스 선정…R&D 자금 8억원 확보 CJ온스타일이 투자한 뷰티 테크 기업... 거래처마다 양식이 다른 수출 선적 서류를 자동으로 작성하는 글로벌물류팀, 홈쇼핑 채널 판매자료와 사내...",
+ "published_at": "2026-12-07T11:00:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "other",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "일리윤"
+  ],
+  "companies": [
+   "CJ온스타일",
+   "슈엘로",
+   "마크비전",
+   "애경산업",
+   "아모레몰"
+  ],
+  "keywords": [
+   "뷰티테크",
+   "업무 자동화"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "CJ온스타일이 투자한 뷰티테크 기업 슈엘로가 중기부 팁스에 선정됐다.",
+  "key_fact_quote": "▲CJ온스타일 투자사 슈엘로, 중기부 팁스 선정…R&D 자금 8억원 확보",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-07T21:31:51+00:00",
+ "had_body": false
+}

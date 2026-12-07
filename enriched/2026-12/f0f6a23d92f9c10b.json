@@ -1,0 +1,43 @@
+{
+ "doc_id": "f0f6a23d92f9c10b",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=215727",
+ "title": "연말 선물 주문 절반이 명품 화장품…신세계몰, 뷰티 수요 공략",
+ "summary": "세부 품목별로는 바디·헤어케어와 메이크업 상품 주문이 가장 많았으며 스킨케어와 향수 가 뒤를 이었다.... 인기 브랜드 상품을 엄선했다\"며 \"선물하기 서비스를 이용하면 상대방의 연락처만으로 신뢰도 높은 백화점...",
+ "published_at": "2026-12-07T17:38:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "향수 브랜드",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "신세계몰"
+  ],
+  "keywords": [
+   "연말 선물",
+   "명품 화장품"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "신세계몰 연말 선물 주문에서 명품 화장품 비중이 컸다.",
+  "key_fact_quote": "세부 품목별로는 바디·헤어케어와 메이크업 상품 주문이 가장 많았으며 스킨케어와 향수 가 뒤를 이었다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-07T21:31:51+00:00",
+ "had_body": false
+}
