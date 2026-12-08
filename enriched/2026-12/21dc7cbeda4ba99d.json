@@ -1,0 +1,71 @@
+{
+ "doc_id": "21dc7cbeda4ba99d",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://health.chosun.com/site/data/html_dir/2026/12/08/2026120801734.html",
+ "title": "[ 뷰티 업계 이모저모] 먹는 뮤신 시장 성장… 올더뮤 ‘딥글로우’ 5000만...",
+ "summary": "이너 뷰티 브랜드 올더뮤는 대표 제품 ‘딥글로우’의 누적 판매량이 5000만 포를 돌파했다고 밝혔다.... ■아이소이, 전문 관리 후 피부 관리 브랜드 ‘인시토랩’ 론칭 아이소이가 피부과·에스테틱 등 전문 관리 후...",
+ "published_at": "2026-12-08T13:47:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "뷰티 브랜드 론칭",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "올더뮤",
+   "인시토랩"
+  ],
+  "companies": [
+   "아이소이"
+  ],
+  "keywords": [
+   "이너뷰티",
+   "먹는 뮤신",
+   "전문 관리 후 홈케어"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "딥글로우",
+    "brand": "올더뮤",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "인시토랩",
+    "brand": "아이소이",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "■아이소이, 전문 관리 후 피부 관리 브랜드 ‘인시토랩’ 론칭",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "이너 뷰티 브랜드 올더뮤의 대표 제품 딥글로우 누적 판매량이 크게 늘었다.",
+  "key_fact_quote": "이너 뷰티 브랜드 올더뮤는 대표 제품 ‘딥글로우’의 누적 판매량이 5000만 포를 돌파했다고 밝혔다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "뮤신",
+    "quote": "[ 뷰티 업계 이모저모] 먹는 뮤신 시장 성장… 올더뮤 ‘딥글로우’ 5000만..."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-08T21:33:09+00:00",
+ "had_body": false
+}

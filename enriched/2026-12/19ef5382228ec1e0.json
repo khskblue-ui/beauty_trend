@@ -1,0 +1,54 @@
+{
+ "doc_id": "19ef5382228ec1e0",
+ "source": "cosmeticsbusiness",
+ "source_name": "Cosmetics Business",
+ "group": "global_trade",
+ "lang": "en",
+ "url": "https://www.cosmeticsbusiness.com/tropic-skincare-cancer-patients-resilient-skin-collection",
+ "title": "Tropic Skincare launches range for cancer patients in memory of brand ambassador",
+ "summary": "Tropic Skincare will give 100% of profits from The Resilient Skin Collection to charity, in memory of brand ambassador Emma Woolley, who helped create the range and who passed away from cancer last year",
+ "published_at": "2026-12-08T21:29:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "headline",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "product_launch",
+  "countries": [],
+  "brands": [
+   "Tropic Skincare"
+  ],
+  "companies": [
+   "Tropic Skincare"
+  ],
+  "keywords": [
+   "암 환자 스킨케어",
+   "자선 기부",
+   "민감 피부 케어"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "The Resilient Skin Collection",
+    "brand": "Tropic Skincare",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "Tropic Skincare launches range for cancer patients in memory of brand ambassador",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "트로픽 스킨케어가 암 환자를 위한 제품군을 내고 수익을 자선 단체에 기부한다.",
+  "key_fact_quote": "Tropic Skincare will give 100% of profits from The Resilient Skin Collection to charity, in memory of brand ambassador Emma Woolley, who helped create the range and who passed away from cancer last year",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-08T21:33:09+00:00",
+ "had_body": false
+}

@@ -1,0 +1,44 @@
+{
+ "doc_id": "5607a51347f01c56",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.newsmap.co.kr/news/articleView.html?idxno=6444",
+ "title": "[K-리더 MAP-이병만의 코스맥스②] K뷰티를 세계로, 기술 초격차로 미래...",
+ "summary": "화장품 ODM 산업에서 초격차는 단순히 경쟁사보다 많은 제품을 생산하거나 더 빠르게 신제품 을 출시하는 것만을 의미하지 않는다. 독자적인 소재와 제형 기술, 효능 검증 능력, 생산 공정의 정밀성, 품질 안정성 등 제품...",
+ "published_at": "2026-12-08T11:18:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "코스맥스"
+  ],
+  "keywords": [
+   "화장품 ODM",
+   "제형 기술",
+   "기술 초격차"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "화장품 ODM 산업의 초격차는 생산량이나 출시 속도만을 뜻하지 않는다는 분석이다.",
+  "key_fact_quote": "화장품 ODM 산업에서 초격차는 단순히 경쟁사보다 많은 제품을 생산하거나 더 빠르게 신제품 을 출시하는 것만을 의미하지 않는다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-08T21:33:09+00:00",
+ "had_body": false
+}

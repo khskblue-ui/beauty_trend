@@ -1,0 +1,85 @@
+{
+ "doc_id": "35b34ff6ac7e620d",
+ "source": "cosmorning",
+ "source_name": "코스모닝",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.cosmorning.com/news/article.html?no=54137",
+ "title": "에이피알, 메디큐브 약국 유통 늘린다",
+ "summary": "에이피알이 메디큐브를 약국에 새롭게 선보인다. 메디큐브는 올해 4월 약국 유통을 시작했으며, 이달 전국 주요 약국 100여곳에 진출한다. 서울 명동·성수·홍대 등 주요 관광상권에서 경기·부산·제주까지 유통망을 넓히며 외국인 관광객의 K-뷰티 수요에 대응할 전략이다. 에이피알은 약국 직거래 방식…",
+ "published_at": "2026-12-08T10:13:48+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "메디큐브",
+   "에이지알"
+  ],
+  "companies": [
+   "에이피알"
+  ],
+  "keywords": [
+   "약국 화장품",
+   "유통 채널 다각화",
+   "외국인 관광객 수요",
+   "뷰티 디바이스"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "제로모공패드",
+    "brand": "메디큐브",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "PDRN 핑크 펩타이드 앰플",
+    "brand": "메디큐브",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "PDRN 핑크 콜라겐 볼륨 멀티밤",
+    "brand": "메디큐브",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "PDRN 콜라겐 괄사 넥 링클 크림",
+    "brand": "메디큐브",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "에이피알이 메디큐브의 약국 유통망을 전국 주요 약국으로 넓힌다.",
+  "key_fact_quote": "메디큐브는 올해 4월 약국 유통을 시작했으며, 이달 전국 주요 약국 100여곳에 진출한다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-08T21:33:09+00:00",
+ "had_body": true
+}

@@ -1,0 +1,46 @@
+{
+ "doc_id": "b939abb91ff4d75a",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.venturesquare.net/1134922/",
+ "title": "킵코퍼레이션, K뷰티 경험을 미국 현지로…의료관광 플랫폼 ‘이뿌다’...",
+ "summary": "K뷰티의 글로벌 인지도가 화장품 을 넘어 피부과 시술과 미용 의학 등 의료 서비스 영역으로 이어지면서... 공식 출시 했다. The Art of the Face는 미국 미용 의학 교육기관인 엠파이어 메디컬 트레이닝(Empire Medical Training)이...",
+ "published_at": "2026-12-08T08:29:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "other",
+  "event_type": "business",
+  "countries": [
+   "US",
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "킵코퍼레이션",
+   "Empire Medical Training"
+  ],
+  "keywords": [
+   "의료관광",
+   "미용 의학",
+   "K뷰티 경험"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "K뷰티의 인지도가 화장품을 넘어 피부과 시술과 미용 의학 같은 의료 서비스로 이어지고 있다.",
+  "key_fact_quote": "K뷰티의 글로벌 인지도가 화장품 을 넘어 피부과 시술과 미용 의학 등 의료 서비스 영역으로 이어지면서",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-08T21:33:09+00:00",
+ "had_body": false
+}

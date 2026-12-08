@@ -1,0 +1,55 @@
+{
+ "doc_id": "cd6669f9704c7bee",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.issuenbiz.com/news/articleView.html?idxno=82418",
+ "title": "제네셀, 日 줄기세포 기술로 K뷰티 공략…'셀앤레브' 공개",
+ "summary": "프리미엄 화장품 시장에 진출한다. 제네셀(대표 주희석)은 지난 6일 열린 대한레이저피부모발학회... 제네셀은 내년 3월 셀앤레브의 정식 출시 를 목표로 제품 개발과 사업 인프라 구축을 진행하고 있으며, 국내 병...",
+ "published_at": "2026-12-08T10:38:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "product_launch",
+  "countries": [
+   "KR",
+   "JP"
+  ],
+  "brands": [
+   "셀앤레브"
+  ],
+  "companies": [
+   "제네셀"
+  ],
+  "keywords": [
+   "줄기세포 화장품",
+   "프리미엄 화장품",
+   "병의원 유통"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "제네셀이 일본 줄기세포 기술 기반 뷰티 브랜드 셀앤레브를 공개하고 정식 출시를 준비하고 있다.",
+  "key_fact_quote": "제네셀은 내년 3월 셀앤레브의 정식 출시 를 목표로 제품 개발과 사업 인프라 구축을 진행하고 있으며",
+  "events": [
+   {
+    "name": "대한레이저피부모발학회",
+    "start_date": "2026-12-06",
+    "end_date": null,
+    "place": null,
+    "quote": "제네셀(대표 주희석)은 지난 6일 열린 대한레이저피부모발학회"
+   }
+  ],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-08T21:33:09+00:00",
+ "had_body": false
+}

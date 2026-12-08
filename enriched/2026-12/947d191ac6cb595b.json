@@ -1,0 +1,57 @@
+{
+ "doc_id": "947d191ac6cb595b",
+ "source": "cosmorning",
+ "source_name": "코스모닝",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.cosmorning.com/news/article.html?no=54141",
+ "title": "‘차갑거나 뜨겁거나’ 블루블랙·애쉬브라운 뜬다",
+ "summary": "블루블랙, 애쉬브라운, 로지브라운, 팬지브라운. 2027년 봄과 여름을 수놓을 헤어 컬러다. 로레알프로페셔널이 2027년 봄·여름 헤어 컬러 트렌드를 공개했다. 4일 그랜드하얏트서울에서 열린 주한프랑스상공회의소(FKCCI) 갈라에서다. 이번 행사는 한불 수교 140주년과 FKCCI 창립 40주년을 기념해…",
+ "published_at": "2026-12-08T17:35:16+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "hair",
+  "event_type": "market_trend",
+  "countries": [
+   "KR",
+   "FR"
+  ],
+  "brands": [
+   "로레알프로페셔널",
+   "키모우이"
+  ],
+  "companies": [
+   "순시키헤어",
+   "주한프랑스상공회의소"
+  ],
+  "keywords": [
+   "헤어 컬러 트렌드",
+   "헤어쇼",
+   "트렌드 컬러"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "로레알프로페셔널이 블루블랙, 애쉬브라운, 로지브라운, 팬지브라운을 내년 봄여름 헤어 컬러 트렌드로 제시했다.",
+  "key_fact_quote": "내년 봄·여름 유행 색은 블루블랙, 애쉬브라운, 로지브라운, 팬지브라운 등 4가지로 제시됐다.",
+  "events": [
+   {
+    "name": "주한프랑스상공회의소(FKCCI) 갈라",
+    "start_date": "2026-12-04",
+    "end_date": null,
+    "place": "그랜드하얏트서울",
+    "quote": "4일 그랜드하얏트서울에서 열린 주한프랑스상공회의소(FKCCI) 갈라에서다."
+   }
+  ],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-08T21:33:09+00:00",
+ "had_body": true
+}

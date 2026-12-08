@@ -1,0 +1,45 @@
+{
+ "doc_id": "0f8d5ad18810c705",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.fashionbiz.co.kr/article/231700",
+ "title": "‘선’ 넘는 K뷰티 …럭셔리 백화점부터 미군까지 도장 깨기",
+ "summary": "온라인몰과 대형 뷰티 편집숍을 중심으로 미국 시장에 자리 잡은 K뷰티 가 이제는 미군 기지, 프리미엄 백화점까지 주 무대를 넓혀가고 있다. 식품의약품안전처에 따르면 2026년 3분기 누적 국내 화장품 수출 액은...",
+ "published_at": "2026-12-08T16:08:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR",
+   "US"
+  ],
+  "brands": [],
+  "companies": [
+   "식품의약품안전처"
+  ],
+  "keywords": [
+   "K뷰티 수출",
+   "미국 시장",
+   "유통 채널 확대"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "미국 시장에 자리 잡은 K뷰티가 미군 기지와 프리미엄 백화점으로 판로를 넓히고 있다.",
+  "key_fact_quote": "온라인몰과 대형 뷰티 편집숍을 중심으로 미국 시장에 자리 잡은 K뷰티 가 이제는 미군 기지, 프리미엄 백화점까지 주 무대를 넓혀가고 있다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-08T21:33:09+00:00",
+ "had_body": false
+}

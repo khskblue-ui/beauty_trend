@@ -1,0 +1,107 @@
+{
+ "doc_id": "ed4a80c46a1d5600",
+ "source": "cosinkorea",
+ "source_name": "코스인코리아",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "http://www.cosinkorea.com/news/article.html?no=58895",
+ "title": "에이피알, 메디큐브 국내 약국 유통망 100여 곳 확대 추진·외국인 K뷰티 수요 공략",
+ "summary": "[코스인코리아닷컴 길태윤 기자] 글로벌 뷰티 기업 에이피알(대표 김병훈)이 외국인 관광객의 K뷰티 소비 채널로 주목받고 있는 국내 약국에 메디큐브 입점을 확대해 12월 중 전국 100여 곳의 유통망을 확보할 계획이라고 8일 밝혔다. 에이피알은 기존 기업 간 거래(B2B) 방식으로 운영하던 약국 유통을…",
+ "published_at": "2026-12-08T13:36:05+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "메디큐브"
+  ],
+  "companies": [
+   "에이피알",
+   "코스트코"
+  ],
+  "keywords": [
+   "약국 유통",
+   "외국인 관광객",
+   "K뷰티",
+   "오프라인 유통"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "제로모공패드",
+    "brand": "메디큐브",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "PDRN 핑크 펩타이드 앰플",
+    "brand": "메디큐브",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "PDRN 핑크 콜라겐 볼륨 멀티밤",
+    "brand": "메디큐브",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "PDRN 콜라겐 괄사 넥 링클 크림",
+    "brand": "메디큐브",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "에이지알(AGE-R)",
+    "brand": "메디큐브",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "에이피알이 외국인 관광객 수요에 맞춰 메디큐브의 국내 약국 입점처를 전국으로 넓힐 계획이다.",
+  "key_fact_quote": "글로벌 뷰티 기업 에이피알(대표 김병훈)이 외국인 관광객의 K뷰티 소비 채널로 주목받고 있는 국내 약국에 메디큐브 입점을 확대해 12월 중 전국 100여 곳의 유통망을 확보할 계획이라고 8일 밝혔다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "PDRN",
+    "quote": "약국에서 판매하는 메디큐브 제품은 기존 국내외 시장에서 인기를 얻은 '제로모공패드'와 'PDRN 핑크 펩타이드 앰플'을 비롯해 국내 일반 오프라인 유통채널에서는 접하기 어려웠던 제품까지 포함한다."
+   },
+   {
+    "name": "펩타이드",
+    "quote": "약국에서 판매하는 메디큐브 제품은 기존 국내외 시장에서 인기를 얻은 '제로모공패드'와 'PDRN 핑크 펩타이드 앰플'을 비롯해 국내 일반 오프라인 유통채널에서는 접하기 어려웠던 제품까지 포함한다."
+   },
+   {
+    "name": "콜라겐",
+    "quote": "대표적으로 'PDRN 핑크 콜라겐 볼륨 멀티밤'과 'PDRN 콜라겐 괄사 넥 링클 크림' 등을 선보이고 있으며"
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-08T21:33:09+00:00",
+ "had_body": true
+}

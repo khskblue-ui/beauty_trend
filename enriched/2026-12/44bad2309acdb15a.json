@@ -1,0 +1,65 @@
+{
+ "doc_id": "44bad2309acdb15a",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612080124&t=NN",
+ "title": "닥터 리쥬올 ‘PDRN 립 세럼’, 바로팜 립 케어 카테고리 판매 1위 기록",
+ "summary": "도넛형 실리콘 팁을 적용한 튜브형태로 제작됐으며, 인공 향료 ·파라벤·색소를 넣지 않았다. 용량은 10ml이다. 인체적용시험에서 1회 사용 후 입술 각질 70% 개선, 입술 수분 53% 개선 수치를 나타냈다고 회사는...",
+ "published_at": "2026-12-08T15:11:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "향료",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "닥터 리쥬올"
+  ],
+  "companies": [
+   "바로팜"
+  ],
+  "keywords": [
+   "립 케어",
+   "PDRN 화장품",
+   "무향료 제품"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "PDRN 립 세럼",
+    "brand": "닥터 리쥬올",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "닥터 리쥬올 PDRN 립 세럼이 바로팜 립 케어 카테고리 판매 1위를 기록했다.",
+  "key_fact_quote": "닥터 리쥬올 ‘PDRN 립 세럼’, 바로팜 립 케어 카테고리 판매 1위 기록",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "PDRN",
+    "quote": "닥터 리쥬올 ‘PDRN 립 세럼’, 바로팜 립 케어 카테고리 판매 1위 기록"
+   },
+   {
+    "name": "파라벤",
+    "quote": "도넛형 실리콘 팁을 적용한 튜브형태로 제작됐으며, 인공 향료 ·파라벤·색소를 넣지 않았다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-08T21:33:09+00:00",
+ "had_body": false
+}

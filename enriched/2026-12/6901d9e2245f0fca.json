@@ -1,0 +1,55 @@
+{
+ "doc_id": "6901d9e2245f0fca",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.slist.kr/news/articleView.html?idxno=788237",
+ "title": "정샘물 뷰티 '신상 BB 인기몰이'…엘로리아 '홀리데이 캠페인'",
+ "summary": "뷰티 브랜드 정샘물의 신제품 '에센셜 스킨 누더 리커버 BB'가 소비자들의 관심을 모으는 가운데 라벤더 컬러가 특히 높은 호응을 얻고 있다. 사진=정샘물 지난 10월 출시 된 '에센셜 스킨 누더 리커버 BB'는 기존 BB 제품의...",
+ "published_at": "2026-12-08T23:26:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "뷰티 신제품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "makeup",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "정샘물",
+   "엘로리아"
+  ],
+  "companies": [],
+  "keywords": [
+   "BB크림",
+   "홀리데이 캠페인",
+   "컬러 베이스"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "에센셜 스킨 누더 리커버 BB",
+    "brand": "정샘물",
+    "launch_date": "2026-10",
+    "launch_status": "launched",
+    "launch_quote": "지난 10월 출시 된 '에센셜 스킨 누더 리커버 BB'는 기존 BB 제품의",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "정샘물의 신제품 에센셜 스킨 누더 리커버 BB가 소비자 관심을 모으고 있다.",
+  "key_fact_quote": "뷰티 브랜드 정샘물의 신제품 '에센셜 스킨 누더 리커버 BB'가 소비자들의 관심을 모으는 가운데 라벤더 컬러가 특히 높은 호응을 얻고 있다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-08T21:33:09+00:00",
+ "had_body": false
+}

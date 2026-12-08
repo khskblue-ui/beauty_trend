@@ -1,0 +1,44 @@
+{
+ "doc_id": "f45f08cbaa36bdf3",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612041109395480108827",
+ "title": "[더벨][뷰티 디바이스 2라운드] 화장품 부터 선보인 가전기업…앳홈 ‘톰...",
+ "summary": "이듬해에는 물방울 초음파를 활용한 피부관리기를 출시 하며 화장품 과 디바이스를 결합한 사업 모델을 구축했다. 앳홈은 브랜드를 준비와 첫 디바이스 출시 까지 2년여 가량의 시간을 들였다. 생활가전 사업에서 쌓은...",
+ "published_at": "2026-12-08T07:02:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "앳홈"
+  ],
+  "keywords": [
+   "뷰티 디바이스",
+   "홈케어 기기",
+   "화장품 디바이스 결합"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "가전기업 앳홈이 화장품을 먼저 선보인 뒤 피부관리기를 내며 화장품과 디바이스를 결합한 사업 모델을 만들었다.",
+  "key_fact_quote": "이듬해에는 물방울 초음파를 활용한 피부관리기를 출시 하며 화장품 과 디바이스를 결합한 사업 모델을 구축했다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-08T21:33:09+00:00",
+ "had_body": false
+}

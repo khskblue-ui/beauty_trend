@@ -1,0 +1,51 @@
+{
+ "doc_id": "032798b7c876ee0d",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://news.mtn.co.kr/article/2026120810534083730",
+ "title": "아침 공복부터 잠들기 전까지…이너 뷰티 시장, '하루 한 포' 루틴 경쟁",
+ "summary": "제안했다. 신제품 에는 1787년부터 발사믹 제조 전통을 이어온 이탈리아 폰티(PONTI)의 레드 발사믹과 스페인산... 이번 식전용 제품 출시 로 시간대별 웰니스 라인업을 완성했다.글로벌 웰니스 그룹 더퓨처의 이너 뷰티 브랜드...",
+ "published_at": "2026-12-08T10:54:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "뷰티 신제품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "other",
+  "event_type": "market_trend",
+  "countries": [
+   "KR",
+   "IT",
+   "ES"
+  ],
+  "brands": [],
+  "companies": [
+   "더퓨처"
+  ],
+  "keywords": [
+   "이너 뷰티",
+   "웰니스",
+   "하루 한 포 루틴"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "이너 뷰티 시장에서 시간대별로 먹는 제품을 내놓는 루틴 경쟁이 벌어지고 있다.",
+  "key_fact_quote": "이번 식전용 제품 출시 로 시간대별 웰니스 라인업을 완성했다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "레드 발사믹",
+    "quote": "신제품 에는 1787년부터 발사믹 제조 전통을 이어온 이탈리아 폰티(PONTI)의 레드 발사믹과 스페인산"
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-08T21:33:09+00:00",
+ "had_body": false
+}

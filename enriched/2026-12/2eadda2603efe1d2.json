@@ -1,0 +1,57 @@
+{
+ "doc_id": "2eadda2603efe1d2",
+ "source": "cosmeticsbusiness",
+ "source_name": "Cosmetics Business",
+ "group": "global_trade",
+ "lang": "en",
+ "url": "https://www.cosmeticsbusiness.com/lumson-korf-meeting-of-two-italian-excellences",
+ "title": "Lumson & Korff: Meeting of two Italian excellences in the new face serum",
+ "summary": "Supreme Pro Face Serum is the outcome of a successful collaboration between two Italian excellences. On one side, Korff, the functional cosmetic brand, certified B-Corp since 2024 and part of Instituto Ganassini, and on the other, Lumson, leader in primary cosmetic packaging. Two companies that share the pursuit of outstanding quality and scientific expertise and rigour",
+ "published_at": "2026-12-09T00:33:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "headline",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "product_launch",
+  "countries": [
+   "IT"
+  ],
+  "brands": [
+   "Korff"
+  ],
+  "companies": [
+   "Lumson",
+   "Instituto Ganassini"
+  ],
+  "keywords": [
+   "화장품 패키징",
+   "페이스 세럼",
+   "B-Corp 인증"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "Supreme Pro Face Serum",
+    "brand": "Korff",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "코르프와 룸손이 협업해 페이스 세럼을 만들었다.",
+  "key_fact_quote": "Supreme Pro Face Serum is the outcome of a successful collaboration between two Italian excellences.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-08T21:33:09+00:00",
+ "had_body": false
+}

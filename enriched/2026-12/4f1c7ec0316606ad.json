@@ -1,0 +1,56 @@
+{
+ "doc_id": "4f1c7ec0316606ad",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.press9.kr/news/articleView.html?idxno=87878",
+ "title": "제네셀, 日 기술 접목 뷰티 브랜드 '셀앤레브' 공개",
+ "summary": "제네셀이 일본의 재생의료 기술과 국내 화장품 개발 역량을 결합해 프리미엄 뷰티 시장에 진출한다.... 제네셀은 내년 3월 셀앤레브의 정식 출시 를 목표로 제품 개발과 사업 인프라 구축을 진행 중이다. 주희석 제네셀...",
+ "published_at": "2026-12-08T11:02:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "product_launch",
+  "countries": [
+   "KR",
+   "JP"
+  ],
+  "brands": [
+   "셀앤레브"
+  ],
+  "companies": [
+   "제네셀"
+  ],
+  "keywords": [
+   "재생의료 화장품",
+   "프리미엄 뷰티"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "셀앤레브",
+    "brand": "셀앤레브",
+    "launch_date": "2027-03",
+    "launch_status": "upcoming",
+    "launch_quote": "제네셀은 내년 3월 셀앤레브의 정식 출시 를 목표로 제품 개발과 사업 인프라 구축을 진행 중이다.",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "제네셀이 일본 재생의료 기술을 접목한 뷰티 브랜드로 프리미엄 뷰티 시장에 진출한다.",
+  "key_fact_quote": "제네셀이 일본의 재생의료 기술과 국내 화장품 개발 역량을 결합해 프리미엄 뷰티 시장에 진출한다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-08T21:33:09+00:00",
+ "had_body": false
+}

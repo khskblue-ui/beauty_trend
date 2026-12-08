@@ -1,0 +1,52 @@
+{
+ "doc_id": "bde25d7c4a2a1d85",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100742",
+ "title": "(사)한메직협, 아시아모델어워즈·서울모델페스티벌 바디페인팅 갈라쇼",
+ "summary": "(사)아시아모델페스티벌조직위원회(회장 양의식)이 주최한 ‘제21회 2026 아시아모델페스티벌 아시아모델어워즈’에서 (사)한국메이크업전문가직업교류협회(한메직협, 회장 안미려)는 판타지 바디페인팅 갈라쇼 ‘동강을 품은 왕’을 선보여 관객들의 뜨거운 호응을 얻었다.협회는 이어 11월 23일 서울 광화문광장 세종대왕 동상 앞에서 열린 ‘서울모델페스티벌 2026’ 개막행사에서 ‘동강을 품은 왕’과 ‘명성황후’ 두 작품을 선보였다. 두 공연은 바디페인팅과 의상, 음악, 무용을 통해 한국의 역사적 이야기를 무대에 담았다.동강을 품은 왕’은 강원",
+ "published_at": "2026-12-03T10:21:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "makeup",
+  "event_type": "event",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "(사)한국메이크업전문가직업교류협회",
+   "(사)아시아모델페스티벌조직위원회"
+  ],
+  "keywords": [
+   "바디페인팅",
+   "뷰티 아트 공연"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "한메직협이 아시아모델어워즈와 서울모델페스티벌에서 바디페인팅 갈라쇼를 선보였다.",
+  "key_fact_quote": "협회는 이어 11월 23일 서울 광화문광장 세종대왕 동상 앞에서 열린 ‘서울모델페스티벌 2026’ 개막행사에서 ‘동강을 품은 왕’과 ‘명성황후’ 두 작품을 선보였다.",
+  "events": [
+   {
+    "name": "서울모델페스티벌 2026",
+    "start_date": "2026-11-23",
+    "end_date": null,
+    "place": "서울 광화문광장 세종대왕 동상 앞",
+    "quote": "협회는 이어 11월 23일 서울 광화문광장 세종대왕 동상 앞에서 열린 ‘서울모델페스티벌 2026’ 개막행사에서 ‘동강을 품은 왕’과 ‘명성황후’ 두 작품을 선보였다."
+   }
+  ],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-08T21:33:09+00:00",
+ "had_body": true
+}

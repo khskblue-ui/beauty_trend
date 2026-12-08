@@ -1,0 +1,57 @@
+{
+ "doc_id": "c432a86c90bae6f6",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.edaily.co.kr/News/Read?newsId=02538726645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+ "title": "스페클립스, 북미 진출 첫해 매출 90억…올해 외형 2.5배 성장 전망",
+ "summary": "수출 확대를 이끈 것은 자체 개발한 레이저 기반 피부 미용·치료 의료기기다. 스페클립스는 올해 초 미국 식품의약국(FDA)으로부터 피코초 레이저 의료기기 ‘피코케이’(PICO- K )와 나노초 레이저 의료기기...",
+ "published_at": "2026-12-08T11:06:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "other",
+  "event_type": "business",
+  "countries": [
+   "US",
+   "KR"
+  ],
+  "brands": [
+   "피코케이"
+  ],
+  "companies": [
+   "스페클립스"
+  ],
+  "keywords": [
+   "피부 미용 의료기기",
+   "레이저",
+   "북미 진출"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "피코케이",
+    "brand": null,
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "스페클립스가 자체 개발한 레이저 피부 미용 의료기기로 북미 수출을 늘리고 있다.",
+  "key_fact_quote": "수출 확대를 이끈 것은 자체 개발한 레이저 기반 피부 미용·치료 의료기기다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-08T21:33:09+00:00",
+ "had_body": false
+}

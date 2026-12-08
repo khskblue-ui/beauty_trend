@@ -1,0 +1,58 @@
+{
+ "doc_id": "338016d809466805",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=212727",
+ "title": "아모레 美 아마존 행사 매출… K뷰티 판매 경쟁 지속",
+ "summary": "일리윤의 '세라마이드 아토 집중 크림'은 약 30만개 판매돼 뷰티 ·퍼스널케어 전체 3위에 올랐다. 미쟝센의... 수출 통계에서도 관련 품목의 증가세가 확인된다. 2026년 상반기 국내 헤어케어 제품의 미국 수출 액은 7704만...",
+ "published_at": "2026-12-08T10:52:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR",
+   "US"
+  ],
+  "brands": [
+   "일리윤",
+   "미쟝센"
+  ],
+  "companies": [
+   "아모레"
+  ],
+  "keywords": [
+   "미국 아마존",
+   "K-뷰티 수출",
+   "헤어케어"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "세라마이드 아토 집중 크림",
+    "brand": "일리윤",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "일리윤의 대표 크림이 미국 아마존 행사에서 뷰티 전체 상위권에 올랐다.",
+  "key_fact_quote": "일리윤의 '세라마이드 아토 집중 크림'은 약 30만개 판매돼 뷰티 ·퍼스널케어 전체 3위에 올랐다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-08T21:33:09+00:00",
+ "had_body": false
+}

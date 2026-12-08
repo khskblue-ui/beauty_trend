@@ -1,0 +1,57 @@
+{
+ "doc_id": "e959548fafb75d52",
+ "source": "thebk",
+ "source_name": "뷰티경제",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.thebk.co.kr/news/articleView.html?idxno=313311",
+ "title": "K-뷰티, 한류 넘어 글로벌 시장 안착...수출 1조 달러 시대 견인",
+ "summary": "뷰티 등 K-소비재가 한류 팬층 중심의 국지적 소비를 넘어 글로벌 대형 유통망의 정규 판매 상품으로 자리 잡으며 수출 다변화를 이끄는 차세대 성장 동력으로 부상하고 있다는 진단이 나왔다.산업통상자원부와 대한무역투자진흥공사(KOTRA)는 8일 서울 강남구 파르나스호텔에서 ‘2027 세계시장 진출전략 설명회’를 개최하고 K-소비재를 수출 1조 달러 시대를 이끌 핵심 분야로 제시했다.KOTRA 10개 해외지역본부장은 ‘인공지능 전환(AX)’, ‘현지화’, ‘K-소비재’를 2027년 세계시장 진출을 위한 3대 핵심 키워드로 선정하고 권역별",
+ "published_at": "2026-12-08T15:52:36+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR",
+   "US",
+   "CN",
+   "IN"
+  ],
+  "brands": [],
+  "companies": [
+   "KOTRA",
+   "월마트"
+  ],
+  "keywords": [
+   "K-소비재 수출",
+   "수출 다변화",
+   "현지화",
+   "글로벌 유통망 입점"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "K-뷰티 등 K-소비재가 글로벌 대형 유통망의 정규 판매 상품으로 자리 잡으며 수출 다변화의 성장 동력으로 떠오르고 있다는 진단이 나왔다.",
+  "key_fact_quote": "뷰티 등 K-소비재가 한류 팬층 중심의 국지적 소비를 넘어 글로벌 대형 유통망의 정규 판매 상품으로 자리 잡으며 수출 다변화를 이끄는 차세대 성장 동력으로 부상하고 있다는 진단이 나왔다.",
+  "events": [
+   {
+    "name": "2027 세계시장 진출전략 설명회",
+    "start_date": "2026-12-08",
+    "end_date": null,
+    "place": "서울 강남구 파르나스호텔",
+    "quote": "산업통상자원부와 대한무역투자진흥공사(KOTRA)는 8일 서울 강남구 파르나스호텔에서 ‘2027 세계시장 진출전략 설명회’를 개최하고 K-소비재를 수출 1조 달러 시대를 이끌 핵심 분야로 제시했다."
+   }
+  ],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-08T21:33:09+00:00",
+ "had_body": true
+}

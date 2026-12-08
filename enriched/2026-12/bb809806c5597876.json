@@ -1,0 +1,44 @@
+{
+ "doc_id": "bb809806c5597876",
+ "source": "wwd",
+ "source_name": "WWD Beauty",
+ "group": "global_trade",
+ "lang": "en",
+ "url": "https://wwd.com/beauty-industry-news/skin-care/cppe-acquires-switzerlands-forever-institut-switzerland-1239484931/",
+ "title": "CPPE Acquires Switzerland’s Forever Institut",
+ "summary": "The move is to fuel expansion — both organic and external — of the institute run by the Polla family.",
+ "published_at": "2026-12-09T00:47:58+09:00",
+ "date_source": "feed",
+ "evidence_grade": "headline",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "CH"
+  ],
+  "brands": [],
+  "companies": [
+   "CPPE",
+   "Forever Institut"
+  ],
+  "keywords": [
+   "인수합병",
+   "사업 확장"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "CPPE가 스위스의 Forever Institut를 인수했다.",
+  "key_fact_quote": "CPPE Acquires Switzerland’s Forever Institut",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-08T21:33:09+00:00",
+ "had_body": false
+}

@@ -1,0 +1,93 @@
+{
+ "doc_id": "b27666097281ffbb",
+ "source": "cosinkorea",
+ "source_name": "코스인코리아",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "http://www.cosinkorea.com/news/article.html?no=58890",
+ "title": "연구개발 × 엔지니어링= 수율 극대화... ‘원료 국산화 사업’에 청신호",
+ "summary": "[코스인코리아닷컴 권태흥 기자]아마존 과학분야 베스트셀러 ‘공기의 연금술’에는 연구(Ramp;D)와 엔지니어링(engineering)의 성공 조건을 파악할 수 있다. 즉 하버는 암모니아 반응을 증명했고, 보슈는 생산을 증명했다는 점이다. 우리나라 화장품 원료의 “실험실에서 공장까지, 상용…",
+ "published_at": "2026-12-08T09:39:34+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "ingredient",
+  "event_type": "ingredient",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "대한화장품산업연구원",
+   "엘씨에스바이오텍",
+   "케어젠",
+   "지에프씨생명과학",
+   "현대바이오랜드",
+   "수이케이",
+   "한농화성",
+   "에이치앤에이파마켐"
+  ],
+  "keywords": [
+   "원료 국산화",
+   "화장품 원료",
+   "수입 대체",
+   "원료 양산"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "대한화장품산업연구원이 화장품 원료 국산화 지원 사업 성과를 공유하는 세미나를 열었다.",
+  "key_fact_quote": "대한화장품산업연구원이 전개하는 원료 국산화 지원 사업 은 “국내 기업이 개발한 화장품 원료를 양산하고, 제조사와 해외 바이어가 요구하는 효능·안전성·품질 자료를 확보”하는 목적이다.",
+  "events": [
+   {
+    "name": "K-Beauty 원료 산업 경쟁력 강화 세미나",
+    "start_date": "2026-12-07",
+    "end_date": null,
+    "place": "COEX 컨퍼런스룸",
+    "quote": "우리나라 화장품 원료의 “실험실에서 공장까지, 상용화”를 지원하는 ‘K-Beauty 원료 산업 경쟁력 강화 세미나가 12월 7일 COEX 컨퍼런스룸에서 대한화장품산업연구원(원장 조신행) 주최로 열렸다."
+   }
+  ],
+  "ingredients": [
+   {
+    "name": "세라마이드",
+    "quote": "세라마이드와 펩타이드 사례는 개발한 원료를 양산하는 단계, 카보머 사례는 포장과 품질관리 체계를 갖추는 단계를 보여준다."
+   },
+   {
+    "name": "펩타이드",
+    "quote": "세라마이드와 펩타이드 사례는 개발한 원료를 양산하는 단계, 카보머 사례는 포장과 품질관리 체계를 갖추는 단계를 보여준다."
+   },
+   {
+    "name": "카보머",
+    "quote": "세라마이드와 펩타이드 사례는 개발한 원료를 양산하는 단계, 카보머 사례는 포장과 품질관리 체계를 갖추는 단계를 보여준다."
+   },
+   {
+    "name": "CG-Follicare",
+    "quote": "케어젠: 손상모 관리용 펩타이드 CG-Follicare 대량생산 시스템 고도화"
+   },
+   {
+    "name": "PDRN",
+    "quote": "현대바이오랜드는 PDRN·엑소좀류 제조 역량 확보를 추진했다."
+   },
+   {
+    "name": "엑소좀",
+    "quote": "현대바이오랜드는 PDRN·엑소좀류 제조 역량 확보를 추진했다."
+   },
+   {
+    "name": "참당귀",
+    "quote": "수이케이는 국내 자생식물을 대상으로 참당귀 기반 원료 개발 사례를 공개했다."
+   },
+   {
+    "name": "기능성 마이크로캡슐",
+    "quote": "인캡슐레이션 전문기업 에이치앤에이파마켐은 '화장품용 기능성 마이크로캡슐 생산설비 구축'으로"
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-08T21:33:09+00:00",
+ "had_body": true
+}

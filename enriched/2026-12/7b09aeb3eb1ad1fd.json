@@ -1,0 +1,52 @@
+{
+ "doc_id": "7b09aeb3eb1ad1fd",
+ "source": "wwd",
+ "source_name": "WWD Beauty",
+ "group": "global_trade",
+ "lang": "en",
+ "url": "https://wwd.com/beauty-industry-news/skin-care/kirsten-kjaer-weis-new-botanical-brand-edith-1239479516/",
+ "title": "Kirsten Kjær Weis Returns to Beauty With New Botanical Brand Edith",
+ "summary": "Inspired by her Danish roots, clean beauty pioneer Kirsten Kjær Weis introduces Edith, a botanical-focused brand starting with a luxurious facial oil, Sovereign, as she embarks on a new chapter.",
+ "published_at": "2026-12-08T14:01:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "headline",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "product_launch",
+  "countries": [],
+  "brands": [
+   "Edith"
+  ],
+  "companies": [],
+  "keywords": [
+   "클린 뷰티",
+   "보태니컬 스킨케어",
+   "페이셜 오일"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "Sovereign",
+    "brand": "Edith",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "Inspired by her Danish roots, clean beauty pioneer Kirsten Kjær Weis introduces Edith, a botanical-focused brand starting with a luxurious facial oil, Sovereign, as she embarks on a new chapter.",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "클린 뷰티 선구자 Kirsten Kjær Weis가 보태니컬 브랜드 Edith를 페이셜 오일 Sovereign으로 시작했다.",
+  "key_fact_quote": "Inspired by her Danish roots, clean beauty pioneer Kirsten Kjær Weis introduces Edith, a botanical-focused brand starting with a luxurious facial oil, Sovereign, as she embarks on a new chapter.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-08T21:33:09+00:00",
+ "had_body": false
+}

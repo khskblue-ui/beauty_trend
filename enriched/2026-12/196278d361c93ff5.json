@@ -1,0 +1,51 @@
+{
+ "doc_id": "196278d361c93ff5",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.medisobizanews.com/news/articleView.html?idxno=145269",
+ "title": "제네셀, 레이저피부모발학회서 뷰티브랜드 '셀앤레브' 공개",
+ "summary": "하이엔드 뷰티 브랜드 다. 2027년 3월 셀앤레브의 정식 론칭 을 앞둔 제네셀은 이번 학술대회에서 핵심 원료인 인체 골수 유래 체성 줄기세포 배양상청액 'HLSI071'의 기술적 차별성과 피부미용 분야에서의 활용...",
+ "published_at": "2026-12-08T16:10:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "뷰티 브랜드 론칭",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "셀앤레브"
+  ],
+  "companies": [
+   "제네셀"
+  ],
+  "keywords": [
+   "줄기세포 배양액",
+   "하이엔드 뷰티",
+   "피부미용"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "제네셀이 레이저피부모발학회에서 하이엔드 뷰티 브랜드 셀앤레브와 핵심 원료를 공개했다.",
+  "key_fact_quote": "2027년 3월 셀앤레브의 정식 론칭 을 앞둔 제네셀은 이번 학술대회에서 핵심 원료인 인체 골수 유래 체성 줄기세포 배양상청액 'HLSI071'의 기술적 차별성과 피부미용 분야에서의 활용",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "인체 골수 유래 체성 줄기세포 배양상청액 'HLSI071'",
+    "quote": "2027년 3월 셀앤레브의 정식 론칭 을 앞둔 제네셀은 이번 학술대회에서 핵심 원료인 인체 골수 유래 체성 줄기세포 배양상청액 'HLSI071'의 기술적 차별성과 피부미용 분야에서의 활용"
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-08T21:33:09+00:00",
+ "had_body": false
+}

@@ -1,0 +1,45 @@
+{
+ "doc_id": "ccb1ac088bbd96ab",
+ "source": "cosmeticsbusiness",
+ "source_name": "Cosmetics Business",
+ "group": "global_trade",
+ "lang": "en",
+ "url": "https://www.cosmeticsbusiness.com/is-revlon-seeking-1-5-billion-debt-refinancing",
+ "title": "Is Revlon seeking $1.5 billion debt refinancing?",
+ "summary": "Revlon, the owner of Elizabeth Arden, has seen a turbulent few years, after falling into administration in June 2022, before exiting bankruptcy a year later in May 2023",
+ "published_at": "2026-12-08T21:30:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "headline",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "US"
+  ],
+  "brands": [
+   "Elizabeth Arden"
+  ],
+  "companies": [
+   "Revlon"
+  ],
+  "keywords": [
+   "부채 재융자",
+   "기업 재무"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "엘리자베스 아덴을 보유한 레브론이 파산 절차를 벗어난 뒤 부채 재융자를 추진하는지 거론되고 있다.",
+  "key_fact_quote": "Revlon, the owner of Elizabeth Arden, has seen a turbulent few years, after falling into administration in June 2022, before exiting bankruptcy a year later in May 2023",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-08T21:33:09+00:00",
+ "had_body": false
+}

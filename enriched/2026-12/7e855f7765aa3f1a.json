@@ -1,0 +1,50 @@
+{
+ "doc_id": "7e855f7765aa3f1a",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.mk.co.kr/article/12229183",
+ "title": "한국인은 암내·체취 없다지만…K 향수 도 이제 뜰 차례 됐다는데",
+ "summary": "국내 니치 향수 브랜드 본투스탠드아웃도 지난해 미국 소비재 전문 투자사 터치캐피털과 로레알그룹 산하 벤처펀드에서 투자를 유치했다. 국내 뷰티업체 시가총액 1위 업체인 에이피알은 향수 브랜드 포맨트의 대표...",
+ "published_at": "2026-12-08T18:07:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "니치 향수",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "fragrance",
+  "event_type": "market_trend",
+  "countries": [
+   "KR",
+   "US"
+  ],
+  "brands": [
+   "본투스탠드아웃",
+   "포맨트"
+  ],
+  "companies": [
+   "터치캐피털",
+   "로레알그룹",
+   "에이피알"
+  ],
+  "keywords": [
+   "니치 향수",
+   "K-향수",
+   "향수 브랜드 투자"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "국내 니치 향수 브랜드가 해외 투자를 유치하는 등 K-향수가 주목받고 있다.",
+  "key_fact_quote": "국내 니치 향수 브랜드 본투스탠드아웃도 지난해 미국 소비재 전문 투자사 터치캐피털과 로레알그룹 산하 벤처펀드에서 투자를 유치했다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-08T21:33:09+00:00",
+ "had_body": false
+}

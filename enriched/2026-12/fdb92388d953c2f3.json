@@ -1,0 +1,61 @@
+{
+ "doc_id": "fdb92388d953c2f3",
+ "source": "premiumbeautynews",
+ "source_name": "Premium Beauty News",
+ "group": "global_trade",
+ "lang": "en",
+ "url": "https://www.premiumbeautynews.com/en/the-coty-fragrance-club-offers,28663",
+ "title": "“The Coty Fragrance Club offers stories to tell”, Guerric de Beauregard",
+ "summary": "Taking their cue from fragrance clubs which emerged on American university campuses and in China, major market players are striving to forge a direct connection with fragrance lovers. Following in the footsteps of the event organized by O Boticário in Grasse last July, Coty brought together experts and content creators on October 15th and 16th. Guerric de Beauregard, VP Global Communication Fragrance & Skincare of the Group, sheds light on the origins and future of the Coty Fragrance... - Companies & industry / A la une",
+ "published_at": "2026-12-08T15:42:13+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "fragrance",
+  "event_type": "event",
+  "countries": [
+   "FR"
+  ],
+  "brands": [
+   "Boss",
+   "Burberry",
+   "Jil Sander",
+   "Etro",
+   "Chloé",
+   "Infiniment Coty"
+  ],
+  "companies": [
+   "Coty",
+   "O Boticário"
+  ],
+  "keywords": [
+   "향수 클럽",
+   "콘텐츠 크리에이터",
+   "커뮤니티 마케팅",
+   "니치 향수"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "코티가 향수 전문 콘텐츠 크리에이터를 모은 코티 프래그런스 클럽을 파리에서 처음 열고 확대를 계획하고 있다.",
+  "key_fact_quote": "For its first edition, the Coty Fragrance Club brought together 25 content creators from seven markets as part of a two-day immersive programme in Paris.",
+  "events": [
+   {
+    "name": "Coty Fragrance Club",
+    "start_date": "2026-10-15",
+    "end_date": "2026-10-16",
+    "place": "Paris",
+    "quote": "Following in the footsteps of the event organized by O Boticário in Grasse last July, Coty brought together experts and content creators on October 15th and 16th."
+   }
+  ],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-08T21:33:09+00:00",
+ "had_body": true
+}

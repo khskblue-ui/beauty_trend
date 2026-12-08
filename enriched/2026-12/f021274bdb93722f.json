@@ -1,0 +1,44 @@
+{
+ "doc_id": "f021274bdb93722f",
+ "source": "wwd",
+ "source_name": "WWD Beauty",
+ "group": "global_trade",
+ "lang": "en",
+ "url": "https://wwd.com/beauty-industry-news/beauty-features/beauty-cyber-five-social-media-report-1239480714/",
+ "title": "The Social Media Report: How Beauty Performed During the Cyber Five",
+ "summary": "Beauty generated $196 million in earned media value during the five-day sale period, according to data from Nectar.",
+ "published_at": "2026-12-08T14:00:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "headline",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "US"
+  ],
+  "brands": [],
+  "companies": [
+   "Nectar"
+  ],
+  "keywords": [
+   "소셜 미디어 성과",
+   "사이버 파이브",
+   "언드 미디어 가치"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "사이버 파이브 할인 기간 뷰티 업계의 언드 미디어 가치가 집계됐다.",
+  "key_fact_quote": "Beauty generated $196 million in earned media value during the five-day sale period, according to data from Nectar.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-08T21:33:09+00:00",
+ "had_body": false
+}

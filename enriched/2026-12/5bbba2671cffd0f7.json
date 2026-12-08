@@ -1,0 +1,45 @@
+{
+ "doc_id": "5bbba2671cffd0f7",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.news2day.co.kr/article/20261208500128",
+ "title": "에이피알 메디큐브, 전국 약국 100여곳 입점 눈앞…외국인 K뷰티 수요 잡...",
+ "summary": "외국인 관광객 약국 소비액 전년 대비 2.9배 증가 약국 전용 화장품 부터 뷰티 디바이스까지 제품군 다각화... 에이피알은 향후 약국 전용 제품을 추가로 출시 하는 등 채널별 특화 제품군을 확대할 예정이다. 에이피알은...",
+ "published_at": "2026-12-08T13:56:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "에이피알"
+  ],
+  "keywords": [
+   "외국인 관광객 수요",
+   "약국 유통",
+   "K뷰티"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "events": [],
+  "ingredients": [],
+  "key_fact": null,
+  "key_fact_quote": null,
+  "dropped": []
+ },
+ "model": null,
+ "prompt_version": "enrich-v3",
+ "copied_from": "8898fa505401f279",
+ "enriched_at": "2026-12-08T21:33:09+00:00",
+ "had_body": false
+}

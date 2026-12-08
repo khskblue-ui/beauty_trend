@@ -1,0 +1,44 @@
+{
+ "doc_id": "7d58c520841437d4",
+ "source": "wwd",
+ "source_name": "WWD Beauty",
+ "group": "global_trade",
+ "lang": "en",
+ "url": "https://wwd.com/beauty-industry-news/skin-care/top-10-skin-care-brands-amazon-medicube-1239479733/",
+ "title": "Who’s Winning the Winter Skin Care Game So Far?",
+ "summary": "Analyzing the top 10 Amazon skin care brands in November, ranked by estimated monthly sales, according to Spate.",
+ "published_at": "2026-12-08T14:00:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "headline",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "market_trend",
+  "countries": [
+   "US"
+  ],
+  "brands": [],
+  "companies": [
+   "Spate",
+   "Amazon"
+  ],
+  "keywords": [
+   "겨울 스킨케어",
+   "아마존 판매 순위"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "스페이트 자료로 지난달 아마존 스킨케어 상위 브랜드를 분석했다.",
+  "key_fact_quote": "Analyzing the top 10 Amazon skin care brands in November, ranked by estimated monthly sales, according to Spate.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-08T21:33:09+00:00",
+ "had_body": false
+}

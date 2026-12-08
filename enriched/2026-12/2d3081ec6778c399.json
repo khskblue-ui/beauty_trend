@@ -1,0 +1,50 @@
+{
+ "doc_id": "2d3081ec6778c399",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.newsian.co.kr/news/articleView.html?idxno=102820",
+ "title": "[유통 포커스] K뷰티 수출 두 달 연속 50%↑…연말 특수에 美 매장까지 ...",
+ "summary": "［뉴시안= 신선경 기자］한국 화장품 수출 이 10월과 11월 두 달 연속 전년 동월 대비 50% 넘게 늘었다.... 오프라인에선 얼타 뷰티 ·타깃·월마트에 입점한 메디큐브가 4분기 코스트코 400개 점포에 모공패드 전용 패키지를...",
+ "published_at": "2026-12-08T14:12:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR",
+   "US"
+  ],
+  "brands": [
+   "메디큐브"
+  ],
+  "companies": [
+   "얼타 뷰티",
+   "타깃",
+   "월마트",
+   "코스트코"
+  ],
+  "keywords": [
+   "K뷰티 수출",
+   "미국 오프라인 유통",
+   "연말 특수"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "한국 화장품 수출이 두 달 연속 전년 대비 크게 늘었다.",
+  "key_fact_quote": "한국 화장품 수출 이 10월과 11월 두 달 연속 전년 동월 대비 50% 넘게 늘었다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-08T21:33:09+00:00",
+ "had_body": false
+}

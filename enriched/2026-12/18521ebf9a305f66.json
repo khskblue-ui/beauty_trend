@@ -1,0 +1,46 @@
+{
+ "doc_id": "18521ebf9a305f66",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.news1.kr/industry/sb-founded/6378662",
+ "title": "K 뷰티 , '유행' 넘어 ' 브랜드 '로 성장…\"현지 공감·진정성이 관건\"",
+ "summary": "일본에서 자신의 이름을 건 브랜드 를 론칭 한 원정요 빗앤붓·원정요 뷰티 대표 역시 \"직접 샘플을 써보며 '다 쓰면 또 살 것인가'를 끊임없이 자문하며 제품을 개발했다\"며 제품 본연의 경쟁력을 강조했다. 이어진...",
+ "published_at": "2026-12-08T09:00:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "뷰티 브랜드 론칭",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR",
+   "JP"
+  ],
+  "brands": [
+   "빗앤붓",
+   "원정요 뷰티"
+  ],
+  "companies": [],
+  "keywords": [
+   "K-뷰티 브랜드화",
+   "일본 시장",
+   "제품 경쟁력"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "일본에서 브랜드를 론칭한 대표가 제품 본연의 경쟁력을 강조했다.",
+  "key_fact_quote": "일본에서 자신의 이름을 건 브랜드 를 론칭 한 원정요 빗앤붓·원정요 뷰티 대표 역시 \"직접 샘플을 써보며 '다 쓰면 또 살 것인가'를 끊임없이 자문하며 제품을 개발했다\"며 제품 본연의 경쟁력을 강조했다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-08T21:33:09+00:00",
+ "had_body": false
+}

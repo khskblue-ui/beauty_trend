@@ -1,0 +1,57 @@
+{
+ "doc_id": "489d4ea84d7348f1",
+ "source": "cosinkorea",
+ "source_name": "코스인코리아",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "http://www.cosinkorea.com/news/article.html?no=58891",
+ "title": "수출기업 해외인증 상담·취득 지원 한곳으로… 2027년 1월 지원센터 출범",
+ "summary": "[코스인코리아닷컴 김민석 기자]수출기업이 해외인증 상담부터 인증 취득까지 한곳에서 지원받을 수 있게 된다. 산업통상부 국가기술표준원은 2027년 1월 한국표준협회에 ‘해외인증지원센터’를 출범시킨다. 여러 기관에 흩어져 있던 지원 기능을 모아 수출기업이 필요한 인증을 확인하고 취득 절차를…",
+ "published_at": "2026-12-08T10:42:35+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "regulation",
+  "event_type": "regulation",
+  "countries": [
+   "KR",
+   "CN",
+   "AE"
+  ],
+  "brands": [],
+  "companies": [
+   "국가기술표준원",
+   "한국표준협회",
+   "코트라",
+   "대한화장품산업연구원"
+  ],
+  "keywords": [
+   "해외인증",
+   "화장품 규제",
+   "수출 지원"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "국가기술표준원이 수출기업의 해외인증 상담과 취득을 한곳에서 돕는 해외인증지원센터를 출범시킨다.",
+  "key_fact_quote": "산업통상부 국가기술표준원은 2027년 1월 한국표준협회에 ‘해외인증지원센터’를 출범시킨다.",
+  "events": [
+   {
+    "name": "해외인증 트렌드 2026",
+    "start_date": "2026-12-07",
+    "end_date": null,
+    "place": "서울 강남구 SETEC 컨벤션센터",
+    "quote": "국표원은 지난 7일 서울 강남구 SETEC 컨벤션센터에서 열린 ‘해외인증 트렌드 2026’에서 이 같은 지원 방향을 밝혔다."
+   }
+  ],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-08T21:33:09+00:00",
+ "had_body": true
+}

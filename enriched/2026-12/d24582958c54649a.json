@@ -1,0 +1,46 @@
+{
+ "doc_id": "d24582958c54649a",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://dealsite.co.kr/articles/174281",
+ "title": "제네셀, 뷰티 브랜드 ‘셀앤레브’ 공개…내년 3월 론칭",
+ "summary": "회사는 내년 3월 정식 론칭 을 목표로 국내 병·의원 네트워크를 중심으로 사업을 확대할 계획이다. 제네셀은 ‘2026 대한레이저피부모발학회(대피모) 추계학술대회’에서 하이엔드 셀 바이오 뷰티 브랜드 ...",
+ "published_at": "2026-12-08T13:56:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "뷰티 브랜드 론칭",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "셀앤레브"
+  ],
+  "companies": [
+   "제네셀"
+  ],
+  "keywords": [
+   "셀 바이오 뷰티",
+   "하이엔드 화장품",
+   "병의원 유통"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "제네셀이 하이엔드 셀 바이오 뷰티 브랜드 셀앤레브를 공개하고 병의원 중심으로 정식 론칭을 준비하고 있다.",
+  "key_fact_quote": "회사는 내년 3월 정식 론칭 을 목표로 국내 병·의원 네트워크를 중심으로 사업을 확대할 계획이다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-08T21:33:09+00:00",
+ "had_body": false
+}

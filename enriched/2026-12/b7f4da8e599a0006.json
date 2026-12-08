@@ -1,0 +1,124 @@
+{
+ "doc_id": "b7f4da8e599a0006",
+ "source": "cosmorning",
+ "source_name": "코스모닝",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.cosmorning.com/news/article.html?no=54144",
+ "title": "“일리윤이 끌고 에스트라가 밀고” AP 美 아마존 톱100",
+ "summary": "아모레퍼시픽그룹이 미국 아마존 블랙프라이데이·사이버먼데이 행사에서 역대 최대 매출을 기록했다. 일리윤·미쟝센 등 더마뷰티·헤어케어 브랜드가 큰 폭의 매출 성장을 거두며 실적을 이끌었다. 아모레퍼시픽그룹은 11월 19일부터 30일까지 열린 행사에서 5개 브랜드가 미국 아마존 뷰티·퍼스널케…",
+ "published_at": "2026-12-08T18:41:23+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "business",
+  "countries": [
+   "US"
+  ],
+  "brands": [
+   "일리윤",
+   "에스트라",
+   "코스알엑스",
+   "라네즈",
+   "미쟝센",
+   "라보에이치",
+   "아윤채",
+   "에뛰드",
+   "이니스프리"
+  ],
+  "companies": [
+   "아모레퍼시픽그룹",
+   "아마존"
+  ],
+  "keywords": [
+   "글로벌 이커머스",
+   "더마뷰티",
+   "헤어케어",
+   "블랙프라이데이"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "세라마이드 아토 집중 크림",
+    "brand": "일리윤",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "아토베리어365 크림",
+    "brand": "에스트라",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "PDRN 엑소좀 스킨플래닝 마스크",
+    "brand": "코스알엑스",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "퍼펙트 세럼",
+    "brand": "미쟝센",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "립 슬리핑 마스크",
+    "brand": "라네즈",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "컬픽스 마스카라",
+    "brand": "에뛰드",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "아모레퍼시픽그룹이 미국 아마존 블랙프라이데이·사이버먼데이 행사에서 역대 최대 매출을 기록했다.",
+  "key_fact_quote": "아모레퍼시픽그룹이 미국 아마존 블랙프라이데이·사이버먼데이 행사에서 역대 최대 매출을 기록했다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "세라마이드",
+    "quote": "일리윤은 ‘세라마이드 아토 집중 크림’이 약 30만 개 판매되며 뷰티·퍼스널케어 전체 3위에 올랐다."
+   },
+   {
+    "name": "PDRN",
+    "quote": "코스알엑스의 신제품 ‘PDRN 엑소좀 스킨플래닝 마스크’는 페이스 마스크 부문 4위를 기록했다."
+   },
+   {
+    "name": "엑소좀",
+    "quote": "코스알엑스의 신제품 ‘PDRN 엑소좀 스킨플래닝 마스크’는 페이스 마스크 부문 4위를 기록했다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-08T21:33:09+00:00",
+ "had_body": true
+}

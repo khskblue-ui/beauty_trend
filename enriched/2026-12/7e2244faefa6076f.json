@@ -1,0 +1,64 @@
+{
+ "doc_id": "7e2244faefa6076f",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.segye.com/newsView/20261208504534?OutUrl=naver",
+ "title": "더마·헤어케어 앞세운 K뷰티…미국 아마존 이어 국내 약국도 공략",
+ "summary": "에스트라의 ‘아토베리어365 크림’도 모이스처라이저 부문 9위를 기록했으며, 코스알엑스의 신제품 ‘PDRN... 먹는 화장품 인 이너뷰티 시장에서도 제품 경쟁이 이어지고 있다. 뷰티·웰니스 기업 에이지엣랩스의...",
+ "published_at": "2026-12-08T10:03:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "market_trend",
+  "countries": [
+   "US",
+   "KR"
+  ],
+  "brands": [
+   "에스트라",
+   "코스알엑스"
+  ],
+  "companies": [
+   "에이지엣랩스"
+  ],
+  "keywords": [
+   "더마 화장품",
+   "헤어케어",
+   "약국 채널",
+   "이너뷰티"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "아토베리어365 크림",
+    "brand": "에스트라",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "K뷰티가 더마와 헤어케어 제품을 앞세워 미국 아마존에 이어 국내 약국 채널도 공략하고 있다.",
+  "key_fact_quote": "에스트라의 ‘아토베리어365 크림’도 모이스처라이저 부문 9위를 기록했으며, 코스알엑스의 신제품 ‘PDRN",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "PDRN",
+    "quote": "에스트라의 ‘아토베리어365 크림’도 모이스처라이저 부문 9위를 기록했으며, 코스알엑스의 신제품 ‘PDRN"
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-08T21:33:09+00:00",
+ "had_body": false
+}

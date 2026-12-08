@@ -1,0 +1,57 @@
+{
+ "doc_id": "c1fcc4ff88b2043c",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.thebigdata.co.kr/view.php?ud=2026120809483019529aeda69934_23",
+ "title": "포뮬라인 ‘레몬파인 토닝톡스 코인’, 큐텐 재팬 이너뷰티 랭킹 1위 달...",
+ "summary": "일본 화장품 기업 판켈이 올해 9월 미백 화장품 을 일상적으로 사용하는 여성 1,030명을 대상으로 진행한... 레몬파인 토닝톡스 코인은 포뮬라인이 올해 1월 출시 한 제품으로, 레몬과 파인애플 맛을 적용한 코인형 캔디...",
+ "published_at": "2026-12-08T10:08:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "other",
+  "event_type": "market_trend",
+  "countries": [
+   "JP",
+   "KR"
+  ],
+  "brands": [
+   "포뮬라인"
+  ],
+  "companies": [
+   "판켈"
+  ],
+  "keywords": [
+   "이너뷰티",
+   "일본 시장",
+   "코인형 캔디"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "레몬파인 토닝톡스 코인",
+    "brand": "포뮬라인",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": "레몬파인 토닝톡스 코인은 포뮬라인이 올해 1월 출시 한 제품으로, 레몬과 파인애플 맛을 적용한 코인형 캔디",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "포뮬라인의 레몬파인 토닝톡스 코인이 큐텐 재팬 이너뷰티 랭킹에서 상위에 올랐다.",
+  "key_fact_quote": "포뮬라인 ‘레몬파인 토닝톡스 코인’, 큐텐 재팬 이너뷰티 랭킹 1위 달...",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-08T21:33:09+00:00",
+ "had_body": false
+}

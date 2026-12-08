@@ -1,0 +1,56 @@
+{
+ "doc_id": "91875a5b43a2a524",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065611776179039",
+ "title": "약국으로 향하는 K-뷰티…에이피알, 유통 다각화 가속페달",
+ "summary": "화장품 에 이어 뷰티 디바이스로도 약국 내 판매 제품군을 넓히고 있다. 일부 약국에서는 메디큐브의 뷰티... 공식 출시 했다. 메디큐브 맥스트리는 식품의약품안전처로부터 허가받은 3등급 의료기기로 고강도 집속...",
+ "published_at": "2026-12-08T20:28:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "메디큐브"
+  ],
+  "companies": [
+   "에이피알"
+  ],
+  "keywords": [
+   "약국 화장품",
+   "뷰티 디바이스",
+   "유통 다각화"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "메디큐브 맥스트리",
+    "brand": "메디큐브",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "에이피알이 약국에서 화장품에 이어 뷰티 디바이스로 판매 제품군을 넓히고 있다.",
+  "key_fact_quote": "화장품 에 이어 뷰티 디바이스로도 약국 내 판매 제품군을 넓히고 있다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-08T21:33:09+00:00",
+ "had_body": false
+}

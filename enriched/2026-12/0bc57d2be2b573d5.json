@@ -1,0 +1,45 @@
+{
+ "doc_id": "0bc57d2be2b573d5",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.meconomynews.com/news/articleView.html?idxno=204638",
+ "title": "K뷰티 수출 성장판 미국으로 이동... 수출 성공 공식도 변화 [ K뷰티 수출 ...",
+ "summary": "이에 본지는 한국무역협회 국제무역통상연구원이 최근 발간한 ' K - 뷰티 수출 지형 변화와 주요 시장별 진출 전략' 보고서를 토대로 국내 화장품 산업의 구조적 변화와 주요 수출 시장의 경쟁 환경, 차세대 성장 시장의...",
+ "published_at": "2026-12-08T15:26:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR",
+   "US"
+  ],
+  "brands": [],
+  "companies": [
+   "한국무역협회 국제무역통상연구원"
+  ],
+  "keywords": [
+   "K뷰티 수출",
+   "미국 시장",
+   "수출 전략"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "K뷰티 수출 성장의 중심이 미국으로 옮겨 가며 수출 성공 방식도 바뀌고 있다.",
+  "key_fact_quote": "K뷰티 수출 성장판 미국으로 이동... 수출 성공 공식도 변화 [ K뷰티 수출 ...",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-08T21:33:09+00:00",
+ "had_body": false
+}

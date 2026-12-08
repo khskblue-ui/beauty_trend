@@ -1,0 +1,53 @@
+{
+ "doc_id": "14dc6d619e4d50b9",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100749",
+ "title": "(사)한메직협, 중국 ‘글로벌 뷰티 컴퍼티션’ 한국 유일 공동주최 기관 참가",
+ "summary": "대한민국 뷰티 전문가들의 저력과 위상이 중국 광저우 국제무대에서 빛났다.(사)한국메이크업전문가직업교류협회(회장 안미려)는 지난 2026년 11월 27일부터 30일까지 중국 광저우에서 개최된 ‘2026 GLOBAL BEAUTY INDUSTRY COMPETITION(글로벌 뷰티 인더스트리 컴퍼티션)’에 대한민국 유일의 공동주최 기관으로 참여하며 한국 뷰티 산업의 국제적 위상을 드높였다.이번 대회는 글로벌 뷰티 산업의 발전과 국가 간 기술 교류를 목적으로 개최된 국제 행사로, 협회는 한국을 대표하는 공동주최 기관으로서 국제 협력과 교류의",
+ "published_at": "2026-12-08T11:02:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "makeup",
+  "event_type": "event",
+  "countries": [
+   "KR",
+   "CN"
+  ],
+  "brands": [],
+  "companies": [
+   "(사)한국메이크업전문가직업교류협회"
+  ],
+  "keywords": [
+   "뷰티 경연대회",
+   "뷰티 교육",
+   "국제 교류"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "한메직협이 중국 광저우 글로벌 뷰티 인더스트리 컴퍼티션에 한국 유일 공동주최 기관으로 참여했고 한국 선수단이 전원 수상했다.",
+  "key_fact_quote": "(사)한국메이크업전문가직업교류협회(회장 안미려)는 지난 2026년 11월 27일부터 30일까지 중국 광저우에서 개최된 ‘2026 GLOBAL BEAUTY INDUSTRY COMPETITION(글로벌 뷰티 인더스트리 컴퍼티션)’에 대한민국 유일의 공동주최 기관으로 참여하며 한국 뷰티 산업의 국제적 위상을 드높였다.",
+  "events": [
+   {
+    "name": "2026 GLOBAL BEAUTY INDUSTRY COMPETITION",
+    "start_date": "2026-11-27",
+    "end_date": "2026-11-30",
+    "place": "중국 광저우",
+    "quote": "(사)한국메이크업전문가직업교류협회(회장 안미려)는 지난 2026년 11월 27일부터 30일까지 중국 광저우에서 개최된 ‘2026 GLOBAL BEAUTY INDUSTRY COMPETITION(글로벌 뷰티 인더스트리 컴퍼티션)’에 대한민국 유일의 공동주최 기관으로 참여하며 한국 뷰티 산업의 국제적 위상을 드높였다."
+   }
+  ],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-08T21:33:09+00:00",
+ "had_body": true
+}

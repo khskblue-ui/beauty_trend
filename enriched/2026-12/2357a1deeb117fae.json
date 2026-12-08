@@ -1,0 +1,44 @@
+{
+ "doc_id": "2357a1deeb117fae",
+ "source": "ifra_news",
+ "source_name": "IFRA News",
+ "group": "regulation",
+ "lang": "en",
+ "url": "https://ifrafragrance.org/latest-updates/ifra-news/ifra-delegation-meets-the-china-cleaning-industry-association",
+ "title": "IFRA delegation meets the China Cleaning Industry Association",
+ "summary": "An IFRA delegation led by President Alexander Mohr PhD met the China Cleaning Industry Association to discuss future cooperation.",
+ "published_at": "2026-12-08T09:00:00+09:00",
+ "date_source": "page",
+ "evidence_grade": "headline",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "fragrance",
+  "event_type": "business",
+  "countries": [
+   "CN"
+  ],
+  "brands": [],
+  "companies": [
+   "IFRA",
+   "China Cleaning Industry Association"
+  ],
+  "keywords": [
+   "향료 산업 협력",
+   "세정제 산업"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "IFRA 대표단이 중국세정산업협회와 만나 향후 협력을 논의했다.",
+  "key_fact_quote": "An IFRA delegation led by President Alexander Mohr PhD met the China Cleaning Industry Association to discuss future cooperation.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-08T21:33:09+00:00",
+ "had_body": false
+}

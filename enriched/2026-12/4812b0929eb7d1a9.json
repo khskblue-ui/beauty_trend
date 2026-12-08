@@ -1,0 +1,51 @@
+{
+ "doc_id": "4812b0929eb7d1a9",
+ "source": "cosmeticsbusiness",
+ "source_name": "Cosmetics Business",
+ "group": "global_trade",
+ "lang": "en",
+ "url": "https://www.cosmeticsbusiness.com/celebrity-hairstylist-james-brown-launches-woofstarz-pet-care",
+ "title": "Kate Moss’ hairstylist has just launched a hair care brand… for dogs",
+ "summary": "James Brown has swapped the salon chair for the groomers with the launch of Woofstarz, a new pH-balanced pet care range launching in early 2027",
+ "published_at": "2026-12-08T21:02:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "headline",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "hair",
+  "event_type": "product_launch",
+  "countries": [],
+  "brands": [
+   "Woofstarz"
+  ],
+  "companies": [],
+  "keywords": [
+   "반려동물 케어",
+   "펫 헤어케어"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "Woofstarz",
+    "brand": "Woofstarz",
+    "launch_date": null,
+    "launch_status": "upcoming",
+    "launch_quote": "James Brown has swapped the salon chair for the groomers with the launch of Woofstarz, a new pH-balanced pet care range launching in early 2027",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "헤어스타일리스트 James Brown이 반려견용 헤어케어 브랜드 Woofstarz를 선보인다.",
+  "key_fact_quote": "James Brown has swapped the salon chair for the groomers with the launch of Woofstarz, a new pH-balanced pet care range launching in early 2027",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-08T21:33:09+00:00",
+ "had_body": false
+}

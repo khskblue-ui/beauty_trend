@@ -1,0 +1,45 @@
+{
+ "doc_id": "2eef4afbf4ff8795",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.seoul.co.kr/news/economy/2026/12/08/20261208500115?wlog_tag3=naver",
+ "title": "더마 코스메틱 브랜드 수디(Sudee), 제63회 무역의 날 ‘ 수출 의 탑’ 수...",
+ "summary": "개척과 수출 확대 성과를 인정받아 ‘ 수출 의 탑’을 수상했다고 밝혔다. 산업통상자원부가 주최하고... 한국의 에스테틱 스킨케어를 세계에 알리고 K - 뷰티 의 위상을 높이는 브랜드로 성장해 나가겠다”고 말했다.",
+ "published_at": "2026-12-08T11:29:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "수디"
+  ],
+  "companies": [],
+  "keywords": [
+   "더마 코스메틱",
+   "수출의 탑",
+   "K-뷰티 수출",
+   "에스테틱 스킨케어"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "더마 코스메틱 브랜드 수디가 무역의 날 수출의 탑을 받았다.",
+  "key_fact_quote": "개척과 수출 확대 성과를 인정받아 ‘ 수출 의 탑’을 수상했다고 밝혔다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-08T21:33:09+00:00",
+ "had_body": false
+}

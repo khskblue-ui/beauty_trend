@@ -1,0 +1,113 @@
+{
+ "doc_id": "de5fefcaf13c9887",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100750",
+ "title": "아모레퍼시픽 그룹, 美 아마존 블프 역대 최대 실적…더마·헤어 약진",
+ "summary": "아모레퍼시픽 그룹은 2026년 블랙프라이데이·사이버먼데이(Black Friday & Cyber Monday, BFCM, 11월 19일~30일) 기간 미국 아마존(Amazon)에서 역대 행사 최대 매출을 달성했다.이번 행사에서 미국 아마존 뷰티·퍼스널케어(Beauty & Personal Care) 전체 톱100에는 일리윤, 에스트라, 코스알엑스, 라네즈, 미쟝센 등 아모레퍼시픽 그룹 5개 브랜드가 동시에 진입했다.더마 뷰티와 헤어케어 브랜드가 큰 폭으로 성장하며 주요 카테고리 상위권에 오른 가운데, 기존 글로벌 주력 브랜드도 성장을",
+ "published_at": "2026-12-08T11:08:56+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR",
+   "US"
+  ],
+  "brands": [
+   "일리윤",
+   "에스트라",
+   "코스알엑스",
+   "라네즈",
+   "미쟝센",
+   "라보에이치",
+   "아윤채",
+   "이니스프리",
+   "에뛰드"
+  ],
+  "companies": [
+   "아모레퍼시픽 그룹",
+   "아마존"
+  ],
+  "keywords": [
+   "블랙프라이데이",
+   "더마 뷰티",
+   "헤어케어",
+   "미국 아마존",
+   "멀티브랜드"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "세라마이드 아토 집중 크림",
+    "brand": "일리윤",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "아토베리어365 크림",
+    "brand": "에스트라",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "PDRN 엑소좀 스킨플래닝 마스크",
+    "brand": "코스알엑스",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "퍼펙트 세럼",
+    "brand": "미쟝센",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "립 슬리핑 마스크",
+    "brand": "라네즈",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "컬픽스 마스카라",
+    "brand": "에뛰드",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "아모레퍼시픽 그룹이 미국 아마존 블랙프라이데이·사이버먼데이 기간 역대 최대 매출을 냈다.",
+  "key_fact_quote": "아모레퍼시픽 그룹은 2026년 블랙프라이데이·사이버먼데이(Black Friday & Cyber Monday, BFCM, 11월 19일~30일) 기간 미국 아마존(Amazon)에서 역대 행사 최대 매출을 달성했다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-08T21:33:09+00:00",
+ "had_body": true
+}

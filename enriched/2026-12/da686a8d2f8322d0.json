@@ -1,0 +1,98 @@
+{
+ "doc_id": "da686a8d2f8322d0",
+ "source": "thebk",
+ "source_name": "뷰티경제",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.thebk.co.kr/news/articleView.html?idxno=313314",
+ "title": "블랙프라이데이서 더마·헤어케어 성장성 입증…美 아마존·틱톡샵 매출 급증",
+ "summary": "더마뷰티와 헤어케어가 미국 K-뷰티 시장을 이끌 차세대 품목으로 부상하고 있다. 미국 아마존·틱톡샵 판매 성과와 대미 샴푸 수출 증가세가 K-헤어의 글로벌 확장 가능성을 뒷받침하고 있다.아모레퍼시픽그룹이 세계 최대 뷰티·퍼스널케어 플랫폼인 미국 아마존 블랙프라이데이·사이버먼데이(BFCM) 기간 5개 브랜드를 동시에 톱100에 진입시키며 K-뷰티의 더마뷰티 및 헤어케어 경쟁력을 입증했다.미국 틱톡샵에서는 고기능 헤어 솔루션 브랜드 에이페도 같은 기간 매출 160% 성장세를 기록했다. 더마뷰티와 헤어케어가 K-뷰티의 차세대 성장축으로",
+ "published_at": "2026-12-08T17:32:21+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "hair",
+  "event_type": "market_trend",
+  "countries": [
+   "KR",
+   "US"
+  ],
+  "brands": [
+   "미쟝센",
+   "일리윤",
+   "에스트라",
+   "코스알엑스",
+   "라보에이치",
+   "아윤채",
+   "에이페"
+  ],
+  "companies": [
+   "아모레퍼시픽그룹",
+   "아마존",
+   "틱톡샵"
+  ],
+  "keywords": [
+   "더마뷰티",
+   "K-헤어",
+   "헤어케어",
+   "콘텐츠 커머스"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "퍼펙트 세럼",
+    "brand": "미쟝센",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "세라마이드 아토 집중 크림",
+    "brand": "일리윤",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "아토베리어365 크림",
+    "brand": "에스트라",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "아이래쉬 에센셜 세럼",
+    "brand": "에이페",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "더마뷰티와 헤어케어가 미국 아마존과 틱톡샵 블랙프라이데이 판매에서 K뷰티의 새 성장축으로 떠올랐다.",
+  "key_fact_quote": "더마뷰티와 헤어케어가 미국 K-뷰티 시장을 이끌 차세대 품목으로 부상하고 있다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "세라마이드",
+    "quote": "아모레퍼시픽그룹의 일리윤은 대표 제품인 ‘세라마이드 아토 집중 크림’을 약 30만 개 판매하며 뷰티·퍼스널케어 전체 3위에 올랐다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-08T21:33:09+00:00",
+ "had_body": true
+}

@@ -1,0 +1,43 @@
+{
+ "doc_id": "0789c2af0f067679",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=669619",
+ "title": "백지훈 이음인사이트 대표 \"K-뷰티 경쟁력, '전주기 안전관리'에 달려\"",
+ "summary": "백 대표는 이날 발표에서 화장품 안전성 평가의 과학적 원리와 평가기술의 발전 방향을 짚었다. 특히 제품 출시 전 안전성 평가만으로는 실제 소비자의 다양한 사용 환경에서 발생할 수 있는 모든 안전성 문제를...",
+ "published_at": "2026-12-08T16:00:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "regulation",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "이음인사이트"
+  ],
+  "keywords": [
+   "화장품 안전성 평가",
+   "전주기 안전관리"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "이음인사이트 대표가 화장품 안전성 평가의 원리와 평가기술의 방향을 짚었다.",
+  "key_fact_quote": "백 대표는 이날 발표에서 화장품 안전성 평가의 과학적 원리와 평가기술의 발전 방향을 짚었다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-08T21:33:09+00:00",
+ "had_body": false
+}

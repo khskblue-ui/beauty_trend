@@ -1,0 +1,57 @@
+{
+ "doc_id": "07b92ea07eef6faf",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100741",
+ "title": "로레알 프로페셔널, 2027 봄·여름 트렌드 헤어 컬러 4가지 공개",
+ "summary": "로레알 프로페셔널은 12월 4일 그랜드 하얏트 서울에서 열린 주한프랑스상공회의소(FKCCI) 갈라에서 2027년 봄·여름 헤어 컬러 트렌드를 공개했다. 한불 수교 140주년과 주한프랑스상공회의소(FKCCI) 창립 40주년을 맞아 열린 이번 갈라에서 순시키헤어, 패션 브랜드 키모우이(KIMOUI)와 협업해 프랑스 프로페셔널 헤어의 유산과 한국의 헤어·패션 감각을 한 무대에 담았다.무대에는 로레알 프로페셔널이 제안하는 2027년 봄·여름 트렌드 컬러 블루블랙, 애쉬브라운, 로지브라운, 팬지브라운 네 가지 컬러가 올랐다. 백순식 대표와",
+ "published_at": "2026-12-08T10:09:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "hair",
+  "event_type": "event",
+  "countries": [
+   "KR",
+   "FR"
+  ],
+  "brands": [
+   "로레알 프로페셔널",
+   "키모우이"
+  ],
+  "companies": [
+   "순시키헤어",
+   "주한프랑스상공회의소"
+  ],
+  "keywords": [
+   "헤어 컬러 트렌드",
+   "살롱 헤어",
+   "헤어쇼"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "로레알 프로페셔널이 주한프랑스상공회의소 갈라에서 다음 봄여름 트렌드 헤어 컬러를 공개했다.",
+  "key_fact_quote": "로레알 프로페셔널은 12월 4일 그랜드 하얏트 서울에서 열린 주한프랑스상공회의소(FKCCI) 갈라에서 2027년 봄·여름 헤어 컬러 트렌드를 공개했다.",
+  "events": [
+   {
+    "name": "주한프랑스상공회의소(FKCCI) 갈라",
+    "start_date": "2026-12-04",
+    "end_date": null,
+    "place": "그랜드 하얏트 서울",
+    "quote": "로레알 프로페셔널은 12월 4일 그랜드 하얏트 서울에서 열린 주한프랑스상공회의소(FKCCI) 갈라에서 2027년 봄·여름 헤어 컬러 트렌드를 공개했다."
+   }
+  ],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-08T21:33:09+00:00",
+ "had_body": true
+}

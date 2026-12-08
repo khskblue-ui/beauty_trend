@@ -1,0 +1,92 @@
+{
+ "doc_id": "3540d078a25d9ead",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100735",
+ "title": "아이소이, 애프터 더마 브랜드 ‘인시토랩(INSITOLAB)’ 론칭",
+ "summary": "식물유래 기능성 화장품 브랜드 아이소이가 민감피부 케어 노하우를 바탕으로 효과적인 애프터 더마 솔루션을 제안하는 신규 브랜드 ‘인시토랩(INSITOLAB)’을 론칭한다.인시토랩은 관리샵, 에스테틱 등 전문관리 후 예민해진 피부를 집중 케어하고 개선된 피부 효과를 더 길게 지속시켜주는 더마 스킨케어 브랜드다. ‘SKIN INSIGHT, SCIENCE INSIDE’를 슬로건으로, 피부에 꼭 필요한 유효 성분은 더하고 자극이 될 수 있는 불필요한 요소는 덜어냈다.아이소이가 새로이 선보이는 인시토랩은 전문관리 후 효과지속 및 민감피부 케어",
+ "published_at": "2026-12-08T09:38:41+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "아이소이",
+   "인시토랩"
+  ],
+  "companies": [
+   "아이소이"
+  ],
+  "keywords": [
+   "애프터 더마",
+   "민감피부 케어",
+   "PDRN 화장품"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "피디알엔 티엑스에이 토닝 샷",
+    "brand": "인시토랩",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "첫 출시 제품으로는 피부 고민별 전문관리 후 효과 유지에 맞춰 선택할 수 있는 세럼 2종과 마스크팩 1종을 선보인다.",
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "피디알엔 엔에이디 부스팅 샷",
+    "brand": "인시토랩",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "첫 출시 제품으로는 피부 고민별 전문관리 후 효과 유지에 맞춰 선택할 수 있는 세럼 2종과 마스크팩 1종을 선보인다.",
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "피디알엔 아줄렌 수딩 거즈 마스크",
+    "brand": "인시토랩",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "첫 출시 제품으로는 피부 고민별 전문관리 후 효과 유지에 맞춰 선택할 수 있는 세럼 2종과 마스크팩 1종을 선보인다.",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "아이소이가 전문관리 후 피부를 돌보는 애프터 더마 브랜드 인시토랩을 론칭한다.",
+  "key_fact_quote": "식물유래 기능성 화장품 브랜드 아이소이가 민감피부 케어 노하우를 바탕으로 효과적인 애프터 더마 솔루션을 제안하는 신규 브랜드 ‘인시토랩(INSITOLAB)’을 론칭한다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "PDRN",
+    "quote": "먼저 톤 케어를 돕는 ‘피디알엔 티엑스에이 토닝 샷(PDRN+TXA TONING SHOT)’은 전문 관리 후 맑아진 피부 톤을 오래 유지하고 표면 멜라닌 개선과 외부 자극 진정을 돕는 세럼이다."
+   },
+   {
+    "name": "TXA",
+    "quote": "먼저 톤 케어를 돕는 ‘피디알엔 티엑스에이 토닝 샷(PDRN+TXA TONING SHOT)’은 전문 관리 후 맑아진 피부 톤을 오래 유지하고 표면 멜라닌 개선과 외부 자극 진정을 돕는 세럼이다."
+   },
+   {
+    "name": "NAD",
+    "quote": "함께 선보이는 ‘피디알엔 엔에이디 부스팅 샷(PDRN+NAD BOOSTING SHOT)’은 보습과 탄력에 초점을 맞춤 제품으로, 관리 후 물광 및 볼 채움 효과를 유지하고 손상된 피부 장벽을 탄탄하게 가꿔준다."
+   },
+   {
+    "name": "AZULENE",
+    "quote": "‘피디알엔 아줄렌 수딩 거즈 마스크(PDRN+AZULENE SOOTHING GAUZE MASK)’는 전문 관리 후 붓기 완화와 피부 열감 감소, 피부 진정을 돕는 집중 진정 마스크팩이다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-08T21:33:09+00:00",
+ "had_body": true
+}

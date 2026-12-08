@@ -1,0 +1,51 @@
+{
+ "doc_id": "052c88357d753d75",
+ "source": "cosinkorea",
+ "source_name": "코스인코리아",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "http://www.cosinkorea.com/news/article.html?no=58898",
+ "title": "올랄라 컨설팅, 스트레스 호르몬 상승과 피부장벽 회복 지연 연관성 조명",
+ "summary": "# 피부 웰에이징에서 신경 조절과 미생물 군집(마이크로바이옴) 안정성: 비교 및 응용 중심의 문헌 고찰 [코스인코리아닷컴 길태윤 기자] 영국 올랄라 컨설팅(Olalla Consulting)의 카르멘 M. 레르가(Carmen M. Lerga)는 피부 웰에이징에 관한 문헌 고찰에서 스트레스 호르몬인 코르티솔…",
+ "published_at": "2026-12-08T17:06:36+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "other",
+  "countries": [
+   "GB",
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "올랄라 컨설팅"
+  ],
+  "keywords": [
+   "웰에이징",
+   "피부 마이크로바이옴",
+   "피부장벽",
+   "스트레스 피부"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "스트레스 호르몬 상승이 피부장벽 회복 지연과 관련된다는 문헌 고찰이 소개됐다.",
+  "key_fact_quote": "영국 올랄라 컨설팅(Olalla Consulting)의 카르멘 M. 레르가(Carmen M. Lerga)는 피부 웰에이징에 관한 문헌 고찰에서 스트레스 호르몬인 코르티솔 수치 상승이 표피 지질 합성 감소와 피부장벽 회복 지연에 관련된다고 분석했다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "세라마이드",
+    "quote": "스트레스 신호는 표피 지질 합성을 저해하는 데 관여한 반면, 일부 공생 미생물은 장벽을 구성하는 세라마이드의 생성을 돕는 것으로 보고됐다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-08T21:33:09+00:00",
+ "had_body": true
+}
