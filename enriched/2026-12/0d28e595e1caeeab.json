@@ -1,0 +1,42 @@
+{
+ "doc_id": "0d28e595e1caeeab",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.inews24.com/view/2035725",
+ "title": "\"역대 최대 매출 새로 썼다\"⋯美 블랙프라이데이 휩쓴 K - 뷰티",
+ "summary": "업계에서는 이번 블랙프라이데이 성과가 세계 최대 뷰티 시장인 미국에서 강화된 K뷰티 의 입지를 보여준다고 평가하고 있다. 특히 지난해부터 중국을 제치고 최대 수출 시장이 된 미국에서 여러 한국 브랜드가 고루...",
+ "published_at": "2026-12-10T06:01:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "US",
+   "KR"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "블랙프라이데이",
+   "K뷰티 미국 수출"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "미국 블랙프라이데이 성과가 미국 시장에서 커진 K뷰티의 입지를 보여 준다는 평가가 나왔다.",
+  "key_fact_quote": "업계에서는 이번 블랙프라이데이 성과가 세계 최대 뷰티 시장인 미국에서 강화된 K뷰티 의 입지를 보여준다고 평가하고 있다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-09T21:32:06+00:00",
+ "had_body": false
+}

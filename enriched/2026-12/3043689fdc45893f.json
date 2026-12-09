@@ -1,0 +1,60 @@
+{
+ "doc_id": "3043689fdc45893f",
+ "source": "cosinkorea",
+ "source_name": "코스인코리아",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "http://www.cosinkorea.com/news/article.html?no=58901",
+ "title": "에이피알, 美 아마존 블랙프라이데이 매출 2배 이상 증가·美·유럽 역대 최대 월매출",
+ "summary": "[코스인코리아닷컴 길태윤 기자] 글로벌 뷰티 기업 에이피알(대표 김병훈)이 미국과 유럽 아마존 블랙프라이데이·사이버먼데이 프로모션에서 역대 최대 월매출을 기록하고 미국 매출이 전년 대비 2배 이상 증가했다고 9일 밝혔다. 에이피알은 현지 시간 지난 11월 19일부터 30일까지 12일간 미국과 유…",
+ "published_at": "2026-12-09T12:17:46+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "business",
+  "countries": [
+   "US",
+   "GB",
+   "ES",
+   "IT"
+  ],
+  "brands": [
+   "메디큐브"
+  ],
+  "companies": [
+   "에이피알",
+   "아마존"
+  ],
+  "keywords": [
+   "뷰티 디바이스",
+   "블랙프라이데이",
+   "해외 오프라인 유통"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "부스터 프로 X2",
+    "brand": "메디큐브",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "에이피알이 미국과 유럽 아마존 블랙프라이데이 행사에서 역대 최대 월매출을 기록했다.",
+  "key_fact_quote": "글로벌 뷰티 기업 에이피알(대표 김병훈)이 미국과 유럽 아마존 블랙프라이데이·사이버먼데이 프로모션에서 역대 최대 월매출을 기록하고 미국 매출이 전년 대비 2배 이상 증가했다고 9일 밝혔다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-09T21:32:06+00:00",
+ "had_body": true
+}

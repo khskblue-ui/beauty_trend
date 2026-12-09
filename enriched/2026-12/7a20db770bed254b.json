@@ -1,0 +1,46 @@
+{
+ "doc_id": "7a20db770bed254b",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.paxetv.com/news/articleView.html?idxno=289001",
+ "title": "아모레퍼시픽, 고급 화장품 라인업 확대…에이피 뷰티 클렌징 제품 출시",
+ "summary": "프리미엄 화장품 사업을 강화합니다. 기존 안티에이징 라인인 '프라임 리저브'에 독자 개발 성분을 적용한 클렌징 제품을 추가해 피부 관리 영역을 세안 단계까지 확장했습니다. 신제품 은 세정과 보습 기능을 결합한...",
+ "published_at": "2026-12-09T10:04:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "에이피 뷰티"
+  ],
+  "companies": [
+   "아모레퍼시픽"
+  ],
+  "keywords": [
+   "프리미엄 스킨케어",
+   "안티에이징",
+   "클렌징"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "아모레퍼시픽이 에이피 뷰티 안티에이징 라인에 클렌징 제품을 추가했다.",
+  "key_fact_quote": "기존 안티에이징 라인인 '프라임 리저브'에 독자 개발 성분을 적용한 클렌징 제품을 추가해 피부 관리 영역을 세안 단계까지 확장했습니다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-09T21:32:06+00:00",
+ "had_body": false
+}

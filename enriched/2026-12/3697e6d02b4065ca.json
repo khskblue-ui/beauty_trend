@@ -1,0 +1,62 @@
+{
+ "doc_id": "3697e6d02b4065ca",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.ekn.kr/web/view.php?key=20261209021490740",
+ "title": "[똑똑한뷰티] 에이피알 메디큐브, 더샘, 에이피 뷰티, 토니모리 본셉, L...",
+ "summary": "◇ 다슈 '맨즈 컬러 체인지 리페어 립밤' GS25 출시 남성 전문 화장품 브랜드 다슈가 9일 겨울철 입술 보습과 각질 관리를 위한 신제품 '다슈 맨즈 컬러 체인지 리페어 립밤'을 전국 GS25 매장에 출시한다. 기존 GS25에서 판매...",
+ "published_at": "2026-12-09T12:00:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "makeup",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "다슈",
+   "메디큐브",
+   "더샘",
+   "에이피 뷰티",
+   "본셉"
+  ],
+  "companies": [
+   "에이피알",
+   "토니모리",
+   "GS25"
+  ],
+  "keywords": [
+   "남성 화장품",
+   "립밤",
+   "편의점 뷰티"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "다슈 맨즈 컬러 체인지 리페어 립밤",
+    "brand": "다슈",
+    "launch_date": "2026-12-09",
+    "launch_status": "launched",
+    "launch_quote": "남성 전문 화장품 브랜드 다슈가 9일 겨울철 입술 보습과 각질 관리를 위한 신제품 '다슈 맨즈 컬러 체인지 리페어 립밤'을 전국 GS25 매장에 출시한다.",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "다슈가 겨울철 입술 보습용 남성 립밤을 GS25에 출시한다.",
+  "key_fact_quote": "남성 전문 화장품 브랜드 다슈가 9일 겨울철 입술 보습과 각질 관리를 위한 신제품 '다슈 맨즈 컬러 체인지 리페어 립밤'을 전국 GS25 매장에 출시한다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-09T21:32:06+00:00",
+ "had_body": false
+}

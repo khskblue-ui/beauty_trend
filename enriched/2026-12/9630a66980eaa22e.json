@@ -1,0 +1,53 @@
+{
+ "doc_id": "9630a66980eaa22e",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.financialreview.co.kr/news/articleView.html?idxno=47005",
+ "title": "[오늘의 뷰티 ] LG생활건강·몽클로스·애경산업·에이피알·파켓",
+ "summary": "브랜드 '믹순'을 전개하는 파켓은 올해 열린 무역의 날 기념식에서 '3천만 불 수출 의 탑'을 수상했다. VDL '톤... 글린트는 지난해에 이어 하이라이터 부문 2위로 선정되며 일본에서 사랑받는 K 뷰티 아이템으로 인기를...",
+ "published_at": "2026-12-09T18:32:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "other",
+  "countries": [
+   "KR",
+   "JP"
+  ],
+  "brands": [
+   "믹순",
+   "VDL",
+   "글린트"
+  ],
+  "companies": [
+   "LG생활건강",
+   "몽클로스",
+   "애경산업",
+   "에이피알",
+   "파켓"
+  ],
+  "keywords": [
+   "수출의 탑",
+   "K-뷰티 일본 인기",
+   "하이라이터"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "믹순을 전개하는 파켓이 무역의 날 기념식에서 수출의 탑을 받았다.",
+  "key_fact_quote": "브랜드 '믹순'을 전개하는 파켓은 올해 열린 무역의 날 기념식에서 '3천만 불 수출 의 탑'을 수상했다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-09T21:32:06+00:00",
+ "had_body": false
+}

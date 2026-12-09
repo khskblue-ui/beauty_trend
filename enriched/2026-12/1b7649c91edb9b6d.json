@@ -1,0 +1,51 @@
+{
+ "doc_id": "1b7649c91edb9b6d",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.edaily.co.kr/News/Read?newsId=01820406645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+ "title": "아로마티카, K뷰티 성공 방정식 헤어케어로…내년 영업익 48%↑ 전망-NH",
+ "summary": "실제 지난 10월 한국 두발용 제품류 수출 액은 6861만달러로 전년 동기 대비 91% 증가했다. 아로마티카의 두피... 지난 9월 미국 타겟 뷰티 스튜디오 611개 매장에 입점한 데 이어 지난달 초에는 얼타 뷰티 504개 매장에 추가...",
+ "published_at": "2026-12-09T07:54:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "hair",
+  "event_type": "business",
+  "countries": [
+   "KR",
+   "US"
+  ],
+  "brands": [
+   "아로마티카"
+  ],
+  "companies": [
+   "아로마티카",
+   "타겟",
+   "얼타 뷰티",
+   "NH"
+  ],
+  "keywords": [
+   "헤어케어",
+   "두피 케어",
+   "미국 유통 입점",
+   "K뷰티 수출"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "아로마티카가 미국 타겟에 이어 얼타 뷰티 매장에 추가 입점했다.",
+  "key_fact_quote": "지난 9월 미국 타겟 뷰티 스튜디오 611개 매장에 입점한 데 이어 지난달 초에는 얼타 뷰티 504개 매장에 추가",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-09T21:32:05+00:00",
+ "had_body": false
+}

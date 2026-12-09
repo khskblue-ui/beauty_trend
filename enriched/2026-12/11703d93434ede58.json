@@ -1,0 +1,46 @@
+{
+ "doc_id": "11703d93434ede58",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.khan.co.kr/article/202612091405001",
+ "title": "무신사 “ 뷰티 브랜드 입점 방해” 올리브영 “사실무근”··· K뷰티 유...",
+ "summary": "양사 간 갈등의 배경에는 K뷰티 유통시장을 둘러싼 치열한 경쟁이 있다. 식품의약품안전처에 따르면 올해 1~9월 국내 화장품 수출 액은 111억달러(잠정)로 지난해 같은 기간보다 31.1% 늘었다. 한국 화장품을 구매하려는...",
+ "published_at": "2026-12-09T14:05:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "무신사",
+   "올리브영",
+   "식품의약품안전처"
+  ],
+  "keywords": [
+   "뷰티 유통 경쟁",
+   "브랜드 입점",
+   "K뷰티 수출"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "무신사가 올리브영이 뷰티 브랜드 입점을 방해했다고 주장했고 올리브영은 사실무근이라고 반박했다.",
+  "key_fact_quote": "양사 간 갈등의 배경에는 K뷰티 유통시장을 둘러싼 치열한 경쟁이 있다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-09T21:32:06+00:00",
+ "had_body": false
+}

@@ -1,0 +1,51 @@
+{
+ "doc_id": "09a263deaccdb7b1",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.ceoscoredaily.com/page/view/2026120915195347312",
+ "title": "일동제약, 나인앤컴퍼니와 합작법인 설립…뷰티·헬스케어 사업 확대",
+ "summary": "아이디나인은 일동제약그룹의 마이크로바이옴 기반 화장품 원료 ‘세라글로우(Cera-Glow)’를 활용한 제품 개발을 사업 아이템 중 하나로 검토하고 있다. 2027년부터 제품을 순차적으로 출시 할 계획이다. 이번 합작법인...",
+ "published_at": "2026-12-09T17:30:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "일동제약",
+   "나인앤컴퍼니",
+   "아이디나인"
+  ],
+  "keywords": [
+   "합작법인",
+   "마이크로바이옴 화장품",
+   "헬스케어 뷰티"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "일동제약이 나인앤컴퍼니와 합작법인을 세워 뷰티와 헬스케어 사업을 넓힌다.",
+  "key_fact_quote": "일동제약, 나인앤컴퍼니와 합작법인 설립…뷰티·헬스케어 사업 확대",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "세라글로우",
+    "quote": "아이디나인은 일동제약그룹의 마이크로바이옴 기반 화장품 원료 ‘세라글로우(Cera-Glow)’를 활용한 제품 개발을 사업 아이템 중 하나로 검토하고 있다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-09T21:32:06+00:00",
+ "had_body": false
+}

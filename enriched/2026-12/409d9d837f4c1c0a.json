@@ -1,0 +1,54 @@
+{
+ "doc_id": "409d9d837f4c1c0a",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100767",
+ "title": "해피엘앤비, ‘천만불 수출의 탑’ 수상",
+ "summary": "화장품 연구개발 및 제조생산 전문기업 ㈜해피엘앤비(HAPPY L&B)가 지속적인 기술혁신과 해외시장 개척을 통해 의미 있는 수출 성과를 달성하며 글로벌 기업으로서의 경쟁력을 다시 한번 입증했다.해피엘앤비는 지난 12월 4일 서울 코엑스에서 개최된 ‘제63회 무역의 날’ 기념식을 맞아 ‘천만불 수출의 탑’을 수상했으며, 김두상 대표이사는 수출 확대와 무역 진흥에 기여한 공로를 인정받아 국무총리 표창을 수상하는 영예를 안았다.산업통상부와 한국무역협회가 개최하는 무역의 날 기념식은 해외시장 개척과 수출 증대를 통해 국가경제 발전에 기여한",
+ "published_at": "2026-12-09T12:04:28+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "해피엘앤비",
+   "산업통상부",
+   "한국무역협회"
+  ],
+  "keywords": [
+   "수출의 탑",
+   "화장품 OEM·ODM",
+   "화장품 수출"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "화장품 OEM·ODM 기업 해피엘앤비가 무역의 날 기념식에서 수출의 탑을 받았다.",
+  "key_fact_quote": "해피엘앤비는 지난 12월 4일 서울 코엑스에서 개최된 ‘제63회 무역의 날’ 기념식을 맞아 ‘천만불 수출의 탑’을 수상했으며, 김두상 대표이사는 수출 확대와 무역 진흥에 기여한 공로를 인정받아 국무총리 표창을 수상하는 영예를 안았다.",
+  "events": [
+   {
+    "name": "제63회 무역의 날",
+    "start_date": "2026-12-04",
+    "end_date": null,
+    "place": "서울 코엑스",
+    "quote": "해피엘앤비는 지난 12월 4일 서울 코엑스에서 개최된 ‘제63회 무역의 날’ 기념식을 맞아 ‘천만불 수출의 탑’을 수상했으며, 김두상 대표이사는 수출 확대와 무역 진흥에 기여한 공로를 인정받아 국무총리 표창을 수상하는 영예를 안았다."
+   }
+  ],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-09T21:32:06+00:00",
+ "had_body": true
+}

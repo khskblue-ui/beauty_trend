@@ -1,0 +1,58 @@
+{
+ "doc_id": "d4b61ea5c858443f",
+ "source": "cosmorning",
+ "source_name": "코스모닝",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.cosmorning.com/news/article.html?no=54154",
+ "title": "내 피부 위 코트처럼...‘페블린 파운데이션’",
+ "summary": "코나드가 메이크업과 스킨케어를 결합한 파운데이션으로 겨울 뷰티시장을 공략한다. 코나드(대표 최대통)의 ‘페블린 소프트 매트 파운데이션’은 피부 결점을 자연스럽게 커버하고 미백·주름 개선 기능을 제공하는 이중 기능성 화장품이다. 찬 바람과 실내 난방으로 건조하고 칙칙해지기 쉬운 겨울 피부를…",
+ "published_at": "2026-12-09T20:02:14+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "makeup",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "페블린",
+   "코나드"
+  ],
+  "companies": [
+   "코나드",
+   "이마트"
+  ],
+  "keywords": [
+   "기능성 파운데이션",
+   "베이스 메이크업",
+   "겨울 뷰티"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "페블린 소프트 매트 파운데이션",
+    "brand": "코나드",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "코나드가 미백과 주름 개선 기능을 갖춘 파운데이션으로 겨울 뷰티시장을 공략한다.",
+  "key_fact_quote": "코나드(대표 최대통)의 ‘페블린 소프트 매트 파운데이션’은 피부 결점을 자연스럽게 커버하고 미백·주름 개선 기능을 제공하는 이중 기능성 화장품이다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-09T21:32:06+00:00",
+ "had_body": true
+}

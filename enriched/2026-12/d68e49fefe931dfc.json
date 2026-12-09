@@ -1,0 +1,51 @@
+{
+ "doc_id": "d68e49fefe931dfc",
+ "source": "thebk",
+ "source_name": "뷰티경제",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.thebk.co.kr/news/articleView.html?idxno=313106",
+ "title": "K-Beauty Toner Sales Drop 41% in China as Consumers Shift Toward High-Performance Skincare",
+ "summary": "The Korean toner category experienced one of the sharpest declines among major K-Beauty segments on China\\'s Tmall Korea Pavilion in November 2026, highlighting a broader transformation in consumer skincare behavior.Sales across the category\\'s top 10 brands fell to 9,700 units, down 40.9% from 16,400",
+ "published_at": "2026-12-09T10:40:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "market_trend",
+  "countries": [
+   "CN",
+   "KR"
+  ],
+  "brands": [
+   "Miguhara",
+   "Torriden",
+   "Anua",
+   "Dermafirm",
+   "Round Lab",
+   "AHC"
+  ],
+  "companies": [],
+  "keywords": [
+   "토너",
+   "고기능성 스킨케어",
+   "성분 중심 스킨케어",
+   "피부 장벽 케어"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "중국 티몰 한국관에서 한국 토너 판매가 크게 줄고 소비자가 효능 중심 스킨케어로 옮겨 가고 있다.",
+  "key_fact_quote": "Sales across the category's top 10 brands fell to 9,700 units, down 40.9% from 16,400 units recorded a year earlier.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-09T21:32:06+00:00",
+ "had_body": true
+}

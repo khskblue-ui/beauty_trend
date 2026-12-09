@@ -1,0 +1,47 @@
+{
+ "doc_id": "985b04b160c787c3",
+ "source": "cosmeticsbusiness",
+ "source_name": "Cosmetics Business",
+ "group": "global_trade",
+ "lang": "en",
+ "url": "https://www.cosmeticsbusiness.com/beyond-ceramides-how-viablife-is-advancing-skin-barrier",
+ "title": "Beyond Ceramides: How Viablife is advancing skin barrier care through ingredient innovation and technology",
+ "summary": "From five individual ceramide ingredients to multi-ceramide blends, Viablife combines ingredient diversity, formulation technologies and biotechnology-driven manufacturing to help cosmetic brands develop barrier-care products with different textures and positioning",
+ "published_at": "2026-12-09T16:00:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "headline",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "ingredient",
+  "event_type": "ingredient",
+  "countries": [],
+  "brands": [],
+  "companies": [
+   "Viablife"
+  ],
+  "keywords": [
+   "세라마이드",
+   "피부 장벽 케어",
+   "바이오 공정 원료"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "Viablife가 다양한 세라마이드 원료와 제형 기술로 장벽 케어 제품 개발을 돕는다.",
+  "key_fact_quote": "Viablife combines ingredient diversity, formulation technologies and biotechnology-driven manufacturing to help cosmetic brands develop barrier-care products with different textures and positioning",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "ceramide",
+    "quote": "From five individual ceramide ingredients to multi-ceramide blends"
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-09T21:32:06+00:00",
+ "had_body": false
+}

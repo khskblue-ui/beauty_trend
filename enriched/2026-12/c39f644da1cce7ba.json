@@ -1,0 +1,46 @@
+{
+ "doc_id": "c39f644da1cce7ba",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261209010003716",
+ "title": "병원 밖으로 나온 올리지오…원텍, 홈뷰티· 화장품 공략",
+ "summary": "기기 출시 도 앞두고 있다. 원텍은 의료기관을 중심으로 구축해 온 올리지오의 브랜드 인지도를 일반 소비자 시장으로 확대할 방침이다.병·의원 전문 시술부터 가정용 피부관리 기기, 화장품 까지 올리지오를 중심으로...",
+ "published_at": "2026-12-09T15:16:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "올리지오"
+  ],
+  "companies": [
+   "원텍"
+  ],
+  "keywords": [
+   "홈뷰티 기기",
+   "가정용 피부관리 기기",
+   "의료 브랜드 확장"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "원텍이 올리지오 브랜드를 가정용 기기와 화장품으로 넓혀 일반 소비자 시장을 공략한다.",
+  "key_fact_quote": "원텍은 의료기관을 중심으로 구축해 온 올리지오의 브랜드 인지도를 일반 소비자 시장으로 확대할 방침이다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-09T21:32:06+00:00",
+ "had_body": false
+}

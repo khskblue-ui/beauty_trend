@@ -1,0 +1,48 @@
+{
+ "doc_id": "c38b3eb11c6ed3e0",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100766",
+ "title": "(주)스킨오로, 인도 최대 유통 릴라이언스 ‘스마트 바자’ 입점",
+ "summary": "K-뷰티 전문 기업 (주)스킨오로(대표 손원)가 인도 현지법인 SW INTERNATIONAL PVT. LTD.를 통해 인도 최대 유통기업 릴라이언스 리테일(Reliance Retail)의 하이퍼마켓 체인 '스마트 바자(Smart Bazaar)'에 8일 공식 입점했다고 밝혔다. 인도 오프라인 뷰티 시장 공략에 본격적으로 닻을 올린 것이다.릴라이언스 리테일은 2026년 3월 기준 인도 전역에 2만 160개 매장을 운영하는 인도 1위 유통기업이다. 스킨오로가 입점한 곳은 매장 1,000여 개를 갖춘 Smart Bazaar의",
+ "published_at": "2026-12-09T10:59:47+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "business",
+  "countries": [
+   "KR",
+   "IN"
+  ],
+  "brands": [],
+  "companies": [
+   "스킨오로",
+   "릴라이언스 리테일",
+   "나이카"
+  ],
+  "keywords": [
+   "인도 시장",
+   "숍인숍",
+   "피부 진단",
+   "K뷰티 수출"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "스킨오로가 인도 릴라이언스 리테일의 스마트 바자에 K뷰티 숍인숍으로 입점했다.",
+  "key_fact_quote": "K-뷰티 전문 기업 (주)스킨오로(대표 손원)가 인도 현지법인 SW INTERNATIONAL PVT. LTD.를 통해 인도 최대 유통기업 릴라이언스 리테일(Reliance Retail)의 하이퍼마켓 체인 '스마트 바자(Smart Bazaar)'에 8일 공식 입점했다고 밝혔다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-09T21:32:06+00:00",
+ "had_body": true
+}

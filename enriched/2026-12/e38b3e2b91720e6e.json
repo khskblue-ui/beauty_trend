@@ -1,0 +1,49 @@
+{
+ "doc_id": "e38b3e2b91720e6e",
+ "source": "thebk",
+ "source_name": "뷰티경제",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.thebk.co.kr/news/articleView.html?idxno=313321",
+ "title": "담수식물 ‘대가래’ 추출물서 피부 미백 효능 확인",
+ "summary": "국립낙동강생물자원관이 국내 자생 담수식물인 대가래 추출물에서 피부의 멜라닌 생성을 억제하는 효능을 확인하고, 이를 활용한 천연 미백 소재 개발에 나섰다.대가래(Potamogeton wrightii) 추출물을 대상으로 피부 미백 효능을 연구한 결과, 멜라닌 생성 억제 효과를 확인했다.대가래는 가래과에 속하는 여러해살이 침수식물로 우리나라 전역의 호수와 하천, 저수지 등 담수 환경에 분포한다.침수식물은 생장 기간 동안 잎과 줄기 대부분이 물속에 잠긴 상태로 자라는 수생식물로, 수질 정화와 산소 공급, 수서생물의 서식처 제공 등 생태계",
+ "published_at": "2026-12-09T14:42:03+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "ingredient",
+  "event_type": "ingredient",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "국립낙동강생물자원관"
+  ],
+  "keywords": [
+   "천연 미백 소재",
+   "자생식물 추출물",
+   "미백 기능성"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "국립낙동강생물자원관이 담수식물 대가래 추출물에서 멜라닌 생성 억제 효능을 확인하고 미백 소재 개발에 나섰다.",
+  "key_fact_quote": "국립낙동강생물자원관이 국내 자생 담수식물인 대가래 추출물에서 피부의 멜라닌 생성을 억제하는 효능을 확인하고, 이를 활용한 천연 미백 소재 개발에 나섰다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "대가래 추출물",
+    "quote": "국립낙동강생물자원관이 국내 자생 담수식물인 대가래 추출물에서 피부의 멜라닌 생성을 억제하는 효능을 확인하고, 이를 활용한 천연 미백 소재 개발에 나섰다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-09T21:32:06+00:00",
+ "had_body": true
+}

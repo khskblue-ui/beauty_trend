@@ -1,0 +1,47 @@
+{
+ "doc_id": "208111790558bea1",
+ "source": "cosmeticsbusiness",
+ "source_name": "Cosmetics Business",
+ "group": "global_trade",
+ "lang": "en",
+ "url": "https://www.cosmeticsbusiness.com/emily-in-paris-fragrances-expand-their-european-footprint",
+ "title": "Emily in Paris Fragrances expand their European footprint with two new launches",
+ "summary": "Emily in Paris by Michel Germain, the fragrance collection inspired by the globally successful Netflix series, continues its rapid expansion across Europe and strengthens its presence in the German beauty market with a new listing at DM Drogeriemarkt.",
+ "published_at": "2026-12-09T05:40:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "headline",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "fragrance",
+  "event_type": "business",
+  "countries": [
+   "DE"
+  ],
+  "brands": [
+   "Emily in Paris by Michel Germain"
+  ],
+  "companies": [
+   "DM Drogeriemarkt",
+   "Netflix"
+  ],
+  "keywords": [
+   "IP 협업 향수",
+   "유럽 유통 확대",
+   "드럭스토어 입점"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "넷플릭스 시리즈에서 영감을 받은 향수 컬렉션이 독일 드럭스토어에 입점하며 유럽 판매를 넓히고 있다.",
+  "key_fact_quote": "Emily in Paris by Michel Germain, the fragrance collection inspired by the globally successful Netflix series, continues its rapid expansion across Europe",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-09T21:32:05+00:00",
+ "had_body": false
+}

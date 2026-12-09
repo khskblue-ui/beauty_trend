@@ -1,0 +1,56 @@
+{
+ "doc_id": "7291e1b56aa92d6d",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.popcornnews.net/news/articleView.html?idxno=143366",
+ "title": "에이피 뷰티 , '프라임 리저브 오일 인 젤 클렌저' 출시 ...3단계 제형으로...",
+ "summary": "클렌징 단계부터 피부 보습과 광채 관리까지 고려한 프리미엄 스킨케어 제품이 출시 된다. 아모레퍼시픽의 하이엔드 스킨케어 브랜드 에이피 뷰티 (AP BEAUTY)가 세정력과 피부 컨디션 관리를 동시에 겨냥한 신제품 으로...",
+ "published_at": "2026-12-09T09:36:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "뷰티 신제품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "에이피 뷰티"
+  ],
+  "companies": [
+   "아모레퍼시픽"
+  ],
+  "keywords": [
+   "프리미엄 스킨케어",
+   "클렌저",
+   "하이엔드 스킨케어"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "프라임 리저브 오일 인 젤 클렌저",
+    "brand": "에이피 뷰티",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "에이피 뷰티 , '프라임 리저브 오일 인 젤 클렌저' 출시",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "에이피 뷰티가 세정과 피부 컨디션 관리를 겨냥한 오일 인 젤 클렌저를 출시한다.",
+  "key_fact_quote": "아모레퍼시픽의 하이엔드 스킨케어 브랜드 에이피 뷰티 (AP BEAUTY)가 세정력과 피부 컨디션 관리를 동시에 겨냥한 신제품 으로",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-09T21:32:06+00:00",
+ "had_body": false
+}

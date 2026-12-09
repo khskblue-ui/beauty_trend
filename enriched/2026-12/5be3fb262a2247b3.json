@@ -1,0 +1,43 @@
+{
+ "doc_id": "5be3fb262a2247b3",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.smedaily.co.kr/news/articleView.html?idxno=367261",
+ "title": "콜마 뷰티·제약 해외 승부수",
+ "summary": "화장품 사업의 해외 영업과 제약 사업의 신약 개발을 이끌 인물을 각각 전면에 세운 인사다. 박상용 사장... 다만 승인 여부는 심사 결과를 지켜봐야 하고, 미국에는 이미 같은 계열의 경쟁 약물이 출시 돼 있다.",
+ "published_at": "2026-12-09T10:40:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "콜마"
+  ],
+  "keywords": [
+   "임원 인사",
+   "해외 영업"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "콜마가 화장품 해외 영업과 제약 신약 개발을 이끌 인물을 전면에 세웠다.",
+  "key_fact_quote": "화장품 사업의 해외 영업과 제약 사업의 신약 개발을 이끌 인물을 각각 전면에 세운 인사다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-09T21:32:06+00:00",
+ "had_body": false
+}

@@ -1,0 +1,53 @@
+{
+ "doc_id": "4aa5ce5e494bb084",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://news.bizwatch.co.kr/article/consumer/2026/12/08/0034",
+ "title": "[인터뷰티]미국 사로잡은 '누니' 립오일…다음은 '1억개 클럽'",
+ "summary": "[편집자] 립스틱과 틴트, 글로스까지 입술에 바르는 화장품 은 종류가 다양하다. 그 중 '립오일'은 립밤의... 하지만 누니 립오일은 출시 초기만 해도 큰 반응을 얻지 못했다. 립오일 자체가 립 제품 가운데 존재감이 크지...",
+ "published_at": "2026-12-09T10:30:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "makeup",
+  "event_type": "market_trend",
+  "countries": [
+   "US"
+  ],
+  "brands": [
+   "누니"
+  ],
+  "companies": [],
+  "keywords": [
+   "립오일",
+   "립 제품"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "누니 립오일",
+    "brand": "누니",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "누니 립오일이 미국 시장에서 인기를 얻었다.",
+  "key_fact_quote": "[인터뷰티]미국 사로잡은 '누니' 립오일…다음은 '1억개 클럽'",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-09T21:32:06+00:00",
+ "had_body": false
+}

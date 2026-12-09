@@ -1,0 +1,43 @@
+{
+ "doc_id": "1ad08e9c0f6b0bcb",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.mk.co.kr/article/12226233",
+ "title": "‘애프터 다이어트 시장’ 활활…‘오젬픽 뷰티’",
+ "summary": "미국에서 위고비·마운자로보다 앞서 출시 돼 체중 감량 목적으로도 널리 사용되면서 비만약 열풍을... 국내외 미용의료· 화장품 ·홈뷰티 기업이 ‘살 빠진 다음 시장’에 주목하는 배경이다. 비만약이 데려온 뷰티업계...",
+ "published_at": "2026-12-09T21:01:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "US",
+   "KR"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "오젬픽 뷰티",
+   "애프터 다이어트 시장",
+   "홈뷰티"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "비만약 확산으로 미용의료와 화장품, 홈뷰티 기업이 체중 감량 이후 시장에 주목하고 있다.",
+  "key_fact_quote": "국내외 미용의료· 화장품 ·홈뷰티 기업이 ‘살 빠진 다음 시장’에 주목하는 배경이다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-09T21:32:06+00:00",
+ "had_body": false
+}

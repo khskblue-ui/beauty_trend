@@ -1,0 +1,49 @@
+{
+ "doc_id": "ef070ad360936601",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.beyondpost.co.kr/view.php?ud=20261209093403301646a9e4dd7f_30",
+ "title": "토니모리 본셉, ‘2026 다이소몰 뷰티 결산’ 5개 부문 1위",
+ "summary": "다이소몰 뷰티 결산은 지난 1년간의 화장품 판매 실적과 소비자 리뷰 데이터를 분석해 부문별 우수 상품을... 올해는 NMN 기반 스킨케어와 색조 신제품 을 출시하며 전체 제품군을 70여 종으로 확대했다. 토니모리는...",
+ "published_at": "2026-12-09T09:36:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "본셉",
+   "토니모리"
+  ],
+  "companies": [
+   "토니모리",
+   "다이소몰"
+  ],
+  "keywords": [
+   "다이소 뷰티",
+   "슬로우에이징",
+   "가성비 화장품"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "events": [],
+  "ingredients": [],
+  "key_fact": null,
+  "key_fact_quote": null,
+  "dropped": []
+ },
+ "model": null,
+ "prompt_version": "enrich-v3",
+ "copied_from": "196c15c97ef8d3cc",
+ "enriched_at": "2026-12-09T21:32:06+00:00",
+ "had_body": false
+}

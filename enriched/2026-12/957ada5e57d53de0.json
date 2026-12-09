@@ -1,0 +1,55 @@
+{
+ "doc_id": "957ada5e57d53de0",
+ "source": "cosinkorea",
+ "source_name": "코스인코리아",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "http://www.cosinkorea.com/news/article.html?no=58905",
+ "title": "코트라, 2027 세계시장 키워드로 ‘인공지능‧현지화‧K-소비재’ 제시",
+ "summary": "[코스인코리아닷컴 김민석 기자]코트라는 12월 8일 서울 파르나스호텔에서 개최된 제28회 설명회에서는 유명희 고려대 국제대학원 특임교수(전 통상교섭본부장)의 ‘통상환경 변화와 세계경제 전망’에 대한 기조연설에 이어 코트라 10개 해외지역본부장 전원이 연사로 나섰다. 코트라 해외지역본부…",
+ "published_at": "2026-12-09T15:22:46+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR",
+   "US"
+  ],
+  "brands": [],
+  "companies": [
+   "코트라",
+   "월마트"
+  ],
+  "keywords": [
+   "K소비재 수출",
+   "현지화",
+   "수출 다변화",
+   "K뷰티 수출"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "코트라가 내년 세계시장 기회 요인으로 인공지능 전환과 현지화, K소비재를 제시했다.",
+  "key_fact_quote": "코트라 해외지역본부장들은 수출 1조 달러를 넘어 수출 다변화를 이끌 공통의 기회 요인으로 ‘인공지능 전환(AX)’, ‘현지화’, ‘K-소비재’를 꼽았다.",
+  "events": [
+   {
+    "name": "제28회 설명회",
+    "start_date": "2026-12-08",
+    "end_date": null,
+    "place": "서울 파르나스호텔",
+    "quote": "코트라는 12월 8일 서울 파르나스호텔에서 개최된 제28회 설명회에서는 유명희 고려대 국제대학원 특임교수(전 통상교섭본부장)의 ‘통상환경 변화와 세계경제 전망’에 대한 기조연설에 이어 코트라 10개 해외지역본부장 전원이 연사로 나섰다."
+   }
+  ],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-09T21:32:06+00:00",
+ "had_body": true
+}

@@ -1,0 +1,49 @@
+{
+ "doc_id": "45217ae73b248b46",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892027",
+ "title": "토니모리 본셉, 다이소몰 뷰티 5관왕",
+ "summary": "다이소몰 뷰티 결산'에서 5개 부문 1위에 올랐다고 9일 밝혔다. 기존 인기 상품과 올해 선보인 신제품 이... 한편 토니모리는 2006년 설립 이후 스킨케어와 색조 등 약 2500개의 뷰티 제품을 출시 해 온 글로벌 뷰티 ...",
+ "published_at": "2026-12-09T13:12:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "뷰티 신제품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "본셉",
+   "토니모리"
+  ],
+  "companies": [
+   "토니모리",
+   "다이소몰"
+  ],
+  "keywords": [
+   "다이소 뷰티",
+   "가성비 화장품",
+   "앰플"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "events": [],
+  "ingredients": [],
+  "key_fact": null,
+  "key_fact_quote": null,
+  "dropped": []
+ },
+ "model": null,
+ "prompt_version": "enrich-v3",
+ "copied_from": "f2d9ad3c0e08b473",
+ "enriched_at": "2026-12-09T21:32:06+00:00",
+ "had_body": false
+}

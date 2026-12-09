@@ -1,0 +1,55 @@
+{
+ "doc_id": "3472571180f9ac3a",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.fashionbiz.co.kr/article/231712",
+ "title": "태영코스메틱, 듀얼 컬러 시스템 적용한 ‘보토시카 더마 리프팅 듀얼 ...",
+ "summary": "안티에이징 전문 화장품 기업 태영코스메틱(대표 황창주)이 그린과 베이지 두 가지 컬러 제형을 적용한 신제품 ‘보토시카 더마 리프팅 듀얼 BB’를 론칭한다. 첫 방송은 오는 12월 10일 오후 10시 55분 홈앤쇼핑에서...",
+ "published_at": "2026-12-09T09:46:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "makeup",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "태영코스메틱",
+   "홈앤쇼핑"
+  ],
+  "keywords": [
+   "안티에이징",
+   "BB크림",
+   "홈쇼핑 뷰티"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "보토시카 더마 리프팅 듀얼 BB",
+    "brand": null,
+    "launch_date": "2026-12-10",
+    "launch_status": "upcoming",
+    "launch_quote": "안티에이징 전문 화장품 기업 태영코스메틱(대표 황창주)이 그린과 베이지 두 가지 컬러 제형을 적용한 신제품 ‘보토시카 더마 리프팅 듀얼 BB’를 론칭한다.",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "태영코스메틱이 두 가지 컬러 제형을 적용한 BB 신제품을 홈쇼핑에서 론칭한다.",
+  "key_fact_quote": "안티에이징 전문 화장품 기업 태영코스메틱(대표 황창주)이 그린과 베이지 두 가지 컬러 제형을 적용한 신제품 ‘보토시카 더마 리프팅 듀얼 BB’를 론칭한다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-09T21:32:06+00:00",
+ "had_body": false
+}

@@ -1,0 +1,52 @@
+{
+ "doc_id": "82156c6f8d7bf84f",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.etoday.co.kr/news/view/2658596",
+ "title": "피쓰리엑스, 제론셀베인과 'PRISM PDRN' 화장품 공동개발 MOU 체결",
+ "summary": "한 화장품 을 공동 개발하기로 했다. 개발된 제품은 피쓰리엑스 브랜드로 출시 된다. 협약에 따라 제론셀베인은 PRISM PDRN 원료 공급과 함께 원료 관련 기술 및 학술 자문을 맡는다. 피쓰리엑스는 제품 기획과 생산...",
+ "published_at": "2026-12-09T09:06:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "ingredient",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "피쓰리엑스"
+  ],
+  "companies": [
+   "피쓰리엑스",
+   "제론셀베인"
+  ],
+  "keywords": [
+   "PDRN 화장품",
+   "공동 개발",
+   "원료 공급"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "피쓰리엑스와 제론셀베인이 PRISM PDRN 원료로 화장품을 공동 개발하기로 했다.",
+  "key_fact_quote": "협약에 따라 제론셀베인은 PRISM PDRN 원료 공급과 함께 원료 관련 기술 및 학술 자문을 맡는다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "PRISM PDRN",
+    "quote": "협약에 따라 제론셀베인은 PRISM PDRN 원료 공급과 함께 원료 관련 기술 및 학술 자문을 맡는다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-09T21:32:05+00:00",
+ "had_body": false
+}

@@ -1,0 +1,47 @@
+{
+ "doc_id": "ae3886d8159e8400",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.dailysmart.co.kr/news/articleView.html?idxno=133852",
+ "title": "DK 센텔리안, 마데카파마시아 홈쇼핑 진출…첫 방송서 뷰티 매출 1위",
+ "summary": "DK 센텔리안(구 동국제약)이 약국 중심으로 판매해 온 프리미엄 더마 리페어 브랜드 '마데카파마시아'의 유통 채널을 홈쇼핑으로 넓힌다. DK 센텔리안은 지난달 29일 현대홈쇼핑을 통해 마데카파마시아를 론칭 하고...",
+ "published_at": "2026-12-09T11:26:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "뷰티 브랜드 론칭",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "마데카파마시아"
+  ],
+  "companies": [
+   "DK 센텔리안",
+   "현대홈쇼핑"
+  ],
+  "keywords": [
+   "더마 뷰티",
+   "홈쇼핑"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "events": [],
+  "ingredients": [],
+  "key_fact": null,
+  "key_fact_quote": null,
+  "dropped": []
+ },
+ "model": null,
+ "prompt_version": "enrich-v3",
+ "copied_from": "eca8c9a654e5dedf",
+ "enriched_at": "2026-12-09T21:32:06+00:00",
+ "had_body": false
+}

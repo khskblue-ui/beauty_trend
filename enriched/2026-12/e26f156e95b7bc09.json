@@ -1,0 +1,47 @@
+{
+ "doc_id": "e26f156e95b7bc09",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.nextdaily.co.kr/news/articleView.html?idxno=255848",
+ "title": "DK 센텔리안, 약국 화장품 '마데카파마시아' 안방 진출",
+ "summary": "DK 센텔리안(구 동국제약, 대표이사 송준호)이 약국 판매용 고기능성 고급 화장품 으로 알려진 더마 리페어 브랜드 '마데카파마시아'의 무대를 홈쇼핑으로 넓혔다. 회사는 현대홈쇼핑에서 브랜드 출시 를 알리고 신상품...",
+ "published_at": "2026-12-09T10:58:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "마데카파마시아"
+  ],
+  "companies": [
+   "DK 센텔리안",
+   "현대홈쇼핑"
+  ],
+  "keywords": [
+   "약국 화장품",
+   "더마 리페어",
+   "홈쇼핑 채널 확대"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "DK 센텔리안이 약국 화장품 브랜드 마데카파마시아의 판매 채널을 홈쇼핑으로 넓혔다.",
+  "key_fact_quote": "DK 센텔리안(구 동국제약, 대표이사 송준호)이 약국 판매용 고기능성 고급 화장품 으로 알려진 더마 리페어 브랜드 '마데카파마시아'의 무대를 홈쇼핑으로 넓혔다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-09T21:32:06+00:00",
+ "had_body": false
+}

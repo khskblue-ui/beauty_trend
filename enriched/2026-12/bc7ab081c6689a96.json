@@ -1,0 +1,60 @@
+{
+ "doc_id": "bc7ab081c6689a96",
+ "source": "cosmorning",
+ "source_name": "코스모닝",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.cosmorning.com/news/article.html?no=54155",
+ "title": "美 검색어 1위 메디큐브, 유럽 베스트셀러도 장악",
+ "summary": "메디큐브가 미국에 이어 유럽 아마존서 존재감을 키웠다. 이번 미국 블랙프라이데이 매출은 전년 대비 두 배 이상 늘었다. 유럽 주요국에서는 K-뷰티 브랜드 가운데 가장 많은 제품을 베스트셀러 순위에 올렸다. 에이피알(대표 김병훈)은 지난 11월 19일부터 30일까지 12일 동안 미국·유럽 아마존 블랙프라…",
+ "published_at": "2026-12-09T20:32:44+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "US",
+   "GB",
+   "ES",
+   "IT"
+  ],
+  "brands": [
+   "메디큐브"
+  ],
+  "companies": [
+   "에이피알"
+  ],
+  "keywords": [
+   "K-뷰티",
+   "블랙프라이데이",
+   "아마존 판매",
+   "뷰티 디바이스"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "부스터 프로 X2",
+    "brand": "메디큐브",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "메디큐브가 미국과 유럽 아마존 블랙프라이데이 행사에서 판매 순위 상위권에 다수 제품을 올렸다.",
+  "key_fact_quote": "메디큐브가 미국에 이어 유럽 아마존서 존재감을 키웠다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-09T21:32:06+00:00",
+ "had_body": true
+}

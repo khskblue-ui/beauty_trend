@@ -1,0 +1,44 @@
+{
+ "doc_id": "4ee9227b4154d249",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://theopiniontimes.news/%ec%a7%9d%ed%89%81-k-%eb%b7%b0%ed%8b%b0-%ed%95%b4%ec%99%b8-%ec%9c%a0%ed%86%b5%eb%a7%9d-%ec%a0%95%ec%a1%b0%ec%a4%80-%ec%98%a8%c2%b7%ec%98%a4%ed%94%84%eb%9d%bc%ec%9d%b8/",
+ "title": "‘짝퉁 K - 뷰티 ’ 해외 유통망 정조준… 온·오프라인 단속으로 약 7만 건...",
+ "summary": "이와 함께 지식재산처는 현장 중심의 지식재산 보호 정책을 구체화하기 위해 이날 오전 10시 서울 강남구에 위치한 K - 뷰티 수출 선도기업 크레이버코퍼레이션을 방문해 현장소통 간담회를 진행했다....",
+ "published_at": "2026-12-09T12:05:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "regulation",
+  "event_type": "regulation",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "크레이버코퍼레이션"
+  ],
+  "keywords": [
+   "위조상품",
+   "지식재산권 보호",
+   "K-뷰티 수출"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "지식재산처가 해외 K-뷰티 위조상품 유통망 단속에 나서고 크레이버코퍼레이션에서 간담회를 열었다.",
+  "key_fact_quote": "이와 함께 지식재산처는 현장 중심의 지식재산 보호 정책을 구체화하기 위해 이날 오전 10시 서울 강남구에 위치한 K - 뷰티 수출 선도기업 크레이버코퍼레이션을 방문해 현장소통 간담회를 진행했다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-09T21:32:06+00:00",
+ "had_body": false
+}

@@ -1,0 +1,56 @@
+{
+ "doc_id": "805170aada11ee85",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.nextdaily.co.kr/news/articleView.html?idxno=255835",
+ "title": "에이피 뷰티 , 안티에이징 라인 '프라임 리저브'에 클렌저 추가…'리트리...",
+ "summary": "아모레퍼시픽의 하이엔드 스킨케어 브랜드 에이피 뷰티 (AP BEAUTY)가 신제품 '프라임 리저브 리트리니티 오일 인 젤 클렌저'를 내놓는다. 안티에이징 라인 '프라임 리저브(PRIME RESERVE)'의 케어 범위를 세안 단계까지 넓힌...",
+ "published_at": "2026-12-09T10:34:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "뷰티 신제품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "에이피 뷰티"
+  ],
+  "companies": [
+   "아모레퍼시픽"
+  ],
+  "keywords": [
+   "안티에이징",
+   "하이엔드 스킨케어",
+   "클렌저"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "프라임 리저브 리트리니티 오일 인 젤 클렌저",
+    "brand": "에이피 뷰티",
+    "launch_date": null,
+    "launch_status": "upcoming",
+    "launch_quote": "아모레퍼시픽의 하이엔드 스킨케어 브랜드 에이피 뷰티 (AP BEAUTY)가 신제품 '프라임 리저브 리트리니티 오일 인 젤 클렌저'를 내놓는다.",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "에이피 뷰티가 안티에이징 라인 프라임 리저브에 오일 인 젤 클렌저를 더한다.",
+  "key_fact_quote": "아모레퍼시픽의 하이엔드 스킨케어 브랜드 에이피 뷰티 (AP BEAUTY)가 신제품 '프라임 리저브 리트리니티 오일 인 젤 클렌저'를 내놓는다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-09T21:32:06+00:00",
+ "had_body": false
+}

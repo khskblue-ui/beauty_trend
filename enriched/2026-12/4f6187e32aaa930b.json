@@ -1,0 +1,47 @@
+{
+ "doc_id": "4f6187e32aaa930b",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.socialvalue.kr/news/view/1065578520366534",
+ "title": "무신사·올리브영 갈등 수면 위로…“ 뷰티 브랜드 입점 방해 정황”",
+ "summary": "오프라인 뷰티 시장을 둘러싼 무신사와 CJ올리브영의 갈등이 수면 위로 떠올랐다. 무신사가 화장품 브랜드 ... 무신사는 지난 2020년 4월 무신사 뷰티 를 론칭 하고 이듬해부터 뷰티 사업을 본격적으로 전개해 왔다. 온라인을...",
+ "published_at": "2026-12-09T11:06:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "뷰티 브랜드 론칭",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "무신사 뷰티"
+  ],
+  "companies": [
+   "무신사",
+   "CJ올리브영"
+  ],
+  "keywords": [
+   "오프라인 뷰티 시장",
+   "브랜드 입점 경쟁",
+   "뷰티 유통"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "오프라인 뷰티 시장을 두고 무신사와 CJ올리브영의 갈등이 드러났다.",
+  "key_fact_quote": "오프라인 뷰티 시장을 둘러싼 무신사와 CJ올리브영의 갈등이 수면 위로 떠올랐다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-09T21:32:06+00:00",
+ "had_body": false
+}

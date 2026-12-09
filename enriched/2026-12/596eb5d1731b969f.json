@@ -1,0 +1,52 @@
+{
+ "doc_id": "596eb5d1731b969f",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.cstimes.com/news/articleView.html?idxno=731058",
+ "title": "향기로 건네는 고마움…뷰티업계, 연말 향수·뷰티 선물 경쟁",
+ "summary": "향수로는 조향사 린 해리스와 작가 나이젤 슬레이터가 협업한 우디 계열의 'INK REWRITTEN 오 드 퍼퓸'을 선보였다. 여기에 인센스와 노트북, 트래블 키트도 컬렉션에 포함됐다. 도산 플래그십 스토어에는 선물을 고른 고객이...",
+ "published_at": "2026-12-09T08:04:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "조향사",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "fragrance",
+  "event_type": "product_launch",
+  "countries": [],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "연말 향수 선물",
+   "우디 향수",
+   "조향사 협업"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "INK REWRITTEN 오 드 퍼퓸",
+    "brand": null,
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "향수로는 조향사 린 해리스와 작가 나이젤 슬레이터가 협업한 우디 계열의 'INK REWRITTEN 오 드 퍼퓸'을 선보였다.",
+    "notes": [
+     "우디"
+    ],
+    "notes_quote": "향수로는 조향사 린 해리스와 작가 나이젤 슬레이터가 협업한 우디 계열의 'INK REWRITTEN 오 드 퍼퓸'을 선보였다."
+   }
+  ],
+  "key_fact": "조향사와 작가가 협업한 우디 계열 향수가 연말 선물 컬렉션으로 나왔다.",
+  "key_fact_quote": "향수로는 조향사 린 해리스와 작가 나이젤 슬레이터가 협업한 우디 계열의 'INK REWRITTEN 오 드 퍼퓸'을 선보였다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-09T21:32:05+00:00",
+ "had_body": false
+}

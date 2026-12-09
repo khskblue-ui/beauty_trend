@@ -1,0 +1,40 @@
+{
+ "doc_id": "edfc8006351dcffd",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://mhnse.com/news/articleView.html?idxno=1730657",
+ "title": "태연, 재력 이 정도일 줄이야…\"2m 훌쩍 넘는 숍 화장대+메이크업 전용...",
+ "summary": "화장품 할인 기간이 되면 설레느냐는 질문에 그는 매일매일 신제품 과 '오늘의 특가'를 살펴본다고 했다. 이어 \"세일할 때 사면 좋지만 기다릴 수가 없다. 보면 일단 담고 산다\"고 말했다. 집도 화장품 취향에 맞춰 꾸몄다....",
+ "published_at": "2026-12-09T15:07:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": false,
+  "category": "other",
+  "event_type": "other",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "연예인 화장품"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "가수 태연이 방송에서 화장품 구매 습관을 소개했다.",
+  "key_fact_quote": "화장품 할인 기간이 되면 설레느냐는 질문에 그는 매일매일 신제품 과 '오늘의 특가'를 살펴본다고 했다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-09T21:32:06+00:00",
+ "had_body": false
+}

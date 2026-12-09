@@ -1,0 +1,53 @@
+{
+ "doc_id": "4d3951427237c8d6",
+ "source": "cosmorning",
+ "source_name": "코스모닝",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.cosmorning.com/news/article.html?no=54156",
+ "title": "물속에서 찾은 K-뷰티 미백 소재…‘대가래’의 재발견",
+ "summary": "국내 하천에서 자라는 담수식물 ‘대가래’가 새로운 천연 미백 화장품 소재 후보로 떠올랐다. 대가래는 세포실험에서 멜라닌 생성량을 약 24% 줄이고, 색소 합성에 관여하는 주요 단백질의 발현을 억제한 것으로 나타났다. 기후에너지환경부 산하 국립낙동강생물자원관(관장 용석원)은 대가래(Potamo…",
+ "published_at": "2026-12-09T20:40:30+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "ingredient",
+  "event_type": "ingredient",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "국립낙동강생물자원관"
+  ],
+  "keywords": [
+   "천연 미백 소재",
+   "자생식물 원료",
+   "미백 화장품"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "국립낙동강생물자원관이 담수식물 대가래 추출물의 멜라닌 생성 억제 효과를 확인했다.",
+  "key_fact_quote": "기후에너지환경부 산하 국립낙동강생물자원관(관장 용석원)은 대가래(Potamogeton wrightii) 추출물의 멜라닌 생성 억제 효과를 확인했다고 9일 밝혔다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "대가래",
+    "quote": "국내 하천에서 자라는 담수식물 ‘대가래’가 새로운 천연 미백 화장품 소재 후보로 떠올랐다."
+   },
+   {
+    "name": "대가래 추출물",
+    "quote": "연구진은 이번 성과를 바탕으로 지난 1일 ‘대가래 추출물을 이용한 피부 미백용 조성물’ 특허를 출원했다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-09T21:32:06+00:00",
+ "had_body": true
+}

@@ -1,0 +1,52 @@
+{
+ "doc_id": "0f427fc844c7a728",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.wikitree.co.kr/articles/1181731",
+ "title": "K - 뷰티 브랜드 믹순, 콩 발효 에센스로 65개국 진출 성공기",
+ "summary": "미니멀 스킨케어와 특정 원료에 집중한 '원 패스' 전략을 앞세운 브랜드들이 북미·일본·동남아 시장에서 잇따라 주목받으면서, 원료 중심의 스토리텔링이 K - 뷰티 수출 경쟁력의 핵심 요소로 부각되고 있다는 평가가...",
+ "published_at": "2026-12-09T13:32:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "market_trend",
+  "countries": [
+   "KR",
+   "US",
+   "JP"
+  ],
+  "brands": [
+   "믹순"
+  ],
+  "companies": [],
+  "keywords": [
+   "원료 중심 스토리텔링",
+   "미니멀 스킨케어",
+   "발효 에센스",
+   "K-뷰티 수출"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "특정 원료에 집중한 브랜드들이 해외에서 주목받으며 원료 중심 스토리텔링이 K-뷰티 수출 경쟁력으로 떠오르고 있다.",
+  "key_fact_quote": "미니멀 스킨케어와 특정 원료에 집중한 '원 패스' 전략을 앞세운 브랜드들이 북미·일본·동남아 시장에서 잇따라 주목받으면서, 원료 중심의 스토리텔링이 K - 뷰티 수출 경쟁력의 핵심 요소로 부각되고 있다는 평가가",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "콩",
+    "quote": "K - 뷰티 브랜드 믹순, 콩 발효 에센스로 65개국 진출 성공기"
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-09T21:32:06+00:00",
+ "had_body": false
+}

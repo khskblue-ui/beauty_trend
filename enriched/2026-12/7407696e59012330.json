@@ -1,0 +1,66 @@
+{
+ "doc_id": "7407696e59012330",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100752",
+ "title": "파켓, 3천만 불 수출의 탑 수상…믹순 글로벌 경쟁력 입증",
+ "summary": "브랜드 믹순(Mixsoon)을 전개하는 주식회사 파켓이 서울 강남구 코엑스에서 열린 ‘제63회 무역의 날’ 기념식에서 ‘3천만 불 수출의 탑’을 수상했다고 밝혔다.이번 수상은 파켓의 세 번째 수출의 탑 수상으로, 2020년 ‘300만 불 수출의 탑’, 2024년 ‘1천만 불 수출의 탑’에 이어 다시 한번 해외 수출 성과를 인정받았다. 수출의 탑은 해외 시장 개척과 수출 확대에 기여한 기업을 대상으로 수출 실적에 따라 수여되는 상이다.파켓은 스킨케어 브랜드 믹순을 중심으로 글로벌 시장에서 성장세를 이어가고 있다. 특히 콩 발효 에센스",
+ "published_at": "2026-12-09T09:48:35+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "business",
+  "countries": [
+   "KR",
+   "US",
+   "JP"
+  ],
+  "brands": [
+   "믹순"
+  ],
+  "companies": [
+   "파켓"
+  ],
+  "keywords": [
+   "원료 중심 스킨케어",
+   "미니멀 스킨케어",
+   "수출의 탑",
+   "D2C"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "믹순을 전개하는 파켓이 무역의 날 기념식에서 수출의 탑을 받았다.",
+  "key_fact_quote": "브랜드 믹순(Mixsoon)을 전개하는 주식회사 파켓이 서울 강남구 코엑스에서 열린 ‘제63회 무역의 날’ 기념식에서 ‘3천만 불 수출의 탑’을 수상했다고 밝혔다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "PDRN",
+    "quote": "특히 콩 발효 에센스와 크림 등으로 대표되는 콩 라인을 핵심 제품군으로 육성한 데 이어, PDRN과 쌀, 센텔라 등 신규 성분 기반 제품군을 확대하며 매출 구조를 다변화하고 있다."
+   },
+   {
+    "name": "쌀",
+    "quote": "특히 콩 발효 에센스와 크림 등으로 대표되는 콩 라인을 핵심 제품군으로 육성한 데 이어, PDRN과 쌀, 센텔라 등 신규 성분 기반 제품군을 확대하며 매출 구조를 다변화하고 있다."
+   },
+   {
+    "name": "센텔라",
+    "quote": "특히 콩 발효 에센스와 크림 등으로 대표되는 콩 라인을 핵심 제품군으로 육성한 데 이어, PDRN과 쌀, 센텔라 등 신규 성분 기반 제품군을 확대하며 매출 구조를 다변화하고 있다."
+   },
+   {
+    "name": "콩 발효물",
+    "quote": "믹순은 국내 산지에서 엄선한 원료와 특허받은 콩 발효물을 바탕으로 출발한 순수 원료주의 스킨케어 브랜드다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-09T21:32:06+00:00",
+ "had_body": true
+}

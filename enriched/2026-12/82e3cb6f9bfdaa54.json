@@ -1,0 +1,86 @@
+{
+ "doc_id": "82e3cb6f9bfdaa54",
+ "source": "thebk",
+ "source_name": "뷰티경제",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.thebk.co.kr/news/articleView.html?idxno=313293",
+ "title": "체취 관리...각질 케어? 나에게 적합한 겨울철 바디케어",
+ "summary": "최근 오딧세이와 럽센트가 각각 신제품을 선보이며 겨울철 바디케어 시장을 공략한다. 두 제품 모두 향을 강조한 바디케어 제품이지만, 소비자에게 제공하는 가치에는 차이가 있다.오딧세이 바디워시는 체취 관리에 초점을 맞추었다. 향으로 냄새를 감소하기 보다 체취 원인 물질을 씻어내는 데 중점을 뒀다. 제품에는 땀 냄새와 발 냄새, 중년 남성의 체취 원인 물질로 알려진 노넨알 등을 세정하는 기능이 적용됐으며, 항균 효과와 여드름성 피부 완화 기능성도 갖췄다.사용 편의성도 주목된다. 바디워시 형태로 매일 사용하기 적합하며, 운동이나 골프 등",
+ "published_at": "2026-12-09T10:30:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "body",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "오딧세이",
+   "럽센트"
+  ],
+  "companies": [],
+  "keywords": [
+   "바디케어",
+   "체취 관리",
+   "바디 스크럽",
+   "향 바디워시"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "오딧세이 바디워시",
+    "brand": "오딧세이",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "최근 오딧세이와 럽센트가 각각 신제품을 선보이며 겨울철 바디케어 시장을 공략한다.",
+    "notes": [
+     "시트러스 플로럴"
+    ],
+    "notes_quote": "여기에 브랜드의 시그니처 시트러스 플로럴 향으로 은은한 향을 선호하는 소비자 수요를 겨냥했다."
+   },
+   {
+    "name": "럽센트 스크럽",
+    "brand": "럽센트",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "최근 오딧세이와 럽센트가 각각 신제품을 선보이며 겨울철 바디케어 시장을 공략한다.",
+    "notes": [
+     "생화향"
+    ],
+    "notes_quote": "향은 프랑스산 향료를 적용한 생화향 계열로 차별화를 시도했다."
+   }
+  ],
+  "key_fact": "오딧세이와 럽센트가 향을 강조한 겨울철 바디케어 신제품을 선보였다.",
+  "key_fact_quote": "최근 오딧세이와 럽센트가 각각 신제품을 선보이며 겨울철 바디케어 시장을 공략한다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "노넨알",
+    "quote": "제품에는 땀 냄새와 발 냄새, 중년 남성의 체취 원인 물질로 알려진 노넨알 등을 세정하는 기능이 적용됐으며, 항균 효과와 여드름성 피부 완화 기능성도 갖췄다."
+   },
+   {
+    "name": "AHA",
+    "quote": "제품에는 AHA·LHA 성분과 3종 오일, 글리세린 등을 함유해 각질 관리와 함께 보습을 중요하게 여기면서 피부 광채 개선 효과로 매끄러운 피부 표현을 원하는 소비자를 공략한다."
+   },
+   {
+    "name": "LHA",
+    "quote": "제품에는 AHA·LHA 성분과 3종 오일, 글리세린 등을 함유해 각질 관리와 함께 보습을 중요하게 여기면서 피부 광채 개선 효과로 매끄러운 피부 표현을 원하는 소비자를 공략한다."
+   },
+   {
+    "name": "글리세린",
+    "quote": "제품에는 AHA·LHA 성분과 3종 오일, 글리세린 등을 함유해 각질 관리와 함께 보습을 중요하게 여기면서 피부 광채 개선 효과로 매끄러운 피부 표현을 원하는 소비자를 공략한다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-09T21:32:06+00:00",
+ "had_body": true
+}

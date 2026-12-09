@@ -1,0 +1,46 @@
+{
+ "doc_id": "6ca03eef1f527d59",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.newsis.com/view/NISX20261209_0003901692",
+ "title": "현대홈쇼핑, 오프라인 뷰티 숍 '코아시스' 1년 새 5곳으로",
+ "summary": "취급 브랜드 와 상품 수도 늘린 데 이어 자체 기획 상품을 강화하며 오프라인 뷰티 사업의 경쟁력 확보에 나섰다. 현대홈쇼핑은 오는 10일부터 31일까지 총 5개 코아시스 전 매장에서 론칭 1주년 기념 '해피 코아시스...",
+ "published_at": "2026-12-09T11:22:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "뷰티 브랜드 론칭",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "코아시스"
+  ],
+  "companies": [
+   "현대홈쇼핑"
+  ],
+  "keywords": [
+   "오프라인 뷰티 매장",
+   "뷰티 편집숍",
+   "자체 기획 상품"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "현대홈쇼핑이 오프라인 뷰티 숍 코아시스 매장을 늘리고 자체 기획 상품을 강화하고 있다.",
+  "key_fact_quote": "취급 브랜드 와 상품 수도 늘린 데 이어 자체 기획 상품을 강화하며 오프라인 뷰티 사업의 경쟁력 확보에 나섰다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-09T21:32:06+00:00",
+ "had_body": false
+}

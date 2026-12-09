@@ -1,0 +1,46 @@
+{
+ "doc_id": "450892dd51d977ee",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=891906",
+ "title": "K-뷰티 흥행에 피엔케이도 웃었다…수주잔고 59% 급증",
+ "summary": "해외 진출을 준비하는 화장품 기업을 대상으로는 지원 범위를 제품 기획부터 현지 출시 까지 확대했다. 다양한 인종의 시험 참여자를 확보하고 영문 시험보고서 제공 체계를 구축하는 한편 아마존과 큐텐 등 글로벌 유통...",
+ "published_at": "2026-12-09T10:22:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "피엔케이",
+   "아마존",
+   "큐텐"
+  ],
+  "keywords": [
+   "피부 임상시험",
+   "수주 확대",
+   "해외 진출 지원"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "피엔케이가 K-뷰티 흥행에 힘입어 수주잔고를 크게 늘렸다.",
+  "key_fact_quote": "K-뷰티 흥행에 피엔케이도 웃었다…수주잔고 59% 급증",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-09T21:32:06+00:00",
+ "had_body": false
+}

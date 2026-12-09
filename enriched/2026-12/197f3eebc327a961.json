@@ -1,0 +1,65 @@
+{
+ "doc_id": "197f3eebc327a961",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100762",
+ "title": "조선미녀×오드 밸런스, 덴마크 코펜하겐 크리스마스 팝업 운영",
+ "summary": "에밀리 신들레브(Emili Sindlev)의 덴마크 말차 브랜드 오드 밸런스(Odd Balance)가 12월 11일부터 13일까지 구다이글로벌의 조선미녀(Beauty of Joseon)와 함께 한국 스킨케어와 말차를 함께 즐길 수 있는 크리스마스 팝업 카페를 연다.방문객들은 조선미녀 한정판 말차 음료를 맛보고, 크리스마스 선물과 특별 구성의 뷰티 세트, 오드 밸런스의 말차 제품을 구매할 수 있다. 방문객이 참여할 수 있는 다양한 행사도 열린다.서로 다른 개성을 지닌 두 브랜드가 일상 속 자기 관리와 건강한 삶, 소소한 생활 습관이라",
+ "published_at": "2026-12-09T10:18:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "event",
+  "countries": [
+   "DK",
+   "KR"
+  ],
+  "brands": [
+   "조선미녀",
+   "오드 밸런스"
+  ],
+  "companies": [
+   "구다이글로벌"
+  ],
+  "keywords": [
+   "팝업스토어",
+   "브랜드 협업",
+   "웰니스 뷰티"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "조선미녀와 오드 밸런스가 코펜하겐에서 크리스마스 팝업 카페를 연다.",
+  "key_fact_quote": "에밀리 신들레브(Emili Sindlev)의 덴마크 말차 브랜드 오드 밸런스(Odd Balance)가 12월 11일부터 13일까지 구다이글로벌의 조선미녀(Beauty of Joseon)와 함께 한국 스킨케어와 말차를 함께 즐길 수 있는 크리스마스 팝업 카페를 연다.",
+  "events": [
+   {
+    "name": "크리스마스 팝업 카페",
+    "start_date": "2026-12-11",
+    "end_date": "2026-12-13",
+    "place": "코펜하겐 중심부의 Store Kongensgade 48",
+    "quote": "에밀리 신들레브(Emili Sindlev)의 덴마크 말차 브랜드 오드 밸런스(Odd Balance)가 12월 11일부터 13일까지 구다이글로벌의 조선미녀(Beauty of Joseon)와 함께 한국 스킨케어와 말차를 함께 즐길 수 있는 크리스마스 팝업 카페를 연다."
+   }
+  ],
+  "ingredients": [
+   {
+    "name": "매실",
+    "quote": "조선미녀 스킨케어 제품의 주요 원료인 매실과 쌀에서 착안한 음료다."
+   },
+   {
+    "name": "쌀",
+    "quote": "조선미녀 스킨케어 제품의 주요 원료인 매실과 쌀에서 착안한 음료다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-09T21:32:06+00:00",
+ "had_body": true
+}

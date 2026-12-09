@@ -1,0 +1,46 @@
+{
+ "doc_id": "eca8c9a654e5dedf",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.newsdream.kr/news/articleView.html?idxno=123993",
+ "title": "DK 센텔리안, '마데카파마시아' 현대홈쇼핑 론칭 …\"주말 뷰티 매출 1위\"",
+ "summary": "DK 센텔리안 마케팅 담당자는 \"이번 현대홈쇼핑 론칭 은 마데카파마시아의 제품 경쟁력과 전문성을 토대로 더마 뷰티 브랜드 로서 입지를 확인한 사례\"라며 \"앞으로도 제약 기반 기술을 활용한 피부 고민별 제품을...",
+ "published_at": "2026-12-09T10:32:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "뷰티 브랜드 론칭",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "마데카파마시아"
+  ],
+  "companies": [
+   "DK 센텔리안",
+   "현대홈쇼핑"
+  ],
+  "keywords": [
+   "더마 뷰티",
+   "홈쇼핑"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "DK 센텔리안이 더마 뷰티 브랜드 마데카파마시아를 현대홈쇼핑에 론칭했다.",
+  "key_fact_quote": "DK 센텔리안 마케팅 담당자는 \"이번 현대홈쇼핑 론칭 은 마데카파마시아의 제품 경쟁력과 전문성을 토대로 더마 뷰티 브랜드 로서 입지를 확인한 사례\"라며",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-09T21:32:06+00:00",
+ "had_body": false
+}

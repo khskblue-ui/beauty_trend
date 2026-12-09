@@ -1,0 +1,57 @@
+{
+ "doc_id": "c9aad27f109a1097",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://biz.chosun.com/industry/business_info/2026/12/09/FIG3ZOBD2FBR5F2BMDKD5KES6Y/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+ "title": "태영코스메틱, 보토시카 신제품 ‘더마 리프팅 듀얼 BB’ 출시 예정",
+ "summary": "10일 홈앤쇼핑서 공개, 그린·베이지 두 가지 제형 적용 태영코스메틱(대표 황창주)이 화장품 브랜드 보토시카(BOTOCICA)의 신제품 ‘더마 리프팅 듀얼 BB’를 오는 10일 홈앤쇼핑에서 선보인다. ‘보토시카 더마 리프팅...",
+ "published_at": "2026-12-09T10:22:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "makeup",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "보토시카"
+  ],
+  "companies": [
+   "태영코스메틱",
+   "홈앤쇼핑"
+  ],
+  "keywords": [
+   "BB 크림",
+   "홈쇼핑 론칭",
+   "스킨케어 메이크업"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "더마 리프팅 듀얼 BB",
+    "brand": "보토시카",
+    "launch_date": "2026-12-10",
+    "launch_status": "upcoming",
+    "launch_quote": "태영코스메틱(대표 황창주)이 화장품 브랜드 보토시카(BOTOCICA)의 신제품 ‘더마 리프팅 듀얼 BB’를 오는 10일 홈앤쇼핑에서 선보인다.",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "태영코스메틱이 보토시카 신제품 더마 리프팅 듀얼 BB를 홈앤쇼핑에서 선보인다.",
+  "key_fact_quote": "태영코스메틱(대표 황창주)이 화장품 브랜드 보토시카(BOTOCICA)의 신제품 ‘더마 리프팅 듀얼 BB’를 오는 10일 홈앤쇼핑에서 선보인다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-09T21:32:06+00:00",
+ "had_body": false
+}

@@ -1,0 +1,48 @@
+{
+ "doc_id": "e5e74631911b59fb",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.sedaily.com/article/20124673?ref=naver",
+ "title": "DK 센텔리안, 약국 화장품 ‘마데카파마시아’ 홈쇼핑으로 확대",
+ "summary": "DK 센텔리안(옛 동국제약(086450))이 전국 6000여 약국에서 판매하는 화장품 브랜드 ‘마데카파마시아’의 유통 채널을 홈쇼핑으로 확대했다. 현대홈쇼핑 첫 방송에서 신제품 앰플을 선보인 데 이어 오는 13일 추가 판매...",
+ "published_at": "2026-12-09T15:05:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "마데카파마시아"
+  ],
+  "companies": [
+   "DK 센텔리안",
+   "현대홈쇼핑"
+  ],
+  "keywords": [
+   "약국 화장품",
+   "더마 리페어",
+   "홈쇼핑 채널 확대"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "events": [],
+  "ingredients": [],
+  "key_fact": null,
+  "key_fact_quote": null,
+  "dropped": []
+ },
+ "model": null,
+ "prompt_version": "enrich-v3",
+ "copied_from": "e26f156e95b7bc09",
+ "enriched_at": "2026-12-09T21:32:06+00:00",
+ "had_body": false
+}

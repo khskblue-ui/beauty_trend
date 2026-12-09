@@ -1,0 +1,50 @@
+{
+ "doc_id": "04d8ff6addfb185a",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.bizwnews.com/news/articleView.html?idxno=154602",
+ "title": "롯데홈쇼핑, '광클마켓'에서 뷰티 ·건강식품 파격 할인…고객 몰렸다",
+ "summary": "브랜드존에서는 롯데홈쇼핑이 자체 기획한 '네메르', '엘보틀'뿐 아니라 K -브랜드 수출 플랫폼 '이설'에 입점한 다양한 브랜드가 소개됐다. 쇼핑존에서는 'VT', '보로탈코', '덴프스' 등 뷰티 와 건강식품을 중심으로 다양한...",
+ "published_at": "2026-12-09T08:14:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "네메르",
+   "엘보틀",
+   "VT",
+   "보로탈코",
+   "덴프스"
+  ],
+  "companies": [
+   "롯데홈쇼핑"
+  ],
+  "keywords": [
+   "홈쇼핑 할인 행사",
+   "자체 기획 브랜드",
+   "K-브랜드 수출 플랫폼"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "롯데홈쇼핑이 광클마켓에서 뷰티와 건강식품을 할인 판매해 고객이 몰렸다.",
+  "key_fact_quote": "브랜드존에서는 롯데홈쇼핑이 자체 기획한 '네메르', '엘보틀'뿐 아니라 K -브랜드 수출 플랫폼 '이설'에 입점한 다양한 브랜드가 소개됐다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-09T21:32:05+00:00",
+ "had_body": false
+}

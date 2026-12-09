@@ -1,0 +1,54 @@
+{
+ "doc_id": "f963fab64d24182d",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.e-science.co.kr/news/articleView.html?idxno=141877",
+ "title": "에이피 뷰티 , 안티에이징 클렌저 출시 …젤·오일·밀크 3단계 제형 적용",
+ "summary": "신제품 을 선보인다. 기존 안티에이징 라인의 핵심 성분을 클렌징 단계에도 적용하고, 사용 과정에 따라 제형이 변하는 기술을 도입한 것이 특징이다. 에이피 뷰티 는 '프라임 리저브 리트리니티 오일 인 젤 클렌저'를 출시 ...",
+ "published_at": "2026-12-09T14:30:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "뷰티 신제품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "에이피 뷰티"
+  ],
+  "companies": [],
+  "keywords": [
+   "안티에이징 클렌저",
+   "제형 변화 클렌저",
+   "프리미엄 스킨케어"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "프라임 리저브 리트리니티 오일 인 젤 클렌저",
+    "brand": "에이피 뷰티",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "에이피 뷰티 는 '프라임 리저브 리트리니티 오일 인 젤 클렌저'를 출시",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "에이피 뷰티가 사용 과정에 따라 제형이 바뀌는 안티에이징 클렌저를 출시했다.",
+  "key_fact_quote": "기존 안티에이징 라인의 핵심 성분을 클렌징 단계에도 적용하고, 사용 과정에 따라 제형이 변하는 기술을 도입한 것이 특징이다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-09T21:32:06+00:00",
+ "had_body": false
+}

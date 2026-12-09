@@ -1,0 +1,60 @@
+{
+ "doc_id": "a0d4acd74c45ba23",
+ "source": "cosinkorea",
+ "source_name": "코스인코리아",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "http://www.cosinkorea.com/news/article.html?no=58903",
+ "title": "코비온, 젖산 함유 제형 6주 사용 후 피부 수분도 25% 증가",
+ "summary": "# 유기산의 비교 평가: 가장 지속 가능하고 피부 친화적인 유기산의 탐색 [코스인코리아닷컴 길태윤 기자] 코비온(Corbion)의 유기산 비교 평가에서 젖산 함유 제형을 6주간 사용한 뒤 피부 수분도가 사용 전보다 25% 증가한 것으로 나타났다. 6명이 참여한 보습 평가에서는 젖산과 글리콜산을 각각…",
+ "published_at": "2026-12-09T12:58:34+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "ingredient",
+  "event_type": "ingredient",
+  "countries": [],
+  "brands": [],
+  "companies": [
+   "코비온"
+  ],
+  "keywords": [
+   "유기산",
+   "피부 보습",
+   "탄소발자국",
+   "지속 가능 원료"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "코비온의 유기산 비교 평가에서 젖산 함유 제형이 피부 수분도를 높인 것으로 나타났다.",
+  "key_fact_quote": "코비온(Corbion)의 유기산 비교 평가에서 젖산 함유 제형을 6주간 사용한 뒤 피부 수분도가 사용 전보다 25% 증가한 것으로 나타났다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "젖산",
+    "quote": "코비온(Corbion)의 유기산 비교 평가에서 젖산 함유 제형을 6주간 사용한 뒤 피부 수분도가 사용 전보다 25% 증가한 것으로 나타났다."
+   },
+   {
+    "name": "글리콜산",
+    "quote": "같은 기간 글리콜산 함유 제형의 피부 수분도는 사용 전보다 14% 증가했다."
+   },
+   {
+    "name": "구연산",
+    "quote": "구연산은 6주 시험에 포함되지 않았다."
+   },
+   {
+    "name": "젖산염",
+    "quote": "저자는 피부의 천연보습인자(NMF)를 구성하는 젖산염의 수분 보유 능력이 이 차이에 영향을 줬을 가능성을 짚었다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-09T21:32:06+00:00",
+ "had_body": true
+}

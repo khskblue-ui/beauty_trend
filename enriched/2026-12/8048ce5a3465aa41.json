@@ -1,0 +1,61 @@
+{
+ "doc_id": "8048ce5a3465aa41",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100759",
+ "title": "세르본 ‘튜닝엑스 앰플 크림’, 롯데홈쇼핑 기초세트 부문 연간 1위",
+ "summary": "피부 전달 과학 기반 스킨케어 브랜드 세르본(CELEBON)의 대표 제품 ‘튜닝엑스 앰플 크림(Tuning X Ampoule Cream)’이 롯데홈쇼핑 2026년 기초세트 부문 연간 1위를 차지했다고 9일 밝혔다.세르본은 지난 3월 롯데홈쇼핑에 첫선을 보인 이후 꾸준히 소비자 접점을 확대해 왔다. 특히 대표 제품인 튜닝엑스 앰플 크림은 홈쇼핑 진출 8개월 만에 기초세트 부문 연간 매출 1위에 오르며 국내 스킨케어 시장에서의 경쟁력을 보여줬다.튜닝엑스 앰플 크림은 앰플과 크림의 특성을 하나의 제품에 구현한 스킨케어 제품이다. 유효성분",
+ "published_at": "2026-12-09T10:09:09+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "세르본"
+  ],
+  "companies": [
+   "롯데홈쇼핑"
+  ],
+  "keywords": [
+   "피부 전달 기술",
+   "더마코스메틱",
+   "홈쇼핑"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "튜닝엑스 앰플 크림",
+    "brand": "세르본",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "세르본 튜닝엑스 앰플 크림이 롯데홈쇼핑 기초세트 부문 연간 매출 1위에 올랐다.",
+  "key_fact_quote": "피부 전달 과학 기반 스킨케어 브랜드 세르본(CELEBON)의 대표 제품 ‘튜닝엑스 앰플 크림(Tuning X Ampoule Cream)’이 롯데홈쇼핑 2026년 기초세트 부문 연간 1위를 차지했다고 9일 밝혔다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "세포투과 펩타이드",
+    "quote": "특히 세포투과 펩타이드(Cell-Penetrating Peptide, CPP)를 기반으로 개발한 세르본의 독자적인 ‘NR 전달 기술’을 적용했다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-09T21:32:06+00:00",
+ "had_body": true
+}

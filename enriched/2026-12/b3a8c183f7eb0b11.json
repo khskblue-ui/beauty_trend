@@ -1,0 +1,41 @@
+{
+ "doc_id": "b3a8c183f7eb0b11",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.xportsnews.com/article/2227561",
+ "title": "'한창♥' 장영란, 100만원짜리 향수 에 반했다…\"여왕의 냄새, 딱 나 같아...",
+ "summary": "사업가는 오만 왕족들이 해외 귀빈에게 선물하는 브랜드 라며 80만 원 상당의 향수 를 소개했다. 장영란은 \"냄새가 너무 좋다. 사진 좀 찍게\"라며 감탄했다. 이어 사업가는 최근 구매한 100만 원짜리 향수 를 공개했다. 영국...",
+ "published_at": "2026-12-09T19:41:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "향수 브랜드",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "fragrance",
+  "event_type": "other",
+  "countries": [
+   "OM"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "고가 향수",
+   "럭셔리 향수"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "방송에서 오만 왕족이 선물하는 브랜드의 고가 향수가 소개됐다.",
+  "key_fact_quote": "사업가는 오만 왕족들이 해외 귀빈에게 선물하는 브랜드 라며 80만 원 상당의 향수 를 소개했다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-09T21:32:06+00:00",
+ "had_body": false
+}

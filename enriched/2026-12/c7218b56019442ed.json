@@ -1,0 +1,84 @@
+{
+ "doc_id": "c7218b56019442ed",
+ "source": "thebk",
+ "source_name": "뷰티경제",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.thebk.co.kr/news/articleView.html?idxno=313318",
+ "title": "K-Beauty’s Next Growth Wave Emerges as Derma Beauty and Haircare Gain Ground in the U.S.",
+ "summary": "K-beauty\\'s global success has long been driven by skincare products such as sheet masks, serums and moisturizers.However, recent sales data from major U.S. e-commerce platforms suggest that the industry\\'s next growth wave may come from derma beauty and haircare.During Amazon\\'s Black Friday-Cyber Mon",
+ "published_at": "2026-12-09T10:40:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "market_trend",
+  "countries": [
+   "US",
+   "KR"
+  ],
+  "brands": [
+   "Illiyoon",
+   "Aestura",
+   "COSRX",
+   "Mise-en-scène",
+   "Laboh",
+   "Ayunche",
+   "APE"
+  ],
+  "companies": [
+   "Amorepacific Group",
+   "Amazon",
+   "TikTok Shop"
+  ],
+  "keywords": [
+   "더마 뷰티",
+   "헤어케어",
+   "피부 장벽 케어",
+   "소셜 커머스"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "Ceramide Ato Concentrate Cream",
+    "brand": "Illiyoon",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "Atobarrier365 Cream",
+    "brand": "Aestura",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "Perfect Serum",
+    "brand": "Mise-en-scène",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "미국 이커머스에서 K-뷰티의 다음 성장 동력으로 더마 뷰티와 헤어케어가 떠오르고 있다.",
+  "key_fact_quote": "However, recent sales data from major U.S. e-commerce platforms suggest that the industry's next growth wave may come from derma beauty and haircare.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-09T21:32:06+00:00",
+ "had_body": true
+}

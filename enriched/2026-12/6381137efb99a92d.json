@@ -1,0 +1,40 @@
+{
+ "doc_id": "6381137efb99a92d",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://sports.khan.co.kr/article/202612091633003?pt=nv",
+ "title": "‘영앤리치’ 태연의 통 큰 플렉스…“청담샵보다 큰 메이크업룸 보유...",
+ "summary": "들어가 신제품 과 오늘의 특가를 확인한다. 세일할 때 사면 좋긴 하지만 그때까지 기다릴 수가 없다”며 코스메틱 구매에는 비용과 시간을 아끼지 않는 면모를 드러냈다. 특히 장도연이 “집에 화장품 이 얼마나 많으냐....",
+ "published_at": "2026-12-09T16:34:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": false,
+  "category": "other",
+  "event_type": "other",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "연예인 화장품"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "가수 태연이 방송에서 화장품 구매 습관을 소개했다.",
+  "key_fact_quote": "세일할 때 사면 좋긴 하지만 그때까지 기다릴 수가 없다”며 코스메틱 구매에는 비용과 시간을 아끼지 않는 면모를 드러냈다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-09T21:32:06+00:00",
+ "had_body": false
+}
