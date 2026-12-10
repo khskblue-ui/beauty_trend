@@ -1,0 +1,72 @@
+{
+ "doc_id": "e5b84968281be7ce",
+ "source": "cosinkorea",
+ "source_name": "코스인코리아",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "http://www.cosinkorea.com/news/article.html?no=58913",
+ "title": "지노모토 옴니켐 ‘ELDEW® SL-205’, TiO₂ 분산액 시험관 내 SPF 38.8",
+ "summary": "# 아이소프로필라우로일사코시네이트: 초경량 아미노산 유래의 고극성 오일 [코스인코리아닷컴 길태윤 기자] 아지노모토 옴니켐(Ajinomoto Omnichem)의 비교 시험에서 아미노산 유래 오일 ‘ELDEW® SL-205’를 오일상의 20%에 적용한 티타늄디옥사이드(TiO₂) 분산액이 시험관 내…",
+ "published_at": "2026-12-10T16:58:52+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "ingredient",
+  "event_type": "ingredient",
+  "countries": [],
+  "brands": [],
+  "companies": [
+   "아지노모토 옴니켐"
+  ],
+  "keywords": [
+   "자외선 차단",
+   "아미노산 유래 오일",
+   "선케어 제형",
+   "무기 자외선 산란제"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "아미노산 유래 오일을 적용한 티타늄디옥사이드 분산액이 미네랄오일 시료보다 높은 시험관 내 SPF를 보였다.",
+  "key_fact_quote": "아지노모토 옴니켐(Ajinomoto Omnichem)의 비교 시험에서 아미노산 유래 오일 ‘ELDEW® SL-205’를 오일상의 20%에 적용한 티타늄디옥사이드(TiO₂) 분산액이 시험관 내 자외선차단지수(SPF) 38.8을 기록했다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "ELDEW® SL-205",
+    "quote": "ELDEW® SL-205의 성분명은 아이소프로필라우로일사코시네이트(Isopropyl Lauroyl Sarcosinate, IPLS)다."
+   },
+   {
+    "name": "아이소프로필라우로일사코시네이트",
+    "quote": "ELDEW® SL-205의 성분명은 아이소프로필라우로일사코시네이트(Isopropyl Lauroyl Sarcosinate, IPLS)다."
+   },
+   {
+    "name": "티타늄디옥사이드",
+    "quote": "아지노모토 옴니켐(Ajinomoto Omnichem)의 비교 시험에서 아미노산 유래 오일 ‘ELDEW® SL-205’를 오일상의 20%에 적용한 티타늄디옥사이드(TiO₂) 분산액이 시험관 내 자외선차단지수(SPF) 38.8을 기록했다."
+   },
+   {
+    "name": "미네랄오일",
+    "quote": "같은 TiO₂를 미네랄오일만 사용해 분산시킨 비교 시료의 SPF는 17.3으로 측정됐다."
+   },
+   {
+    "name": "아이소프로필미리스테이트",
+    "quote": "25℃에서 점도가 20mPa·s인 고극성 에스터 오일로, 비교 시험에서는 아이소프로필미리스테이트보다 물과의 계면 장력이 낮았다."
+   },
+   {
+    "name": "에칠헥실트리아존",
+    "quote": "IPLS에 대한 에칠헥실트리아존(EHT)의 용해도는 42.4중량%로 시험에 사용한 오일 중 가장 높았다."
+   },
+   {
+    "name": "아보벤존",
+    "quote": "원고는 적용 사례로 IPLS를 아보벤존의 용매로 사용한 투명 선스틱 처방을 제시했다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": true
+}

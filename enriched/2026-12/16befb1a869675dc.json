@@ -1,0 +1,61 @@
+{
+ "doc_id": "16befb1a869675dc",
+ "source": "cosmorning",
+ "source_name": "코스모닝",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.cosmorning.com/news/article.html?no=54158",
+ "title": "롱제비티·AI 쇼핑 부상…소비자 분석 패러다임 변화",
+ "summary": "2027년에는 AI가 소비자의 목소리를 읽고, 브랜드 마케팅 전략을 설계하는 흐름이 강화될 전망이다. 싱클리가 9일 서울 역삼동 드리움에서 ‘인 싱크 2027(in Sync 2027)’을 개최했다. 이번 행사에선 K-뷰티와 소비재 기업 마케터를 초청해 올해 시장을 분석하고 내년 소비 트렌드를 내다봤다. 구전인…",
+ "published_at": "2026-12-10T09:44:15+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "event",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "조선미녀",
+   "아누아",
+   "코티",
+   "펜티뷰티",
+   "코사스"
+  ],
+  "companies": [
+   "싱클리",
+   "딥블루닷",
+   "구전인사이트"
+  ],
+  "keywords": [
+   "롱제비티",
+   "AI 쇼핑",
+   "웰니스",
+   "소비자 분석"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "싱클리가 행사를 열고 롱제비티와 AI 쇼핑 등 내년 소비 트렌드를 전망했다.",
+  "key_fact_quote": "이번 행사에선 K-뷰티와 소비재 기업 마케터를 초청해 올해 시장을 분석하고 내년 소비 트렌드를 내다봤다.",
+  "events": [
+   {
+    "name": "인 싱크 2027",
+    "start_date": "2026-12-09",
+    "end_date": null,
+    "place": "서울 역삼동 드리움",
+    "quote": "싱클리가 9일 서울 역삼동 드리움에서 ‘인 싱크 2027(in Sync 2027)’을 개최했다."
+   }
+  ],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": true
+}

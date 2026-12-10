@@ -1,0 +1,57 @@
+{
+ "doc_id": "bf3ba853867ae88b",
+ "source": "thebk",
+ "source_name": "뷰티경제",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.thebk.co.kr/news/articleView.html?idxno=313340",
+ "title": "LG생건 ‘더후’, 굿디자인 어워드 2026 본상 수상",
+ "summary": "LG생활건강의 궁중 화장품 브랜드 더후(The Whoo)의 \\'APEC 환유 국빈세트\\'가 \\'굿디자인 어워드(Good Design Award) 2026\\'에서 동상인 특허청장상을 수상했다. 산업통상자원부가 주최하고 한국디자인진흥원이 주관하는 굿디자인 어워드는 산업디자인진흥법에 근거해 운영되는 디자인 선정 제도다. 디자인이 우수한 상품에 정부 인증 GD(Good Design) 마크를 부여한다.수상작인 \\'APEC 환유 국빈세트\\'는 지난해 경주에서 열린 아시아태평양경제협력체(APEC) 정상회의 당시 각국 정상에게 증정된 공식 선물이다.국빈세트",
+ "published_at": "2026-12-10T15:09:18+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "더후"
+  ],
+  "companies": [
+   "LG생활건강",
+   "한국디자인진흥원"
+  ],
+  "keywords": [
+   "패키지 디자인",
+   "궁중 화장품",
+   "안티에이징"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "APEC 환유 국빈세트",
+    "brand": "더후",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "더후 APEC 환유 국빈세트가 굿디자인 어워드에서 특허청장상을 받았다.",
+  "key_fact_quote": "LG생활건강의 궁중 화장품 브랜드 더후(The Whoo)의 'APEC 환유 국빈세트'가 '굿디자인 어워드(Good Design Award) 2026'에서 동상인 특허청장상을 수상했다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": true
+}

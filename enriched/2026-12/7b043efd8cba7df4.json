@@ -1,0 +1,47 @@
+{
+ "doc_id": "7b043efd8cba7df4",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.e2news.com/news/articleView.html?idxno=336957",
+ "title": "더라운디드 베이스드온, 베트남 하노이 K - 뷰티 팝업스토어 참가…현지 ...",
+ "summary": "이번 행사는 KOTRA AI무역지원센터와 연계해 베트남 하노이 오션시티 그랜드월드 내 K -TOWN에서 진행됐다. 한국의 뷰티 및 헬스 관련 브랜드를 현지 소비자들에게 소개하고, 국내 기업의 해외 판로 개척과 수출 기회를...",
+ "published_at": "2026-12-10T09:46:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "event",
+  "countries": [
+   "VN",
+   "KR"
+  ],
+  "brands": [
+   "베이스드온"
+  ],
+  "companies": [
+   "더라운디드",
+   "KOTRA"
+  ],
+  "keywords": [
+   "K뷰티 팝업스토어",
+   "해외 판로 개척"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "베이스드온이 베트남 하노이에서 열린 K뷰티 팝업스토어에 참가했다.",
+  "key_fact_quote": "이번 행사는 KOTRA AI무역지원센터와 연계해 베트남 하노이 오션시티 그랜드월드 내 K -TOWN에서 진행됐다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": false
+}

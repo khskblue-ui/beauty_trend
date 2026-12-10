@@ -1,0 +1,55 @@
+{
+ "doc_id": "065829f50e5acf9c",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.apsk.co.kr/news/articleView.html?idxno=541311",
+ "title": "올리브영 히트상품 우뚝…제약사 '기미·피부 리페어' 화장품 존재감↑",
+ "summary": "올해 3월 말 선보인 어드밴스드 더마의 6월 매출은 4월 대비 260% 이상 증가했으며, 전용 매대를 운영하는 매장은 출시 4개월 만에 전국 650곳으로 확대됐다. 제약사 기반 고기능성 화장품 이 더마코스메틱 시장 내...",
+ "published_at": "2026-12-11T05:56:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "올리브영"
+  ],
+  "keywords": [
+   "제약사 화장품",
+   "더마코스메틱",
+   "기미 케어",
+   "피부 리페어"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "어드밴스드 더마",
+    "brand": null,
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "제약사가 만든 고기능성 화장품이 올리브영에서 존재감을 키우고 있다.",
+  "key_fact_quote": "올해 3월 말 선보인 어드밴스드 더마의 6월 매출은 4월 대비 260% 이상 증가했으며, 전용 매대를 운영하는 매장은 출시 4개월 만에 전국 650곳으로 확대됐다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": false
+}

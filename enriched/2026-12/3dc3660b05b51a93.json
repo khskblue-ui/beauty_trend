@@ -1,0 +1,49 @@
+{
+ "doc_id": "3dc3660b05b51a93",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.asiatime.co.kr/article/20261210500361",
+ "title": "'미국·일본 넘어 북유럽까지'… K뷰티 , 新시장 공략 속도",
+ "summary": "대 핀란드 화장품 수출 50.1% 증가…북유럽으로 영토 확장 아모레·에이피알·구다이글로벌·아누아, 현지 유통망 확대 춥고 건조한 기후에 진정·보습 수요…성분·효능 중심 공략 [아시아타임즈=윤수현 기자] K뷰티 가...",
+ "published_at": "2026-12-11T06:02:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR",
+   "FI"
+  ],
+  "brands": [
+   "아누아"
+  ],
+  "companies": [
+   "아모레",
+   "에이피알",
+   "구다이글로벌"
+  ],
+  "keywords": [
+   "북유럽 시장",
+   "진정 보습",
+   "성분 중심 화장품"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "K뷰티가 핀란드 등 북유럽 시장으로 수출을 넓히고 있다.",
+  "key_fact_quote": "대 핀란드 화장품 수출 50.1% 증가…북유럽으로 영토 확장",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": false
+}

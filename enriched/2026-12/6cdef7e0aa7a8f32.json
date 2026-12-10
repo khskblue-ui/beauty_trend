@@ -1,0 +1,49 @@
+{
+ "doc_id": "6cdef7e0aa7a8f32",
+ "source": "cosinkorea",
+ "source_name": "코스인코리아",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "http://www.cosinkorea.com/news/article.html?no=58914",
+ "title": "무신사 vs CJ올리브영, 화장품 유통 전쟁 발화... 어디까지 번질까?",
+ "summary": "[코스인코리아닷컴 김민석 기자]9일 올리브영은 입장문을 내고 “무신사 측이 자의적 정황과 일방적 주장을 담은 내용증명을 발송하고, 이를 언론에 공표해 불필요한 갈등을 조장하는 것에 대해 엄중한 우려를 표명한다”라고 밝혔다. 이어 “입점 브랜드들의 자율적 선택과 정상적인 시장 경쟁의 결과를…",
+ "published_at": "2026-12-10T17:43:05+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "무신사",
+   "CJ올리브영",
+   "공정위",
+   "랄라블라",
+   "롭스"
+  ],
+  "keywords": [
+   "채널 독점",
+   "배타적 거래",
+   "화장품 유통 경쟁",
+   "인디 브랜드"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "무신사가 입점 방해 정황을 문제 삼자 올리브영이 브랜드의 자율적 선택이라며 반박했다.",
+  "key_fact_quote": "무신사는 ‘무신사 뷰티 입점 방해 정황에 대한 유감 표명 및 공정경쟁을 위한 협조 요청의 건’을 내용증명으로 올리브영에 발송했다고 밝혔다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": true
+}

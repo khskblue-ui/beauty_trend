@@ -1,0 +1,46 @@
+{
+ "doc_id": "c548de53abaf7f78",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.edaily.co.kr/News/Read?newsId=01744966645677208&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+ "title": "동국제약, 내년 화장품 수출 2500억 전망…더마 브랜드로 재평가-하나",
+ "summary": "다만 전문의약품(ETC) 부문은 약가 인하 영향과 신제품 판매 부진으로 4분기 매출이 전년 동기 대비 5% 감소할 것으로 예상했다. 자회사 동국생명과학의 진단장비 사업 부진과 리봄 화장품 의 수익성 하락도 부담...",
+ "published_at": "2026-12-10T07:44:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "리봄"
+  ],
+  "companies": [
+   "동국제약",
+   "동국생명과학"
+  ],
+  "keywords": [
+   "더마 브랜드",
+   "제약사 화장품"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "증권사는 동국제약이 화장품 수출 증가로 더마 브랜드 기업으로 재평가될 것으로 봤다.",
+  "key_fact_quote": "동국제약, 내년 화장품 수출 2500억 전망…더마 브랜드로 재평가-하나",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": false
+}

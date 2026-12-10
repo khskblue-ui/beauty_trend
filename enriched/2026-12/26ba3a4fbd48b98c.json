@@ -1,0 +1,55 @@
+{
+ "doc_id": "26ba3a4fbd48b98c",
+ "source": "wwd",
+ "source_name": "WWD Beauty",
+ "group": "global_trade",
+ "lang": "en",
+ "url": "https://wwd.com/beauty-industry-news/hair/hair-care-brand-goodbond-lab-launch-1239484171/",
+ "title": "EXCLUSIVE: New Hair Care Brand Goodbond Lab Aims to Redefine the Clinical Category",
+ "summary": "The brand's debut assortment features five core products, available in bergamot and rose as well as a fragrance-free option.",
+ "published_at": "2026-12-10T14:00:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "headline",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "hair",
+  "event_type": "product_launch",
+  "countries": [],
+  "brands": [
+   "Goodbond Lab"
+  ],
+  "companies": [],
+  "keywords": [
+   "클리니컬 헤어케어",
+   "무향 옵션",
+   "신규 헤어케어 브랜드"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "debut assortment",
+    "brand": "Goodbond Lab",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "The brand's debut assortment features five core products, available in bergamot and rose as well as a fragrance-free option.",
+    "notes": [
+     "bergamot",
+     "rose"
+    ],
+    "notes_quote": "The brand's debut assortment features five core products, available in bergamot and rose as well as a fragrance-free option."
+   }
+  ],
+  "key_fact": "신규 헤어케어 브랜드 Goodbond Lab이 베르가못, 로즈 향과 무향 옵션으로 첫 제품군을 선보였다.",
+  "key_fact_quote": "The brand's debut assortment features five core products, available in bergamot and rose as well as a fragrance-free option.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": false
+}

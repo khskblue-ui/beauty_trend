@@ -1,0 +1,80 @@
+{
+ "doc_id": "2ea8d3d60021e20a",
+ "source": "thebk",
+ "source_name": "뷰티경제",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.thebk.co.kr/news/articleView.html?idxno=313336",
+ "title": "왜 호주 뷰티 시장…몽클로스 \"美·中 잇는 핵심 시장\"",
+ "summary": "최근 K-뷰티 기업들의 해외 진출이 미국과 일본에 집중되는 가운데 인디 뷰티 몽클로스는 호주를 전략 시장으로 선택하며 오세아니아 공략에 나섰다. 특히 북반구와 계절이 정반대인 호주의 특성을 활용해 연중 안정적인 매출을 확보하겠다는 전략이다.몽클로스는 최근 호주 대표 K-뷰티 유통 채널인 더블유코스메틱(W Cosmetics)의 오프라인 42개 매장과 공식 온라인몰에 입점하며 현지 시장 공략을 본격화했다.회사는 오세아니아 지역이 K-뷰티 성장세가 본격화되는 시장인 데다 향후 성장 잠재력도 높다고 판단했다고 설명했다. 특히 남반구에 위치",
+ "published_at": "2026-12-10T10:45:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "hair",
+  "event_type": "business",
+  "countries": [
+   "AU",
+   "KR"
+  ],
+  "brands": [
+   "몽클로스"
+  ],
+  "companies": [
+   "더블유코스메틱"
+  ],
+  "keywords": [
+   "K뷰티 해외 진출",
+   "헤어케어",
+   "향 차별화",
+   "남반구 시장"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "벨벳 볼륨 샴푸",
+    "brand": "몽클로스",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [
+     "시트러스 베르가못"
+    ],
+    "notes_quote": "벨벳 볼륨 샴푸에는 시트러스 베르가못 향을 적용했고 케라틴 본딩 헤어 팩 트리트먼트에는 바닐라 머스크 향을 더했다."
+   },
+   {
+    "name": "케라틴 본딩 헤어 팩 트리트먼트",
+    "brand": "몽클로스",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [
+     "바닐라 머스크"
+    ],
+    "notes_quote": "벨벳 볼륨 샴푸에는 시트러스 베르가못 향을 적용했고 케라틴 본딩 헤어 팩 트리트먼트에는 바닐라 머스크 향을 더했다."
+   },
+   {
+    "name": "리추얼 핸드 앤 바디 워시",
+    "brand": "몽클로스",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "몽클로스가 호주 K뷰티 유통 채널에 입점하며 오세아니아 시장 공략에 나섰다.",
+  "key_fact_quote": "몽클로스는 최근 호주 대표 K-뷰티 유통 채널인 더블유코스메틱(W Cosmetics)의 오프라인 42개 매장과 공식 온라인몰에 입점하며 현지 시장 공략을 본격화했다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": true
+}

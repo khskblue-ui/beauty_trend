@@ -1,0 +1,45 @@
+{
+ "doc_id": "bd5aed9839b677ab",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.intn.co.kr/news/articleView.html?idxno=3000883",
+ "title": "대구본부세관, K - 뷰티 , 세계인의 관심 속 뚜렷한 성장세",
+ "summary": "이러한 성장세는 K -콘텐츠에 대한 세계인의 관심이 다양한 분야로 확산되면서 K - 뷰티 에 대한 관심과 수요 증가로 이어진 결과로 보인다. 수출 품목별로는 기초화장품(32.9%), 색조화장품(30.9%), 헤어제품(111.6%)의...",
+ "published_at": "2026-12-10T16:04:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "대구본부세관"
+  ],
+  "keywords": [
+   "K-뷰티 수출",
+   "기초화장품",
+   "색조화장품",
+   "헤어제품"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "K-콘텐츠 관심 확산이 K-뷰티 수요 증가로 이어지며 수출이 성장했다.",
+  "key_fact_quote": "이러한 성장세는 K -콘텐츠에 대한 세계인의 관심이 다양한 분야로 확산되면서 K - 뷰티 에 대한 관심과 수요 증가로 이어진 결과로 보인다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": false
+}

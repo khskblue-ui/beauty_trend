@@ -1,0 +1,46 @@
+{
+ "doc_id": "6e621452bb95b805",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.g-enews.com/view.php?ud=2026121106063414548c1ed9d56c_1",
+ "title": "쿠팡이 대만 페가트론 자회사와 손잡고 현지 뷰티 시장 뚫은 비결",
+ "summary": "개발·제조한 뷰티 디바이스를 출시 하며 대만 미용가전 시장을 공략한다. 대만 매체 경제일보는 12월 10일... 소비자가 쿠팡에서 이번 신제품 을 주문하면 빠르면 다음 날 수령할 수 있다. 일부 지역 와우 회원은 오전 배송을...",
+ "published_at": "2026-12-11T06:14:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "뷰티 신제품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "product_launch",
+  "countries": [
+   "TW",
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "쿠팡",
+   "페가트론"
+  ],
+  "keywords": [
+   "뷰티 디바이스",
+   "미용가전",
+   "이커머스"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "쿠팡이 대만 페가트론 자회사와 손잡고 뷰티 디바이스를 출시해 대만 미용가전 시장을 공략한다.",
+  "key_fact_quote": "개발·제조한 뷰티 디바이스를 출시 하며 대만 미용가전 시장을 공략한다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": false
+}

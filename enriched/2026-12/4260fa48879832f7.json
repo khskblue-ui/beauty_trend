@@ -1,0 +1,45 @@
+{
+ "doc_id": "4260fa48879832f7",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.huffingtonpost.kr/article/262812",
+ "title": "뷰티시장에서 격돌한 CJ올리브영과 무신사, 중소 브랜드의 '판로' 셈법 ...",
+ "summary": "국내 인디 화장품 브랜드의 성장을 뒷받침해온 CJ올리브영이 입점 브랜드의 자유로운 판로 선택을... 뷰티 업계 관계자는 \"주요 유통 플랫폼에서 노출 기회를 얻기 위해 신제품 을 일정 기간 단독 판매하거나, 먼저...",
+ "published_at": "2026-12-10T14:40:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "CJ올리브영",
+   "무신사"
+  ],
+  "keywords": [
+   "인디 브랜드",
+   "유통 채널 경쟁",
+   "단독 판매"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "CJ올리브영과 무신사가 뷰티 유통에서 맞서면서 중소 브랜드의 판로 선택이 쟁점이 됐다.",
+  "key_fact_quote": "국내 인디 화장품 브랜드의 성장을 뒷받침해온 CJ올리브영이 입점 브랜드의 자유로운 판로 선택을",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": false
+}

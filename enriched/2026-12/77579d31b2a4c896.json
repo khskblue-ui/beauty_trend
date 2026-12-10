@@ -1,0 +1,49 @@
+{
+ "doc_id": "77579d31b2a4c896",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.ktnews.com/news/articleView.html?idxno=150832",
+ "title": "토니모리 본셉, 다이소몰 뷰티 결산 5개 부문 1위",
+ "summary": "토니모리의 서브 브랜드 본셉(BONCEPT)이 '2026 다이소몰 뷰티 결산'에서 기존 주력 제품과 신제품 을 포함해... 올해 출시 제품을 대상으로 한 신상품 부문에서는 'NMN 괄사 세럼'(어플리케이터), '레티놀 더블 브이핏 겔...",
+ "published_at": "2026-12-10T13:46:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "뷰티 신제품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "본셉",
+   "토니모리"
+  ],
+  "companies": [
+   "토니모리",
+   "다이소몰"
+  ],
+  "keywords": [
+   "다이소 뷰티",
+   "가성비 화장품",
+   "앰플"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "events": [],
+  "ingredients": [],
+  "key_fact": null,
+  "key_fact_quote": null,
+  "dropped": []
+ },
+ "model": null,
+ "prompt_version": "enrich-v3",
+ "copied_from": "f2d9ad3c0e08b473",
+ "enriched_at": "2026-12-10T21:28:51+00:00",
+ "had_body": false
+}

@@ -1,0 +1,43 @@
+{
+ "doc_id": "a2913b78a5de76e5",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513142",
+ "title": "동국제약, 화장품 이 실적 이끈다…4분기 매출 2724억원 예상",
+ "summary": "등 신제품 의 매출이 당초 기대에 미치지 못한 점이 부담으로 작용하고 있다. 전문의약품은 제품별 판매량뿐 아니라 약가 정책과 병원 처방 시장의 변화에도 영향을 받는다. 따라서 일반의약품과 화장품 사업이...",
+ "published_at": "2026-12-10T19:10:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "동국제약"
+  ],
+  "keywords": [
+   "화장품 사업",
+   "전문의약품"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "동국제약의 실적을 화장품 사업이 이끌 것으로 예상된다.",
+  "key_fact_quote": "동국제약, 화장품 이 실적 이끈다…4분기 매출 2724억원 예상",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": false
+}

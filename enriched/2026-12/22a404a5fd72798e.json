@@ -1,0 +1,64 @@
+{
+ "doc_id": "22a404a5fd72798e",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.theguru.co.kr/news/article.html?no=110909",
+ "title": "제네셀, 日 헬리오스 줄기세포 원료 품었다…'셀앤레브'로 K뷰티 출사표",
+ "summary": "코스맥스와 공동 개발…내년 3월 병·의원 중심 정식 출시 대피모 학술대회서 핵심 원료 'HLSI071' 연구... 일본의 재생의료 기술에 코스맥스의 제품 개발력을 더해 고가 화장품 시장에서 차별화하겠다는 전략이다....",
+ "published_at": "2026-12-10T15:34:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "product_launch",
+  "countries": [
+   "KR",
+   "JP"
+  ],
+  "brands": [
+   "셀앤레브"
+  ],
+  "companies": [
+   "제네셀",
+   "헬리오스",
+   "코스맥스"
+  ],
+  "keywords": [
+   "줄기세포 화장품",
+   "고기능성 화장품",
+   "병의원 화장품"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "셀앤레브",
+    "brand": "셀앤레브",
+    "launch_date": null,
+    "launch_status": "upcoming",
+    "launch_quote": "코스맥스와 공동 개발…내년 3월 병·의원 중심 정식 출시",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "제네셀이 일본 헬리오스의 줄기세포 원료를 쓴 뷰티 브랜드를 코스맥스와 함께 개발해 출시를 준비하고 있다.",
+  "key_fact_quote": "제네셀, 日 헬리오스 줄기세포 원료 품었다…'셀앤레브'로 K뷰티 출사표",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "HLSI071",
+    "quote": "코스맥스와 공동 개발…내년 3월 병·의원 중심 정식 출시 대피모 학술대회서 핵심 원료 'HLSI071' 연구..."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": false
+}

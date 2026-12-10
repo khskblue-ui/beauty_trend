@@ -1,0 +1,112 @@
+{
+ "doc_id": "f4f3867a36bec9fa",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100771",
+ "title": "필립스, 네이버 ‘홀리데이+세일’ 참여…연말 선물 인기 품목 할인",
+ "summary": "헬스 테크놀로지 분야 선도 기업 ㈜필립스코리아(대표: 최낙훈)가 연말 쇼핑 시즌을 맞아 네이버 ‘홀리데이+세일’에 참여해 오는 24일까지 전기면도기, 음파전동칫솔, 헤어드라이어 등 주요 퍼스널 헬스 제품을 최대 63% 할인 판매한다.필립스는 이번 프로모션에서 프리미엄 전기면도기 ‘i9000 프레스티지(XP9213/73)’를 36% 할인된 가격에 선보이고, ‘S3000 전기면도기·코털 트리머 세트(S3243/12+NT1650/16)’에는 63% 할인율을 적용한다. 이 밖에도 다른 전기면도기 모델을 행사 대상에 포함했다.필립스 소닉케어",
+ "published_at": "2026-12-10T10:13:26+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "필립스",
+   "필립스 소닉케어"
+  ],
+  "companies": [
+   "필립스코리아",
+   "네이버"
+  ],
+  "keywords": [
+   "연말 선물",
+   "퍼스널 케어 기기",
+   "온라인 할인 행사"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "i9000 프레스티지",
+    "brand": "필립스",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "S3000 전기면도기·코털 트리머 세트",
+    "brand": "필립스",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "올 뉴 소닉케어 프로 7000 시리즈",
+    "brand": "필립스 소닉케어",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "올인원 A3 칫솔모",
+    "brand": "필립스 소닉케어",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "샤티넬 8000 시리즈",
+    "brand": "필립스",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "바디트리머",
+    "brand": "필립스",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "5000 시리즈 헤어드라이어",
+    "brand": "필립스",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "필립스코리아가 네이버 홀리데이+세일에 참여해 퍼스널 헬스 제품을 할인 판매한다.",
+  "key_fact_quote": "헬스 테크놀로지 분야 선도 기업 ㈜필립스코리아(대표: 최낙훈)가 연말 쇼핑 시즌을 맞아 네이버 ‘홀리데이+세일’에 참여해 오는 24일까지 전기면도기, 음파전동칫솔, 헤어드라이어 등 주요 퍼스널 헬스 제품을 최대 63% 할인 판매한다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": true
+}

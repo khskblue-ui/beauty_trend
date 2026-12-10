@@ -1,0 +1,50 @@
+{
+ "doc_id": "51d415f99b777d93",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100776",
+ "title": "수출 발목 잡는 해외인증, 내년 1월부터 ‘원스톱’ 해결",
+ "summary": "산업통상부 국가기술표준원(원장 직무대리 박종섭, 이하 국표원)은 12월 7일(월) SETEC 컨벤션센터에서 해외인증 지원기관 협의체 및 글로벌 시험인증기관과 합동으로 「해외인증 트렌드 2026」을 개최하였다.최근 EU는 탄소국경조정제도(CBAM, ‘26.1월 시행), 포장 및 포장폐기물 규정(PPWR, ‘26.8월 시행), 사이버복원력법(CRA, ‘26.9월 신고의무 시행)을 잇달아 시행하며 환경·디지털 분야의 인증 요건을 강화하고 있다. 또한, 동남아, 중동, 유라시아경제연합(EAEU) 등 신흥시장의 인증 요구도 함께 강화되는 추",
+ "published_at": "2026-12-10T10:38:42+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "regulation",
+  "event_type": "regulation",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "해외인증",
+   "기술규제",
+   "수출 지원"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "국표원이 해외인증 지원 기능을 모은 해외인증지원센터를 발족한다.",
+  "key_fact_quote": "한편, 국표원은 수출기업 해외인증 종합지원을 위해 ‘27년 1월에 표준협회 내 「해외인증지원센터」를 발족한다.",
+  "events": [
+   {
+    "name": "해외인증 트렌드 2026",
+    "start_date": "2026-12-07",
+    "end_date": null,
+    "place": "SETEC 컨벤션센터",
+    "quote": "산업통상부 국가기술표준원(원장 직무대리 박종섭, 이하 국표원)은 12월 7일(월) SETEC 컨벤션센터에서 해외인증 지원기관 협의체 및 글로벌 시험인증기관과 합동으로 「해외인증 트렌드 2026」을 개최하였다."
+   }
+  ],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": true
+}

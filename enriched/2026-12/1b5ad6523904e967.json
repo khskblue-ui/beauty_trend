@@ -1,0 +1,57 @@
+{
+ "doc_id": "1b5ad6523904e967",
+ "source": "premiumbeautynews",
+ "source_name": "Premium Beauty News",
+ "group": "global_trade",
+ "lang": "en",
+ "url": "https://www.premiumbeautynews.com/en/knoll-packaging-crafts-a-faceted,28668",
+ "title": "Knoll Packaging crafts a faceted coffret for Chanel Extrait de Parfum",
+ "summary": "Knoll Packaging has developed an exclusive presentation coffret for Chanel's Extrait de Parfum collection. The packaging creation combines geometric design, precision engineering and artisanal craftsmanship. The black-and-white octagonal structure reflects the French luxury house's visual identity, with precisely defined facets creating an architectural, jewel-like appearance. Its exterior is made from FSC-certified board wrapped in specially selected white paper. The complex multifaceted... - Industry buzz",
+ "published_at": "2026-12-10T07:06:44+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "fragrance",
+  "event_type": "business",
+  "countries": [
+   "FR"
+  ],
+  "brands": [
+   "Chanel"
+  ],
+  "companies": [
+   "Knoll Packaging",
+   "Chanel"
+  ],
+  "keywords": [
+   "향수 패키징",
+   "럭셔리 패키징",
+   "친환경 인증 소재"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "Extrait de Parfum",
+    "brand": "Chanel",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "Knoll Packaging이 샤넬 엑스트레 드 퍼퓸 컬렉션 전용 코프레를 개발했다.",
+  "key_fact_quote": "Knoll Packaging has developed an exclusive presentation coffret for Chanel’s Extrait de Parfum collection.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": true
+}

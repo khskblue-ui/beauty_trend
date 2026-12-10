@@ -1,0 +1,45 @@
+{
+ "doc_id": "883fa0ca664d1c68",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.medipana.com/news/articleView.html?idxno=423849",
+ "title": "동국제약, 화장품 수출 급증…내년 본사 매출 절반은 헬스케어",
+ "summary": "등 신제품 매출이 목표에 미치지 못한 영향이다. 연결 기준 4분기 매출 추정치는 2724억원으로 전년 동기 대비 12.2% 증가하지만, 영업이익은 246억원으로 증가율이 1.3%에 머문다. 리봄 화장품 의 이익률 하락에 진단장비...",
+ "published_at": "2026-12-10T11:10:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "리봄"
+  ],
+  "companies": [
+   "동국제약"
+  ],
+  "keywords": [
+   "화장품 수출",
+   "헬스케어"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "동국제약의 화장품 수출이 빠르게 늘고 있다.",
+  "key_fact_quote": "동국제약, 화장품 수출 급증…내년 본사 매출 절반은 헬스케어",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": false
+}

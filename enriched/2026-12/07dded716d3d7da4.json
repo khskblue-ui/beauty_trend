@@ -1,0 +1,63 @@
+{
+ "doc_id": "07dded716d3d7da4",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.beyondpost.co.kr/view.php?ud=20261210105738128346a9e4dd7f_30",
+ "title": "에따 리브르 도랑쥬, 10mL 오 드 퍼퓸 2종 출시",
+ "summary": "프랑스 니치 향수 브랜드 에따 리브르 도랑쥬(Etat Libre d’Orange)가 연말 시즌을 맞아 소용량 향수 제품을 선보인다. 이번 제품은 기존 향수인 ‘유 오어 썸원 라이크 유’와 ‘헤르만’ 오 드 퍼퓸을 각각 10mL 용량으로...",
+ "published_at": "2026-12-10T11:02:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "니치 향수",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "fragrance",
+  "event_type": "product_launch",
+  "countries": [
+   "FR"
+  ],
+  "brands": [
+   "에따 리브르 도랑쥬"
+  ],
+  "companies": [],
+  "keywords": [
+   "니치 향수",
+   "소용량 향수",
+   "연말 시즌"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "유 오어 썸원 라이크 유",
+    "brand": "에따 리브르 도랑쥬",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "프랑스 니치 향수 브랜드 에따 리브르 도랑쥬(Etat Libre d’Orange)가 연말 시즌을 맞아 소용량 향수 제품을 선보인다.",
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "헤르만",
+    "brand": "에따 리브르 도랑쥬",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "프랑스 니치 향수 브랜드 에따 리브르 도랑쥬(Etat Libre d’Orange)가 연말 시즌을 맞아 소용량 향수 제품을 선보인다.",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "프랑스 니치 향수 브랜드가 기존 향수 두 종을 소용량으로 선보인다.",
+  "key_fact_quote": "프랑스 니치 향수 브랜드 에따 리브르 도랑쥬(Etat Libre d’Orange)가 연말 시즌을 맞아 소용량 향수 제품을 선보인다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": false
+}

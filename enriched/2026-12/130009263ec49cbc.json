@@ -1,0 +1,109 @@
+{
+ "doc_id": "130009263ec49cbc",
+ "source": "cosmorning",
+ "source_name": "코스모닝",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.cosmorning.com/news/article.html?no=54157",
+ "title": "스킨1004, 명동 플래그십 3주년…글로벌 고객 접점 확대",
+ "summary": "스킨1004가 서울 명동 플래그십스토어 개점 3주년을 맞아 행사를 진행한다. 10일 세계 7개 권역 인플루언서 60여 명을 초청하는 데 이어 12일부터 13일까지 이틀간 고객 참여형 행사를 연다. 매장 전용 한정판과 체험 콘텐츠를 앞세워 오프라인 브랜드 경쟁력을 강화할 전략이다. 이번 행사는 ‘피부와 마음…",
+ "published_at": "2026-12-10T09:20:42+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "event",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "스킨1004"
+  ],
+  "companies": [
+   "크레이버코퍼레이션"
+  ],
+  "keywords": [
+   "플래그십 스토어",
+   "체험형 매장",
+   "한정판 세트",
+   "피부 장벽"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "프로바이오시카 나이트 루틴 세트",
+    "brand": "스킨1004",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "3주년 한정판인 ‘프로바이오시카 나이트 루틴 세트’도 선보인다.",
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "인텐시브 앰플",
+    "brand": "스킨1004",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "바쿠치올 아이크림",
+    "brand": "스킨1004",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "인리치 크림",
+    "brand": "스킨1004",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "스킨1004가 명동 플래그십스토어 개점 기념 행사와 매장 전용 한정판 세트를 선보인다.",
+  "key_fact_quote": "스킨1004가 서울 명동 플래그십스토어 개점 3주년을 맞아 행사를 진행한다.",
+  "events": [
+   {
+    "name": "명동 플래그십스토어 개점 3주년",
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-13",
+    "place": "서울 명동 플래그십스토어",
+    "quote": "10일 세계 7개 권역 인플루언서 60여 명을 초청하는 데 이어 12일부터 13일까지 이틀간 고객 참여형 행사를 연다."
+   }
+  ],
+  "ingredients": [
+   {
+    "name": "발효 센텔라",
+    "quote": "마다가스카르산 발효 센텔라와 세라마이드를 결합한 피부 장벽 관리 제품이다."
+   },
+   {
+    "name": "세라마이드",
+    "quote": "마다가스카르산 발효 센텔라와 세라마이드를 결합한 피부 장벽 관리 제품이다."
+   },
+   {
+    "name": "바쿠치올",
+    "quote": "△인텐시브 앰플 △바쿠치올 아이크림 △인리치 크림 등 본품 3종으로 구성했다."
+   },
+   {
+    "name": "센텔라",
+    "quote": "크레이버코퍼레이션이 전개하는 스킨1004는 마다가스카르산 센텔라를 핵심 원료로 내세운 스킨케어 브랜드다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": true
+}

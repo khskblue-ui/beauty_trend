@@ -1,0 +1,45 @@
+{
+ "doc_id": "1712b7af7b33efd8",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.newsprime.co.kr/news/article.html?no=758546",
+ "title": "동국제약, 'K-뷰티 대표 더마 브랜드'로 리레이팅 돌입…\"지속적인 비중...",
+ "summary": "등 신제품 이 목표 매출에 못 미치면서 5% 감소할 것으로 바라봤다. 동국생명과학은 진단장비 사업 부진 영향이 이어지고 있으며, 리봄 화장품 은 본사 매출 비중이 높아지면서 영업이익률이 7%까지 하락할 것으로...",
+ "published_at": "2026-12-10T07:34:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "동국제약",
+   "동국생명과학",
+   "리봄 화장품"
+  ],
+  "keywords": [
+   "더마 브랜드",
+   "K뷰티"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "동국제약이 K뷰티 대표 더마 브랜드로 재평가받고 있다는 분석이 나왔다.",
+  "key_fact_quote": "동국제약, 'K-뷰티 대표 더마 브랜드'로 리레이팅 돌입",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": false
+}

@@ -1,0 +1,56 @@
+{
+ "doc_id": "23a74667ba83930f",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.newspim.com/news/view/20261210000104",
+ "title": "와이즈플래닛컴퍼니, 채식주의 신제품 출시...\"뷰티 포트폴리오 다각화...",
+ "summary": "지난 10월 아이레놀의 '멜팅 다크스팟 컨실러 팔레트'에 이어 신제품 을 선보이며 뷰티 사업 포트폴리오를 확대하고 있다. 와이즈플래닛컴퍼니는 색조 화장품 의 커버 기능에 기초 케어를 결합한 하이브리드 코스메틱...",
+ "published_at": "2026-12-10T08:39:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "makeup",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "아이레놀"
+  ],
+  "companies": [
+   "와이즈플래닛컴퍼니"
+  ],
+  "keywords": [
+   "하이브리드 코스메틱",
+   "컨실러",
+   "색조 화장품"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "멜팅 다크스팟 컨실러 팔레트",
+    "brand": "아이레놀",
+    "launch_date": "2026-10",
+    "launch_status": "unknown",
+    "launch_quote": "지난 10월 아이레놀의 '멜팅 다크스팟 컨실러 팔레트'에 이어 신제품 을 선보이며 뷰티 사업 포트폴리오를 확대하고 있다.",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "와이즈플래닛컴퍼니가 신제품을 내며 뷰티 사업 포트폴리오를 넓히고 있다.",
+  "key_fact_quote": "지난 10월 아이레놀의 '멜팅 다크스팟 컨실러 팔레트'에 이어 신제품 을 선보이며 뷰티 사업 포트폴리오를 확대하고 있다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": false
+}

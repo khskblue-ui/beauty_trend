@@ -1,0 +1,62 @@
+{
+ "doc_id": "fb4c8f7961e9e176",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.slist.kr/news/articleView.html?idxno=788835",
+ "title": "에따리브르도랑쥬, 오드퍼퓸 10ml…마티에 프리미에르, 연말 기프트 제...",
+ "summary": "마티에 프리미에르의 오 드 퍼퓸 컬렉션은 조향사 오렐리앙 기샤르의 감각을 바탕으로 중심 원료의 개성을 표현한다. 원료 고유의 질감과 향을 극대화한 것이 특징으로 시간이 지날수록 깊어지는 잔향을 선사한다....",
+ "published_at": "2026-12-10T19:52:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "조향사",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "fragrance",
+  "event_type": "product_launch",
+  "countries": [],
+  "brands": [
+   "에따리브르도랑쥬",
+   "마티에 프리미에르"
+  ],
+  "companies": [],
+  "keywords": [
+   "니치 향수",
+   "연말 기프트",
+   "미니 향수"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "오드퍼퓸 10ml",
+    "brand": "에따리브르도랑쥬",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "오 드 퍼퓸 컬렉션",
+    "brand": "마티에 프리미에르",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "마티에 프리미에르의 오 드 퍼퓸 컬렉션은 중심 원료의 개성을 살린 향이 특징이다.",
+  "key_fact_quote": "마티에 프리미에르의 오 드 퍼퓸 컬렉션은 조향사 오렐리앙 기샤르의 감각을 바탕으로 중심 원료의 개성을 표현한다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": false
+}

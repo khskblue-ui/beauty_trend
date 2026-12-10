@@ -1,0 +1,74 @@
+{
+ "doc_id": "1eec8bd4e86224b2",
+ "source": "cosmorning",
+ "source_name": "코스모닝",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.cosmorning.com/news/article.html?no=54160",
+ "title": "[트렌드 인사이트] 코스모닝 11월 독자의 관심기사",
+ "summary": "코스모닝은 매월 10일을 기준으로 전월 한 달 동안 코스모닝닷컴에 실린 전체 기사의 꼭지별 클릭수를 분석한다. 독자가 어떤 분야의 기사에 관심을 가지고 있는지 알아봄으로써 화장품시장 트렌드를 통찰하는 기회를 갖기 위해서다. 이 분석은 B2B 중심의 코스모닝 독자가 가진 화장품업계 관심도를 집중 반…",
+ "published_at": "2026-12-10T10:59:30+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR",
+   "AU"
+  ],
+  "brands": [],
+  "companies": [
+   "올리브영",
+   "효성그룹",
+   "동원그룹",
+   "참존",
+   "솔루엠",
+   "아이큐어",
+   "맥쿼리자산운용",
+   "화성코스메틱",
+   "나우코스",
+   "대한화장품협회",
+   "하나증권",
+   "코스맥스",
+   "대한화장품학회"
+  ],
+  "keywords": [
+   "화장품 M&A",
+   "더마코스메틱",
+   "화장품 수출",
+   "중남미 시장",
+   "ODM"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "올리브영 입점 브랜드 현황과 화장품 업계 M&A 동향 기사가 독자 관심을 가장 많이 받았다.",
+  "key_fact_quote": "1위 기사는 ‘11월 1일 기준 올리브영 온라인몰 입점 브랜드 현황·조회&리뷰 수 톱10’이 차지했다.",
+  "events": [
+   {
+    "name": "2026 점프업 K-코스메틱 CEO 간담회",
+    "start_date": "2026-11-25",
+    "end_date": null,
+    "place": null,
+    "quote": "대한화장품협회가 11월 25일 개최한 ‘2026 점프업 K-코스메틱 CEO 간담회’에서 박종대 하나증권 수석연구원이 발표한 내용을 정리했다."
+   },
+   {
+    "name": "대한화장품학회",
+    "start_date": "2026-11-27",
+    "end_date": null,
+    "place": null,
+    "quote": "11월 27일 개최한 학회에서는 △ AI 활용 피부 연구 △ 화장품 신소재·제형 개발 △ 자외선 차단 기술 △ 피부 노화·재생 △ 색소침착 개선 △ 안전성 평가 등 다양한 주제의 논문을 발표했다."
+   }
+  ],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": true
+}

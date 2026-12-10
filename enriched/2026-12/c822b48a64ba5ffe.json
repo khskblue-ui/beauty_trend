@@ -1,0 +1,44 @@
+{
+ "doc_id": "c822b48a64ba5ffe",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892640",
+ "title": "잘나가는 K뷰티 , 탄탄한 바이오…내년 바이오헬스 수출 15%↑",
+ "summary": "의료기기 분야에서는 미국과 인도의 검진 수요 확대에 따른 초음파 영상진단기 수출 증가와 K뷰티 인기에 연계된 미용 의료기기의 해외 시장 확대가 주요 성장 요인으로 작용했다. 올해 초음파 영상진단기 수출 은...",
+ "published_at": "2026-12-10T12:48:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR",
+   "US",
+   "IN"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "바이오헬스 수출",
+   "K뷰티",
+   "미용 의료기기"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "K뷰티 인기와 연계된 미용 의료기기의 해외 시장 확대가 수출 성장 요인으로 꼽혔다.",
+  "key_fact_quote": "의료기기 분야에서는 미국과 인도의 검진 수요 확대에 따른 초음파 영상진단기 수출 증가와 K뷰티 인기에 연계된 미용 의료기기의 해외 시장 확대가 주요 성장 요인으로 작용했다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": false
+}

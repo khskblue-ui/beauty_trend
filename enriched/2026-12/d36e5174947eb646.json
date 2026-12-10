@@ -1,0 +1,43 @@
+{
+ "doc_id": "d36e5174947eb646",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241532",
+ "title": "내년 바이오헬스산업 수출 388억달러 전망··· 화장품 비중 49.1%",
+ "summary": "바이오시밀러 신규 출시 와 위탁개발생산(CDMO) 공급 확대, 해외 화장품 유통망 확충 등에 힘입어 의약품과 의료기기, 화장품 등 전 산업에서 수출 증가가 예상된다. 한국보건산업진흥원(원장 고상백)이 10일...",
+ "published_at": "2026-12-10T13:18:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "화장품 수출",
+   "K뷰티",
+   "바이오헬스"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "events": [],
+  "ingredients": [],
+  "key_fact": null,
+  "key_fact_quote": null,
+  "dropped": []
+ },
+ "model": null,
+ "prompt_version": "enrich-v3",
+ "copied_from": "d17babe9995e3de6",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": false
+}

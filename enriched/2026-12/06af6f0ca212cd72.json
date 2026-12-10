@@ -1,0 +1,44 @@
+{
+ "doc_id": "06af6f0ca212cd72",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.fnnews.com/news/202612101819095948",
+ "title": "세럼 한 병이 쿠션·립밤 속으로 쏙~... 화장하는 동안 피부 수분 충전 ...",
+ "summary": "출시 첫날 올리브영 판매 1위에 오르며 모든 색상이 품절됐고 '오트 모카' 색상은 출시 한 달만에 올리브영에서 13차 재입고에 들어갔다. 민감성 피부를 위한 더마(피부과학) 화장품 의 영역도 색조로 확대되고 있다....",
+ "published_at": "2026-12-11T04:01:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "makeup",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "올리브영"
+  ],
+  "keywords": [
+   "스킨케어 메이크업",
+   "세럼 쿠션",
+   "더마 색조"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "민감성 피부를 위한 더마 화장품 영역이 색조로 확대되고 있다.",
+  "key_fact_quote": "민감성 피부를 위한 더마(피부과학) 화장품 의 영역도 색조로 확대되고 있다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": false
+}

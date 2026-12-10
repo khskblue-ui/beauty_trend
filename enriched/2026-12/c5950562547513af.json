@@ -1,0 +1,82 @@
+{
+ "doc_id": "c5950562547513af",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100770",
+ "title": "네오팜, 美 아마존 블랙프라이데이서 제로이드 매출 154% 증가",
+ "summary": "뷰티&헬스케어 기업 네오팜(대표 김양수)의 메디컬 스킨케어 브랜드 ‘제로이드(ZEROID)’가 지난달 19일부터 30일까지 진행된 미국 아마존 ‘블랙프라이데이 위크 & 사이버 먼데이(BFCM)’에서 전년 동기 대비 매출이 154% 증가했다고 10일 밝혔다.미국의 연중 최대 쇼핑 시즌인 블랙프라이데이와 사이버 먼데이를 맞아 아마존이 진행한 이번 대규모 할인 행사에서 제로이드는 ‘인텐시브 크림’, ‘인텐시브 로션’, ‘포밍 클렌저’ 등을 주요 제품으로 선보였다. 특히 ‘인텐시브 크림’ 80ml 제품의 매출은 전년 동기 대비 435% 증",
+ "published_at": "2026-12-10T10:12:05+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "business",
+  "countries": [
+   "US",
+   "KR"
+  ],
+  "brands": [
+   "제로이드"
+  ],
+  "companies": [
+   "네오팜",
+   "아마존"
+  ],
+  "keywords": [
+   "더마 스킨케어",
+   "피부장벽",
+   "미국 아마존 판매",
+   "K뷰티 미국 진출"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "인텐시브 크림",
+    "brand": "제로이드",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "인텐시브 로션",
+    "brand": "제로이드",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "포밍 클렌저",
+    "brand": "제로이드",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "네오팜의 제로이드가 미국 아마존 블랙프라이데이 행사에서 매출이 크게 늘었다.",
+  "key_fact_quote": "뷰티&헬스케어 기업 네오팜(대표 김양수)의 메디컬 스킨케어 브랜드 ‘제로이드(ZEROID)’가 지난달 19일부터 30일까지 진행된 미국 아마존 ‘블랙프라이데이 위크 & 사이버 먼데이(BFCM)’에서 전년 동기 대비 매출이 154% 증가했다고 10일 밝혔다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "디펜사마이드",
+    "quote": "‘인텐시브 크림’은 네오팜이 독자 개발한 피부장벽 기술 MLE®와 피부 방어력 강화에 도움을 주는 독자 성분 디펜사마이드(Defensamide™)를 적용한 제품으로, 건조하고 민감한 피부의 보습과 피부장벽 강화에 초점을 맞췄다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": true
+}

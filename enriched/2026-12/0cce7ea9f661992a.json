@@ -1,0 +1,44 @@
+{
+ "doc_id": "0cce7ea9f661992a",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=216139",
+ "title": "비주그룹, 설립 4년 만에 '천만 불 수출 의 탑' 수상…\"내년 아프리카·중...",
+ "summary": "K - 뷰티 수출 이 성장하면서 해외 유통기업의 역할도 단순 제품 공급에서 현지 시장 안착을 지원하는 방향으로 확대되고 있다. 다만 수출국과 취급 브랜드 수를 늘리는 것만큼 중요한 것은 현지 소비자의 재구매와...",
+ "published_at": "2026-12-10T18:04:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "비주그룹"
+  ],
+  "keywords": [
+   "K뷰티 수출",
+   "해외 유통",
+   "현지 시장 안착"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "비주그룹이 천만 불 수출의 탑을 받았다.",
+  "key_fact_quote": "비주그룹, 설립 4년 만에 '천만 불 수출 의 탑' 수상",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": false
+}

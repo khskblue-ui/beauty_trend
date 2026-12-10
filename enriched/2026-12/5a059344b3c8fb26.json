@@ -1,0 +1,48 @@
+{
+ "doc_id": "5a059344b3c8fb26",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.yna.co.kr/view/AKR20261209151300030?input=1195m",
+ "title": "주민이 만든 체험·미식·워케이션…제주마을 3곳의 '자립 실험'",
+ "summary": "이를 통해 동백기름과 비누· 화장품 을 출시 했고, 2010년엔 아모레퍼시픽 등과 화장품 원료 수급 계약을 맺었다. 2023년엔 UNWTO 최우수관광마을(BTV)에도 선정됐다. 또 ▲ 관광객이 마을 숙소에 머물면서 주민 일상을...",
+ "published_at": "2026-12-10T09:00:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": false,
+  "category": "other",
+  "event_type": "other",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "아모레퍼시픽"
+  ],
+  "keywords": [
+   "마을 관광",
+   "지역 자립"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "제주 마을이 동백기름과 화장품을 내놓고 화장품 원료 수급 계약을 맺었다.",
+  "key_fact_quote": "이를 통해 동백기름과 비누· 화장품 을 출시 했고, 2010년엔 아모레퍼시픽 등과 화장품 원료 수급 계약을 맺었다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "동백기름",
+    "quote": "이를 통해 동백기름과 비누· 화장품 을 출시 했고, 2010년엔 아모레퍼시픽 등과 화장품 원료 수급 계약을 맺었다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": false
+}

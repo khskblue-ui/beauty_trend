@@ -1,0 +1,41 @@
+{
+ "doc_id": "0cd395626e70aab3",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.dailian.co.kr/news/view/1725476/?sc=Naver",
+ "title": "' K - 뷰티 '가 이끄는 바이오헬스 수출 …내년 400억 달러 고지 눈앞",
+ "summary": "K - 뷰티 의 글로벌 시장 확장에 힘입어 내년 국내 바이오헬스산업 수출 액이 400억 달러에 육박할 전망이다. 특히 화장품은 의약품과 의료기기의 성장률을 크게 웃돌아 전체 바이오헬스산업 수출 의 절반 가까이를...",
+ "published_at": "2026-12-10T09:05:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "K뷰티 수출",
+   "바이오헬스 수출"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "K뷰티의 글로벌 확장에 힘입어 바이오헬스 수출이 크게 늘 전망이다.",
+  "key_fact_quote": "K - 뷰티 의 글로벌 시장 확장에 힘입어 내년 국내 바이오헬스산업 수출 액이 400억 달러에 육박할 전망이다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": false
+}

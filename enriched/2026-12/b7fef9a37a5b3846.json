@@ -1,0 +1,44 @@
+{
+ "doc_id": "b7fef9a37a5b3846",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.topstarnews.net/news/articleView.html?idxno=16298426",
+ "title": "ATEEZ 여상, 메종마르지엘라 향수 와 함께",
+ "summary": "옆에는 브랜드 로고가 적힌 박스와 향수 병들이 층층이 쌓여 설치물처럼 놓여 있어 연말 선물 전시를 연상시키는 분위기를 더한다. 캡션에는 하얀 하트 이모지를 남겨 감성을 담담히 표현했다. 여상은...",
+ "published_at": "2026-12-10T22:32:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "향수 브랜드",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "fragrance",
+  "event_type": "other",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "메종마르지엘라"
+  ],
+  "companies": [],
+  "keywords": [
+   "셀럽 마케팅",
+   "연말 선물",
+   "향수 마케팅"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "ATEEZ 여상이 메종마르지엘라 향수와 함께한 모습을 공개했다.",
+  "key_fact_quote": "ATEEZ 여상, 메종마르지엘라 향수 와 함께",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": false
+}

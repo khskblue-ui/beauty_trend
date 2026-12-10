@@ -1,0 +1,42 @@
+{
+ "doc_id": "0779bbf728e92833",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=212851",
+ "title": "지식재산처, 해외 K - 뷰티 위조상품 7만 건 차단·압수",
+ "summary": "위조상품은 수출 기업의 매출 손실뿐 아니라 정품과의 품질 혼동으로 소비자 피해와 브랜드 신뢰도 저하를... 이러한 가운데 지식재산처는 올해 해외 온라인 플랫폼에서 유통된 K - 뷰티 위조상품 판매 게시물 약 6만1천 건을...",
+ "published_at": "2026-12-10T14:40:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "regulation",
+  "event_type": "regulation",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "위조상품",
+   "K뷰티 브랜드 보호",
+   "온라인 플랫폼 단속"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "지식재산처가 해외에서 유통된 K뷰티 위조상품을 차단하고 압수했다.",
+  "key_fact_quote": "지식재산처, 해외 K - 뷰티 위조상품 7만 건 차단·압수",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": false
+}

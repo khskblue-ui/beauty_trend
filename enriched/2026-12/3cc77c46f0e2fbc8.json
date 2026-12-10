@@ -1,0 +1,50 @@
+{
+ "doc_id": "3cc77c46f0e2fbc8",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.vogue.co.kr/2026/12/10/%ec%98%88%ec%88%a0%ea%b0%80%ec%9d%b4%ec%9e%90-%eb%af%b8%ed%95%99%ec%9e%90-4%ec%9d%b8%ec%9d%b4-%eb%a7%90%ed%95%98%eb%8a%94-%eb%b7%b0%ed%8b%b0-%ec%9d%b8%ec%82%ac%ec%9d%b4%ed%8a%b8/?utm_source=naver&utm_medium=partnership",
+ "title": "예술가이자 미학자 4인이 말하는 뷰티 인사이트",
+ "summary": "신제품 ‘루즈 에르메스 너리싱 립 케어 마스크’에 자주 손이 갑니다. 저는 립 케어에 애정이 깊은데요... 향수 를 불러일으키는 선곡이죠. 작업할 때는 너무 무겁거나 정신없이 요란한 음악은 선호하지 않아요....",
+ "published_at": "2026-12-10T10:02:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "향수 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "makeup",
+  "event_type": "other",
+  "countries": [],
+  "brands": [
+   "에르메스"
+  ],
+  "companies": [],
+  "keywords": [
+   "립 케어"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "루즈 에르메스 너리싱 립 케어 마스크",
+    "brand": "에르메스",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "예술가이자 미학자들이 각자의 뷰티 인사이트를 전한다.",
+  "key_fact_quote": "예술가이자 미학자 4인이 말하는 뷰티 인사이트",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": false
+}

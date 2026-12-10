@@ -1,0 +1,48 @@
+{
+ "doc_id": "c62be2dde1d82b26",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.handmk.com/news/articleView.html?idxno=45953",
+ "title": "40년 경험과 바이오 연구개발로 한국 하이엔드 화장품의 가치 알릴 것 -...",
+ "summary": "국내 뷰티 산업 지속적 성장 위해 필요 한 것 K - 뷰티 는 K -컬처와 함께 세계적으로 주목받고 있으며 앞으로도... 2009년 일본에 수출 한 스피큘 화장품도 이러한 개발 과정에서 탄생한 제품이다. 당시 에스테틱에서 진행하던...",
+ "published_at": "2026-12-10T16:36:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "business",
+  "countries": [
+   "KR",
+   "JP"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "하이엔드 화장품",
+   "바이오 연구개발",
+   "에스테틱 화장품"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "인터뷰 대상 기업이 바이오 연구개발로 한국 하이엔드 화장품의 가치를 알리겠다고 밝혔다.",
+  "key_fact_quote": "40년 경험과 바이오 연구개발로 한국 하이엔드 화장품의 가치 알릴 것",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "스피큘",
+    "quote": "2009년 일본에 수출 한 스피큘 화장품도 이러한 개발 과정에서 탄생한 제품이다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": false
+}

@@ -1,0 +1,42 @@
+{
+ "doc_id": "bd65c5bfa5bdba9d",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://biz.sbs.co.kr/article_hub/20000351971?division=NAVER",
+ "title": "K뷰티 가 이끄는 바이오헬스 수출 …내년 388억 달러 '역대 최대' 전망",
+ "summary": "내년 우리나라 바이오헬스산업 수출 액이 올해보다 15% 이상 증가하며 역대 최대 실적을 기록할 것으로 전망됐습니다. 특히 화장품 수출 이 25% 넘게 늘어나며 전체 성장세를 이끌 것으로 예상됩니다....",
+ "published_at": "2026-12-10T13:34:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "화장품 수출",
+   "K뷰티",
+   "바이오헬스"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "화장품 수출 증가가 내년 바이오헬스 수출 성장을 이끌 것으로 예상된다.",
+  "key_fact_quote": "특히 화장품 수출 이 25% 넘게 늘어나며 전체 성장세를 이끌 것으로 예상됩니다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": false
+}

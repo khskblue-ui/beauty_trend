@@ -1,0 +1,42 @@
+{
+ "doc_id": "dc06be0c2aa40b89",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81562",
+ "title": "\"바이오헬스 수출 올해 300억 달러 첫 돌파... 화장품 33% 급증\"",
+ "summary": "톡신 수출 지역 다변화에 힘입어 130억달러로 전망됐다. 의료기기 역시 고령화·만성질환 증가에 따른 초음파 영상진단기 등의 수요와 K - 뷰티 연계 미용 의료기기 확산으로 성장세를 유지할 것으로 예상된다. 최영임...",
+ "published_at": "2026-12-10T13:58:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "바이오헬스 수출",
+   "화장품 수출",
+   "미용 의료기기"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "올해 바이오헬스 수출이 처음으로 큰 기준선을 넘고 화장품 수출이 크게 늘었다.",
+  "key_fact_quote": "\"바이오헬스 수출 올해 300억 달러 첫 돌파... 화장품 33% 급증\"",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": false
+}

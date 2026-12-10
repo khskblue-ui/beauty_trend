@@ -1,0 +1,53 @@
+{
+ "doc_id": "43b7ff2de77ce7e2",
+ "source": "cosmeticsbusiness",
+ "source_name": "Cosmetics Business",
+ "group": "global_trade",
+ "lang": "en",
+ "url": "https://www.cosmeticsbusiness.com/selena-gomez-rare-beauty-cosies-up-to-lola-blankets",
+ "title": "Selena Gomez’s Rare Beauty cosies up to Lola Blankets for limited-edition collaboration",
+ "summary": "Rare Beauty has launched a limited-edition collection in partnership with Lola Blankets, offering ultra-soft faux fur blankets in three shades inspired by the brand’s hero blush hues, alongside new make-up pouches",
+ "published_at": "2026-12-10T21:29:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "headline",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "makeup",
+  "event_type": "product_launch",
+  "countries": [],
+  "brands": [
+   "Rare Beauty",
+   "Lola Blankets"
+  ],
+  "companies": [],
+  "keywords": [
+   "한정판 협업",
+   "브랜드 협업",
+   "메이크업 파우치"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "limited-edition collection",
+    "brand": "Rare Beauty",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "Rare Beauty has launched a limited-edition collection in partnership with Lola Blankets, offering ultra-soft faux fur blankets in three shades inspired by the brand’s hero blush hues, alongside new make-up pouches",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "Rare Beauty가 Lola Blankets와 협업한 한정판 컬렉션을 출시했다.",
+  "key_fact_quote": "Rare Beauty has launched a limited-edition collection in partnership with Lola Blankets, offering ultra-soft faux fur blankets in three shades inspired by the brand’s hero blush hues, alongside new make-up pouches",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": false
+}

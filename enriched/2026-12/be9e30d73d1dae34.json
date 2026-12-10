@@ -1,0 +1,52 @@
+{
+ "doc_id": "be9e30d73d1dae34",
+ "source": "premiumbeautynews",
+ "source_name": "Premium Beauty News",
+ "group": "global_trade",
+ "lang": "en",
+ "url": "https://www.premiumbeautynews.com/en/perfumery-simppar-expands-to-three,28667",
+ "title": "Perfumery: SIMPPAR expands to three days for its 2027 edition in Paris",
+ "summary": "Following a particularly dynamic 2026 edition in Grasse, the International Exhibition of Raw Materials for Perfumery (SIMPPAR) returns to Paris in 2027 with an expanded three-day format. According to the organizers, this change will allow exhibitors and visitors more time to discover natural raw materials, exchange ideas, and make new contacts. The 2026 edition in Grasse brought together 120 exhibitors and attracted 4,600 visitors. Building on this momentum, the organisers are preparing the... - Industry buzz",
+ "published_at": "2026-12-09T21:42:52+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "fragrance",
+  "event_type": "event",
+  "countries": [
+   "FR"
+  ],
+  "brands": [],
+  "companies": [
+   "French Society of Perfumers"
+  ],
+  "keywords": [
+   "향료 원료 전시회",
+   "천연 향료 원료",
+   "조향 원료"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "향료 원료 전시회 SIMPPAR가 다음 회차를 파리에서 사흘 일정으로 늘려 연다.",
+  "key_fact_quote": "Following a particularly dynamic 2026 edition in Grasse , the International Exhibition of Raw Materials for Perfumery (SIMPPAR) returns to Paris in 2027 with an expanded three-day format.",
+  "events": [
+   {
+    "name": "SIMPPAR",
+    "start_date": "2027-06-01",
+    "end_date": "2027-06-03",
+    "place": "Paris",
+    "quote": "Building on this momentum, the organisers are preparing the next edition, scheduled to take place in Paris from June 1 to 3, 2027 , against a backdrop of growing industry interest in innovative and exclusive perfumery ingredients."
+   }
+  ],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": true
+}

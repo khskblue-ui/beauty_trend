@@ -1,0 +1,44 @@
+{
+ "doc_id": "5c5343170c6e056e",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003017",
+ "title": "K바이오헬스 수출 내년 51조원 전망… 화장품 비중 절반 육박",
+ "summary": "바이오시밀러와 위탁개발생산(CDMO)을 중심으로 의약품 수출 이 안정적인 성장세를 이어가는 가운데 K뷰티 의 글로벌 시장 확대가 전체 산업의 성장을 견인할 것으로 분석됐다. 한국보건산업진흥원은 10일 '2026년...",
+ "published_at": "2026-12-10T11:04:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "한국보건산업진흥원"
+  ],
+  "keywords": [
+   "화장품 수출",
+   "K뷰티",
+   "바이오헬스"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "K뷰티의 글로벌 시장 확대가 바이오헬스 산업 성장을 이끌 것으로 분석됐다.",
+  "key_fact_quote": "바이오시밀러와 위탁개발생산(CDMO)을 중심으로 의약품 수출 이 안정적인 성장세를 이어가는 가운데 K뷰티 의 글로벌 시장 확대가 전체 산업의 성장을 견인할 것으로 분석됐다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": false
+}

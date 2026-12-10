@@ -1,0 +1,57 @@
+{
+ "doc_id": "00e717654feab557",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.the-stock.kr/news/articleView.html?idxno=34053",
+ "title": "와이즈플래닛컴퍼니, 비건 뷰티 '채식주의' 바디케어 신제품 출시",
+ "summary": "지난 10월 선보인 '아이레놀'의 '멜팅 다크스팟 컨실러 팔레트'에 이어 한 달 만에 추가한 뷰티 신제품 으로 화장품 사업 영역을 넓히고 있다. 채식주의는 회사가 지난해 선보인 비건 코스메틱 브랜드다. 동물성 성분을...",
+ "published_at": "2026-12-10T14:14:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "body",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "채식주의",
+   "아이레놀"
+  ],
+  "companies": [
+   "와이즈플래닛컴퍼니"
+  ],
+  "keywords": [
+   "비건 뷰티",
+   "바디케어",
+   "비건 코스메틱"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "멜팅 다크스팟 컨실러 팔레트",
+    "brand": "아이레놀",
+    "launch_date": "2026-10",
+    "launch_status": "unknown",
+    "launch_quote": "지난 10월 선보인 '아이레놀'의 '멜팅 다크스팟 컨실러 팔레트'에 이어 한 달 만에 추가한 뷰티 신제품 으로 화장품 사업 영역을 넓히고 있다.",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "와이즈플래닛컴퍼니가 비건 브랜드 채식주의의 바디케어 신제품을 출시했다.",
+  "key_fact_quote": "와이즈플래닛컴퍼니, 비건 뷰티 '채식주의' 바디케어 신제품 출시",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": false
+}

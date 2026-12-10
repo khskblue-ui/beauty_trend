@@ -1,0 +1,49 @@
+{
+ "doc_id": "659f91f6ff86a177",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=568064",
+ "title": "[경북신용보증재단상] ㈜셀드로우- 바이오·기능성 소재 활용 K - 뷰티 영...",
+ "summary": "해외 10개국에 수출 한 경험을 바탕으로 국내외 전시회 참가를 통한 신규 거래처 발굴과 판로 확대에도 힘쓰고 있다. 중국, 일본, 베트남, 태국, 러시아 등 주요 해외시장에서 제품 관련 신고 및 상표 등록을 통해 사업...",
+ "published_at": "2026-12-10T22:04:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR",
+   "CN",
+   "JP",
+   "VN",
+   "TH",
+   "RU"
+  ],
+  "brands": [],
+  "companies": [
+   "셀드로우"
+  ],
+  "keywords": [
+   "바이오 소재",
+   "기능성 소재",
+   "K뷰티 수출"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "셀드로우가 전시회 참가로 해외 신규 거래처 발굴과 판로 확대에 힘쓰고 있다.",
+  "key_fact_quote": "해외 10개국에 수출 한 경험을 바탕으로 국내외 전시회 참가를 통한 신규 거래처 발굴과 판로 확대에도 힘쓰고 있다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": false
+}

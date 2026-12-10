@@ -1,0 +1,45 @@
+{
+ "doc_id": "aebcfeb45e12567f",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://biz.heraldcorp.com/article/10965619?ref=naver",
+ "title": "아이유도 빠진 20만원대 ‘프랑스 향수 ’…한국서 왜 인기 많을까",
+ "summary": "프랑스의 니치 브랜드 ‘오피신 유니버셀 불리(이하 불리)’의 수장이 2년 연속 한국을 찾았다. 불리의... 1803년 파리에 문을 연 향수 ·화장품 상점 ‘장 뱅상 불리 파머시’에서 영감을 얻었다. 19세기 파리를...",
+ "published_at": "2026-12-10T17:01:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "니치 향수",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "fragrance",
+  "event_type": "market_trend",
+  "countries": [
+   "FR",
+   "KR"
+  ],
+  "brands": [
+   "오피신 유니버셀 불리"
+  ],
+  "companies": [],
+  "keywords": [
+   "니치 향수",
+   "프랑스 향수",
+   "럭셔리 향수"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "프랑스 니치 브랜드 오피신 유니버셀 불리의 수장이 다시 한국을 찾았다.",
+  "key_fact_quote": "프랑스의 니치 브랜드 ‘오피신 유니버셀 불리(이하 불리)’의 수장이 2년 연속 한국을 찾았다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": false
+}

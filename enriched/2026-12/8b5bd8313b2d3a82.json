@@ -1,0 +1,57 @@
+{
+ "doc_id": "8b5bd8313b2d3a82",
+ "source": "cosmeticsbusiness",
+ "source_name": "Cosmetics Business",
+ "group": "global_trade",
+ "lang": "en",
+ "url": "https://www.cosmeticsbusiness.com/ouai-to-channel-spirit-of-morocco-at-sephora",
+ "title": "Ouai to channel ‘spirit of Morocco’ at Sephora pop-up for newest Ouai-cation fragrance",
+ "summary": "Hair and body brand Ouai’s Morocco Hair & Body Mist will take center stage at the immersive experiences taking place in Austin and Boston in the US this December",
+ "published_at": "2026-12-10T21:36:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "headline",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "fragrance",
+  "event_type": "event",
+  "countries": [
+   "US"
+  ],
+  "brands": [
+   "Ouai",
+   "Sephora"
+  ],
+  "companies": [
+   "Sephora"
+  ],
+  "keywords": [
+   "헤어 앤 바디 미스트",
+   "팝업스토어",
+   "체험형 매장"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "Morocco Hair & Body Mist",
+    "brand": "Ouai",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "Ouai가 세포라 팝업에서 새 향의 헤어 앤 바디 미스트를 선보인다.",
+  "key_fact_quote": "Hair and body brand Ouai’s Morocco Hair & Body Mist will take center stage at the immersive experiences taking place in Austin and Boston in the US this December",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": false
+}

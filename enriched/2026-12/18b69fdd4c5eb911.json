@@ -1,0 +1,49 @@
+{
+ "doc_id": "18b69fdd4c5eb911",
+ "source": "cosmeticsbusiness",
+ "source_name": "Cosmetics Business",
+ "group": "global_trade",
+ "lang": "en",
+ "url": "https://www.cosmeticsbusiness.com/shiseido-s-sun-care-brand-anessa-european-debut",
+ "title": "Shiseido’s sun care brand Anessa to make European debut in 2027",
+ "summary": "The Japanese beauty giant will launch sunscreen brand Anessa in European markets Spain, Italy and France from March 2027, expanding beyond its core Asian market",
+ "published_at": "2026-12-10T21:00:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "headline",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "business",
+  "countries": [
+   "JP",
+   "ES",
+   "IT",
+   "FR"
+  ],
+  "brands": [
+   "Anessa"
+  ],
+  "companies": [
+   "Shiseido"
+  ],
+  "keywords": [
+   "선케어",
+   "자외선 차단제",
+   "유럽 진출"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "시세이도가 선케어 브랜드 Anessa를 유럽 시장에 내놓는다.",
+  "key_fact_quote": "The Japanese beauty giant will launch sunscreen brand Anessa in European markets Spain, Italy and France from March 2027, expanding beyond its core Asian market",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": false
+}

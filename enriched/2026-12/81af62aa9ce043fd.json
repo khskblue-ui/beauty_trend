@@ -1,0 +1,48 @@
+{
+ "doc_id": "81af62aa9ce043fd",
+ "source": "cosinkorea",
+ "source_name": "코스인코리아",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "http://www.cosinkorea.com/news/article.html?no=58909",
+ "title": "보산진, 2027년 화장품 수출 190억달러 25%↑ 전망... 기초 152억달러로 80% 비중",
+ "summary": "[코스인코리아닷컴 김민석 기자]2027년 화장품 수출액이 190억달러(+25.2%)에 이를 것이라는 전망이 나왔다. 이어 의약품 130억달러(+8.2%) 의료기기 68억달러(+4.0%)로 내다봤다. 바이오헬스산업 전체로는 388억달러(+15.1%)로 예측했다. 10일 한국보건산업진흥원은 ‘2027 바이오헬스산업…",
+ "published_at": "2026-12-10T10:13:18+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR",
+   "US",
+   "GB",
+   "CN"
+  ],
+  "brands": [],
+  "companies": [
+   "한국보건산업진흥원"
+  ],
+  "keywords": [
+   "화장품 수출 전망",
+   "스킨케어",
+   "K-뷰티 유통 확대",
+   "색조화장품"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "한국보건산업진흥원은 내년 화장품 수출이 크게 늘 것으로 내다봤다.",
+  "key_fact_quote": "2027년 화장품 수출액이 190억달러(+25.2%)에 이를 것이라는 전망이 나왔다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": true
+}

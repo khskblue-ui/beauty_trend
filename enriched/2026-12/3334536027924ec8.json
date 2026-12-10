@@ -1,0 +1,43 @@
+{
+ "doc_id": "3334536027924ec8",
+ "source": "wwd",
+ "source_name": "WWD Beauty",
+ "group": "global_trade",
+ "lang": "en",
+ "url": "https://wwd.com/beauty-industry-news/hair/david-mallett-opens-third-paris-salon-1239488357/",
+ "title": "David Mallett Opens Doors of Third Paris Salon",
+ "summary": "Located by the Saint-Sulpice church, it’s like an ’80s loft in a 17th-century building.",
+ "published_at": "2026-12-10T14:00:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "headline",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "hair",
+  "event_type": "business",
+  "countries": [
+   "FR"
+  ],
+  "brands": [
+   "David Mallett"
+  ],
+  "companies": [],
+  "keywords": [
+   "헤어 살롱",
+   "살롱 확장"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "David Mallett가 파리에 세 번째 살롱을 열었다.",
+  "key_fact_quote": "David Mallett Opens Doors of Third Paris Salon",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": false
+}

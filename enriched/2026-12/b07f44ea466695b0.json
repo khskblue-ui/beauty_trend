@@ -1,0 +1,61 @@
+{
+ "doc_id": "b07f44ea466695b0",
+ "source": "cosinkorea",
+ "source_name": "코스인코리아",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "http://www.cosinkorea.com/news/article.html?no=58912",
+ "title": "PCHi 2027, 中 광저우서 글로벌 화장품 원료기업 900개사 이상 참가 예정·5만 명 참관 전망",
+ "summary": "[코스인코리아닷컴 길태윤 기자] 글로벌 화장품·퍼스널케어 원료 전문 전시회 'PCHi 2027(Personal Care and Homecare Ingredients)'이 2027년 2월 24일부터 26일까지 3일간 중국 광저우의 중국수출입상품교역회 전시장(China Import and Export Fair Complex…",
+ "published_at": "2026-12-10T15:01:05+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "ingredient",
+  "event_type": "event",
+  "countries": [
+   "CN"
+  ],
+  "brands": [],
+  "companies": [
+   "리드 시노팜 엑시비션스",
+   "코발로",
+   "중국향료향정화장품공업협회"
+  ],
+  "keywords": [
+   "화장품 원료 전시회",
+   "퍼스널케어 원료",
+   "원료 혁신 시상"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "화장품 원료 전시회 PCHi 2027이 중국 광저우에서 열린다.",
+  "key_fact_quote": "글로벌 화장품·퍼스널케어 원료 전문 전시회 'PCHi 2027(Personal Care and Homecare Ingredients)'이 2027년 2월 24일부터 26일까지 3일간 중국 광저우의 중국수출입상품교역회 전시장(China Import and Export Fair Complex)에서 개최된다고 주최사인 리드 시노팜 엑시비션스(Reed Sinopharm Exhibitions, RSE)가 지난 11월 30일 밝혔다.",
+  "events": [
+   {
+    "name": "PCHi 2027",
+    "start_date": "2027-02-24",
+    "end_date": "2027-02-26",
+    "place": "중국 광저우의 중국수출입상품교역회 전시장",
+    "quote": "글로벌 화장품·퍼스널케어 원료 전문 전시회 'PCHi 2027(Personal Care and Homecare Ingredients)'이 2027년 2월 24일부터 26일까지 3일간 중국 광저우의 중국수출입상품교역회 전시장(China Import and Export Fair Complex)에서 개최된다고 주최사인 리드 시노팜 엑시비션스(Reed Sinopharm Exhibitions, RSE)가 지난 11월 30일 밝혔다."
+   },
+   {
+    "name": "PCHi 파운틴 어워즈",
+    "start_date": "2027-02-24",
+    "end_date": null,
+    "place": null,
+    "quote": "최종 수상작은 행사 첫날인 2월 24일 열리는 시상식에서 공개될 예정이다."
+   }
+  ],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": true
+}

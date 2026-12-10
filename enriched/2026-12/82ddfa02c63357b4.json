@@ -1,0 +1,57 @@
+{
+ "doc_id": "82ddfa02c63357b4",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://sateconomy.co.kr/news/view/1065576156573332",
+ "title": "LG생활건강, 日 큐텐 뷰티 어워즈 2년 연속 수상…현지 브랜드 경쟁력 ...",
+ "summary": "지난 9일 고급 화장품 브랜드 에이피 뷰티(AP BEAUTY)의 '프라임 리저브 리트리니티 오일 인 젤 클렌저' 출시 를 발표했다. 기존 안티에이징 제품군을 클렌징 영역까지 확장한 것으로 전국 주요 백화점 내 에이피...",
+ "published_at": "2026-12-10T13:30:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "business",
+  "countries": [
+   "KR",
+   "JP"
+  ],
+  "brands": [
+   "에이피 뷰티"
+  ],
+  "companies": [
+   "LG생활건강"
+  ],
+  "keywords": [
+   "뷰티 어워즈",
+   "일본 시장",
+   "안티에이징 클렌저"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "프라임 리저브 리트리니티 오일 인 젤 클렌저",
+    "brand": "에이피 뷰티",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "지난 9일 고급 화장품 브랜드 에이피 뷰티(AP BEAUTY)의 '프라임 리저브 리트리니티 오일 인 젤 클렌저' 출시 를 발표했다.",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "LG생활건강이 일본 큐텐 뷰티 어워즈에서 연속으로 상을 받았다.",
+  "key_fact_quote": "LG생활건강, 日 큐텐 뷰티 어워즈 2년 연속 수상",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-10T21:32:44+00:00",
+ "had_body": false
+}
