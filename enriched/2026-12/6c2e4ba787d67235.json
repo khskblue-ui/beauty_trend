@@ -1,0 +1,45 @@
+{
+ "doc_id": "6c2e4ba787d67235",
+ "source": "cosmeticsbusiness",
+ "source_name": "Cosmetics Business",
+ "group": "global_trade",
+ "lang": "en",
+ "url": "https://www.cosmeticsbusiness.com/cb-picks-6-new-beauty-launches-dec26",
+ "title": "Cosmetics Business picks: 6 new beauty launches for December 2026",
+ "summary": "In our final new beauty products round-up of the year, uncover skin care from Drunk Elephant and K-beauty's Dr. Reju-All, a new foundation from Estée Lauder and Revive Collagen’s entry into functional drinks",
+ "published_at": "2026-12-11T21:00:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "headline",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "product_launch",
+  "countries": [],
+  "brands": [
+   "Drunk Elephant",
+   "Dr. Reju-All",
+   "Estée Lauder",
+   "Revive Collagen"
+  ],
+  "companies": [],
+  "keywords": [
+   "신제품 출시",
+   "K-뷰티 스킨케어",
+   "기능성 음료"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "연말 신제품으로 스킨케어와 파운데이션, 기능성 음료가 소개됐다.",
+  "key_fact_quote": "In our final new beauty products round-up of the year, uncover skin care from Drunk Elephant and K-beauty's Dr. Reju-All, a new foundation from Estée Lauder and Revive Collagen’s entry into functional drinks",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-11T21:31:25+00:00",
+ "had_body": false
+}

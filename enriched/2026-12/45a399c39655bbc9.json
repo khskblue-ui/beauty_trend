@@ -1,0 +1,42 @@
+{
+ "doc_id": "45a399c39655bbc9",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.bzeronews.com/news/articleView.html?idxno=826681",
+ "title": "수분크림부터 향수 까지…대학생들 '화장품 개발 과정' 체험",
+ "summary": "제품 콘셉트 설정과 원료 선정, 처방 구성, 소규모 화장품 브랜드 창업 사례도 다뤘다. 오후 실습에서는 유화 원리를 활용한 바디 수분크림과 바디퍼퓸을 만들고, 가용화 기술을 적용해 토너 또는 클렌징패드를...",
+ "published_at": "2026-12-11T20:26:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "향수 브랜드",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "other",
+  "event_type": "other",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "화장품 교육",
+   "바디퍼퓸",
+   "화장품 창업"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "대학생들이 수분크림과 바디퍼퓸 등을 만들며 화장품 개발 과정을 체험했다.",
+  "key_fact_quote": "오후 실습에서는 유화 원리를 활용한 바디 수분크림과 바디퍼퓸을 만들고, 가용화 기술을 적용해 토너 또는 클렌징패드를",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-11T21:31:25+00:00",
+ "had_body": false
+}

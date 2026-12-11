@@ -1,0 +1,102 @@
+{
+ "doc_id": "09918da447b4fe12",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100780",
+ "title": "콩밭 통째로 담은 원료주의 ‘믹순’, 홍현희 ‘무(無)속인’서 프로모션",
+ "summary": "스킨케어 브랜드 믹순(mixsoon)이 유튜브 커머스 예능 ‘무(無)속인 홍현희’와 협업해 공식 자사몰에서 7일간 특별 프로모션을 진행한다고 밝혔다.‘무(無)속인’은 방송인 홍현희가 다양한 브랜드를 찾아 제품을 직접 살펴보고, 브랜드 관계자와 가격 협상을 통해 특별한 구매 혜택을 이끌어내는 커머스형 웹예능이다. 이번 믹순 편에서 홍현희는 믹순을 전개하는 파켓의 황주업 대표를 만나 브랜드 철학과 주요 제품을 소개받고, 특별 할인 혜택을 협의했다.이번 협업에서는 ‘홍현희 PICK 무(無)속인 한정 기획세트’를 선보인다. 기획세트는 믹순",
+ "published_at": "2026-12-11T10:12:59+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "믹순"
+  ],
+  "companies": [
+   "파켓"
+  ],
+  "keywords": [
+   "원료주의 스킨케어",
+   "커머스 예능",
+   "자사몰 프로모션",
+   "뷰티 디바이스"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "홍현희 PICK 무(無)속인 한정 기획세트",
+    "brand": "믹순",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "이번 협업에서는 ‘홍현희 PICK 무(無)속인 한정 기획세트’를 선보인다.",
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "콩 에센스",
+    "brand": "믹순",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "콩 클렌징 오일",
+    "brand": "믹순",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "병풀 클렌징 폼",
+    "brand": "믹순",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "더마 컨투어 팝",
+    "brand": "믹순",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "신제품 뷰티 디바이스 ‘더마 컨투어 팝’도 콘텐츠에서 함께 소개됐다.",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "믹순이 유튜브 커머스 예능과 협업해 공식 자사몰에서 특별 프로모션을 진행한다.",
+  "key_fact_quote": "스킨케어 브랜드 믹순(mixsoon)이 유튜브 커머스 예능 ‘무(無)속인 홍현희’와 협업해 공식 자사몰에서 7일간 특별 프로모션을 진행한다고 밝혔다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "콩",
+    "quote": "기획세트는 믹순의 대표 원료인 콩과 병풀을 활용한 콩 에센스, 콩 클렌징 오일, 병풀 클렌징 폼 등 3종으로 구성했다."
+   },
+   {
+    "name": "병풀",
+    "quote": "기획세트는 믹순의 대표 원료인 콩과 병풀을 활용한 콩 에센스, 콩 클렌징 오일, 병풀 클렌징 폼 등 3종으로 구성했다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-11T21:31:25+00:00",
+ "had_body": true
+}

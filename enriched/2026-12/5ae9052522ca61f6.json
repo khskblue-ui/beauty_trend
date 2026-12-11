@@ -1,0 +1,44 @@
+{
+ "doc_id": "5ae9052522ca61f6",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.news1.kr/industry/general-industry/6382793",
+ "title": "2027년 유행색은 청록색…K뷰티 '컬러마케팅'에 빠지다",
+ "summary": "1999년부터 사회·문화적 흐름을 반영한 올해의 컬러를 발표하고 있으며 기업들은 이를 신제품 기획과 마케팅에 활용해 왔다. 립스틱·아이섀도에서 선크림까지…컬러 트렌드 활용하는 K뷰티 화장품 업계에서도 팬톤과...",
+ "published_at": "2026-12-12T06:20:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "makeup",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "팬톤"
+  ],
+  "keywords": [
+   "컬러 마케팅",
+   "올해의 컬러",
+   "청록색"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "K뷰티 업계가 내년 유행색인 청록색을 활용한 컬러 마케팅에 나서고 있다.",
+  "key_fact_quote": "2027년 유행색은 청록색…K뷰티 '컬러마케팅'에 빠지다",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-11T21:31:25+00:00",
+ "had_body": false
+}

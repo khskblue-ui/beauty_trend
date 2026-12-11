@@ -1,0 +1,75 @@
+{
+ "doc_id": "152f9fa6f1f156bd",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100785",
+ "title": "마티에 프리미에르, 홀리데이 시즌 향수 및 바디 컬렉션",
+ "summary": "프랑스 니치 퍼퓸 브랜드 마티에 프리미에르(MATIERE PREMIERE)가 홀리데이 시즌을 맞아 향수와 바디 컬렉션을 함께 즐기는 연말 기프트를 선보인다.마티에 프리미에르의 오 드 퍼퓸 컬렉션은 하나의 중심 원료가 지닌 아름다움과 개성을 조향사 오렐리앙 기샤르만의 감각으로 풀어낸다. 엄선한 원료의 향과 질감을 살린 각기 다른 향취는 저마다의 취향을 표현하기에 좋다. 향수에 같은 향의 바디 제품을 더하면, 원료 본연의 매력을 일상의 다양한 순간에 걸쳐 즐길 수 있다. 원료 고유의 질감과 향을 극대화한 것이 특징으로, 시간이 지날수록",
+ "published_at": "2026-12-10T16:45:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "fragrance",
+  "event_type": "product_launch",
+  "countries": [
+   "FR"
+  ],
+  "brands": [
+   "마티에 프리미에르"
+  ],
+  "companies": [
+   "마티에 프리미에르"
+  ],
+  "keywords": [
+   "니치 향수",
+   "홀리데이 기프트",
+   "바디 케어",
+   "향 레이어링"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "오 드 퍼퓸 컬렉션",
+    "brand": "마티에 프리미에르",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "핸드 앤 바디 워시",
+    "brand": "마티에 프리미에르",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "핸드 앤 바디 로션",
+    "brand": "마티에 프리미에르",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "마티에 프리미에르가 향수와 바디 컬렉션을 함께 즐기는 연말 기프트를 선보인다.",
+  "key_fact_quote": "프랑스 니치 퍼퓸 브랜드 마티에 프리미에르(MATIERE PREMIERE)가 홀리데이 시즌을 맞아 향수와 바디 컬렉션을 함께 즐기는 연말 기프트를 선보인다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-11T21:31:25+00:00",
+ "had_body": true
+}

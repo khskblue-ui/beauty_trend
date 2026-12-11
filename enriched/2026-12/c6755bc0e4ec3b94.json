@@ -1,0 +1,56 @@
+{
+ "doc_id": "c6755bc0e4ec3b94",
+ "source": "cosinkorea",
+ "source_name": "코스인코리아",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "http://www.cosinkorea.com/news/article.html?no=58920",
+ "title": "순환경제 10년 계획 발표... 화장품 업계, 용기 설계와 재생원료 준비 필요",
+ "summary": "[코스인코리아닷컴 김민석 기자]정부는 12월 9일 제1차 순환경제 기본계획(2027~2036)을 발표했다. 화장품 업계로서는 폴리에틸렌(PE)·폴리프로필렌(PP) 등으로 만든 화장품 용기의 재생원료 사용 목표율에 관심이 쏠렸다. 2027년 15%는 음료용 페트병에 적용되는 수치다. 화장품 용기의 목표율…",
+ "published_at": "2026-12-11T18:57:22+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "regulation",
+  "event_type": "regulation",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "순환경제",
+   "재생원료",
+   "화장품 용기",
+   "포장 규제"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "정부가 순환경제 기본계획을 발표해 화장품 업계도 용기 설계와 재생원료 사용을 준비해야 한다.",
+  "key_fact_quote": "정부는 12월 9일 제1차 순환경제 기본계획(2027~2036)을 발표했다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "폴리에틸렌(PE)",
+    "quote": "화장품 업계로서는 폴리에틸렌(PE)·폴리프로필렌(PP) 등으로 만든 화장품 용기의 재생원료 사용 목표율에 관심이 쏠렸다."
+   },
+   {
+    "name": "폴리프로필렌(PP)",
+    "quote": "화장품 업계로서는 폴리에틸렌(PE)·폴리프로필렌(PP) 등으로 만든 화장품 용기의 재생원료 사용 목표율에 관심이 쏠렸다."
+   },
+   {
+    "name": "재생 PP",
+    "quote": "예를 들어 선크림 튜브의 외부 캡에 재생 PP를 적용하는 시험과 내용물에 닿는 튜브 몸체를 바꾸는 시험은 범위가 다르다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-11T21:31:25+00:00",
+ "had_body": true
+}

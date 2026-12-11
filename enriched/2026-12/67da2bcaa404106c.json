@@ -1,0 +1,47 @@
+{
+ "doc_id": "67da2bcaa404106c",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.bokuennews.com/news/article.html?no=288575",
+ "title": "코리아나 화장품 라비다, IVI 국제백신연구소에 15년째 후원",
+ "summary": "/ 코리아나 화장품 제공 코리아나 화장품 라비다가 지난 9일 UN 산하 국제기구 IVI 국제백신연구소에... 라비다 파워셀 에센스 출시 와 함께 시작된 119 캠페인은 파워셀 에센스 한(1)병을 구입하면 한(1)명의 어린이를 구(9)...",
+ "published_at": "2026-12-11T16:50:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "라비다"
+  ],
+  "companies": [
+   "코리아나화장품",
+   "IVI국제백신연구소"
+  ],
+  "keywords": [
+   "사회공헌",
+   "기부 캠페인"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "events": [],
+  "ingredients": [],
+  "key_fact": null,
+  "key_fact_quote": null,
+  "dropped": []
+ },
+ "model": null,
+ "prompt_version": "enrich-v3",
+ "copied_from": "c4d46788bbfa666d",
+ "enriched_at": "2026-12-11T21:31:25+00:00",
+ "had_body": false
+}

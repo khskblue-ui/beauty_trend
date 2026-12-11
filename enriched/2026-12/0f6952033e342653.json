@@ -1,0 +1,82 @@
+{
+ "doc_id": "0f6952033e342653",
+ "source": "cosmorning",
+ "source_name": "코스모닝",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.cosmorning.com/news/article.html?no=54169",
+ "title": "영국 부츠 “2026년은 K-뷰티 도약의 해”",
+ "summary": "K-뷰티가 영국 소비자의 일상에 깊숙이 파고들고 있다. 스킨케어에서 시작한 성장세가 헤어케어와 향수를 거쳐 웰니스 영역으로 확산하는 추세다. 영국 헬스앤뷰티 유통기업 부츠(Boots)가 10일 발표한 ‘2026 뷰티·웰니스 결산’에 따르면 올해 K-뷰티 판매량은 전년 대비 두 배 이상 증가했다. 공식…",
+ "published_at": "2026-12-11T18:00:11+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "market_trend",
+  "countries": [
+   "GB",
+   "KR"
+  ],
+  "brands": [
+   "쿤달",
+   "키스",
+   "비비랩",
+   "닥터멜락신",
+   "메디힐",
+   "아렌시아",
+   "샤크"
+  ],
+  "companies": [
+   "부츠"
+  ],
+  "keywords": [
+   "K뷰티",
+   "향수 개인화",
+   "프래그런스 레이어링",
+   "보디미스트",
+   "피부 장벽 강화"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "LED 마스크",
+    "brand": "샤크",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "영국 부츠에서 올해 K-뷰티 판매량이 크게 늘었다.",
+  "key_fact_quote": "영국 헬스앤뷰티 유통기업 부츠(Boots)가 10일 발표한 ‘2026 뷰티·웰니스 결산’에 따르면 올해 K-뷰티 판매량은 전년 대비 두 배 이상 증가했다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "세라마이드",
+    "quote": "세라마이드와 펩타이드 검색량은 각각 22%, 50% 증가했다."
+   },
+   {
+    "name": "펩타이드",
+    "quote": "세라마이드와 펩타이드 검색량은 각각 22%, 50% 증가했다."
+   },
+   {
+    "name": "콜라겐",
+    "quote": "부츠는 지난 10월 콜라겐 젤리 스틱과 입안에서 톡톡 터지는 과립형 비타민 등 한국 웰니스 제품을 도입했다."
+   },
+   {
+    "name": "비타민",
+    "quote": "부츠는 지난 10월 콜라겐 젤리 스틱과 입안에서 톡톡 터지는 과립형 비타민 등 한국 웰니스 제품을 도입했다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-11T21:31:25+00:00",
+ "had_body": true
+}

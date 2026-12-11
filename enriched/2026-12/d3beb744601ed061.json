@@ -1,0 +1,44 @@
+{
+ "doc_id": "d3beb744601ed061",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.womentimes.co.kr/news/articleView.html?idxno=108761",
+ "title": "화장품 도 장바구니에...가성비 뷰티 키우는 편의점·대형마트",
+ "summary": "7900원에 출시 했다. 기획세트에는 캐릭터가 그려진 책갈피 8종 가운데 하나를 무작위로 넣었다. 책갈피 4종을 모으면 하나의 장면이 완성되도록 구성해 색조 제품에 굿즈를 수집하는 재미를 더했다. GS25는 화장품 가격을...",
+ "published_at": "2026-12-11T16:24:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "GS25"
+  ],
+  "keywords": [
+   "가성비 뷰티",
+   "편의점 화장품",
+   "캐릭터 굿즈 기획세트"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "편의점과 대형마트가 가성비 화장품 판매를 늘리고 있다.",
+  "key_fact_quote": "화장품 도 장바구니에...가성비 뷰티 키우는 편의점·대형마트",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-11T21:31:25+00:00",
+ "had_body": false
+}

@@ -1,0 +1,45 @@
+{
+ "doc_id": "0ce9b730481b72cb",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://kr.aving.net/news/articleView.html?idxno=1818112",
+ "title": "프랑스 제친 K - 뷰티 의 미국, 그 시장을 '롱제비티'로 읽은 이퀄베리… ...",
+ "summary": "K - 뷰티 는 지금 미국에서 가장 빠르게 크는 화장품이다. 2024년 한국산 화장품의 대미 수출 은 17억 달러를 넘어 프랑스를 앞질렀고, 지난해에는 전체 수출 114억 달러로 미국을 제치고 세계 2위 수출 국이 됐다. 올해 상반기...",
+ "published_at": "2026-12-11T16:48:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR",
+   "US",
+   "FR"
+  ],
+  "brands": [
+   "이퀄베리"
+  ],
+  "companies": [],
+  "keywords": [
+   "K뷰티 미국 수출",
+   "롱제비티"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "K-뷰티는 미국에서 가장 빠르게 크는 화장품이다.",
+  "key_fact_quote": "K - 뷰티 는 지금 미국에서 가장 빠르게 크는 화장품이다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-11T21:31:25+00:00",
+ "had_body": false
+}

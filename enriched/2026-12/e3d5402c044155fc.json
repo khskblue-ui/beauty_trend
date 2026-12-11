@@ -1,0 +1,70 @@
+{
+ "doc_id": "e3d5402c044155fc",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100783",
+ "title": "폴앤조보떼, ‘아로마 핸드 솝’",
+ "summary": "프렌치 감성 뷰티 브랜드 폴앤조 보떼(PAUL & JOE BEAUTÉ)가 데일리 핸드워시 '아로마 핸드 솝'을 12월 1일 출시했다.풍부한 수분감을 지닌 거품이 손을 깨끗하게 세정하고 은은한 향을 남기는 이번 신제품은 ▲은은한 플로럴 시트러스 계열의 ‘오렌지 플라워’ ▲신선하고 상큼한 그린 계열의 ‘시트러스 그린’ ▲편안하면서도 차분한 우디 계열의 ‘우디 머스크’까지 기분과 취향에 따라 선택할 수 있는 감미로운 세 가지 향으로 출시된다. 특히 동일한 향을 지닌 ‘핸드 케어 크림’과 함께 사용하면 촉촉함과 은은한 잔향을",
+ "published_at": "2026-12-11T10:19:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "body",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "폴앤조 보떼"
+  ],
+  "companies": [],
+  "keywords": [
+   "핸드워시",
+   "향 핸드케어",
+   "데일리 바디케어"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "아로마 핸드 솝",
+    "brand": "폴앤조 보떼",
+    "launch_date": "2026-12-01",
+    "launch_status": "launched",
+    "launch_quote": "프렌치 감성 뷰티 브랜드 폴앤조 보떼(PAUL & JOE BEAUTÉ)가 데일리 핸드워시 '아로마 핸드 솝'을 12월 1일 출시했다.",
+    "notes": [
+     "플로럴 시트러스",
+     "그린",
+     "우디",
+     "오렌지 플라워",
+     "시트러스 그린",
+     "우디 머스크"
+    ],
+    "notes_quote": "풍부한 수분감을 지닌 거품이 손을 깨끗하게 세정하고 은은한 향을 남기는 이번 신제품은 ▲은은한 플로럴 시트러스 계열의 ‘오렌지 플라워’ ▲신선하고 상큼한 그린 계열의 ‘시트러스 그린’ ▲편안하면서도 차분한 우디 계열의 ‘우디 머스크’까지 기분과 취향에 따라 선택할 수 있는 감미로운 세 가지 향으로 출시된다."
+   },
+   {
+    "name": "핸드 케어 크림",
+    "brand": "폴앤조 보떼",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "폴앤조 보떼가 세 가지 향의 핸드워시 아로마 핸드 솝을 출시했다.",
+  "key_fact_quote": "프렌치 감성 뷰티 브랜드 폴앤조 보떼(PAUL & JOE BEAUTÉ)가 데일리 핸드워시 '아로마 핸드 솝'을 12월 1일 출시했다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-11T21:31:25+00:00",
+ "had_body": true
+}

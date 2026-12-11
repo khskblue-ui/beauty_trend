@@ -1,0 +1,48 @@
+{
+ "doc_id": "5b0743ab4578f815",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.ddaily.co.kr/page/view/2026121115423012154",
+ "title": "시티면세점, 인천공항서 K뷰티 럭키박스 증정…연말 출국객 공략",
+ "summary": "코코시티는 조선미녀·VT·롬앤 등 국내 뷰티·라이프스타일 브랜드 200여 개를 선보인다. 스킨케어와 메이크업, 향수 등을 한자리에서 둘러볼 수 있으며, 피부 고민별 제품을 제안하는 ‘K-더마솔루션’ 코너와 브랜드 ...",
+ "published_at": "2026-12-11T17:38:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "향수 브랜드",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "조선미녀",
+   "VT",
+   "롬앤"
+  ],
+  "companies": [
+   "시티면세점"
+  ],
+  "keywords": [
+   "면세점 프로모션",
+   "K뷰티 편집숍",
+   "더마 솔루션"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "시티면세점이 인천공항에서 K뷰티 럭키박스를 증정하며 연말 출국객을 공략한다.",
+  "key_fact_quote": "코코시티는 조선미녀·VT·롬앤 등 국내 뷰티·라이프스타일 브랜드 200여 개를 선보인다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-11T21:31:25+00:00",
+ "had_body": false
+}

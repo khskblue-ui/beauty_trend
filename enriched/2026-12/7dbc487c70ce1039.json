@@ -1,0 +1,65 @@
+{
+ "doc_id": "7dbc487c70ce1039",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.lkp.news/news/articleView.html?idxno=87038",
+ "title": "동국제약, 제약 넘어 헬스·뷰티로…'DK센텔리안' 시대 개막",
+ "summary": "화장품 사업은 2015년 출시 한 센텔리안24를 중심으로 운영한다. 병풀 유래 성분인 TECA를 활용한 마데카 크림을 비롯해 세럼과 앰플, 마스크팩 등으로 제품군을 넓혀왔으며, 대표 제품인 마데카 크림은 올해 7월 누적...",
+ "published_at": "2026-12-11T15:56:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "센텔리안24"
+  ],
+  "companies": [
+   "동국제약"
+  ],
+  "keywords": [
+   "제약사 화장품",
+   "더마 코스메틱",
+   "병풀 성분"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "마데카 크림",
+    "brand": "센텔리안24",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "동국제약이 센텔리안24를 중심으로 헬스·뷰티 사업을 키우고 있다.",
+  "key_fact_quote": "화장품 사업은 2015년 출시 한 센텔리안24를 중심으로 운영한다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "TECA",
+    "quote": "병풀 유래 성분인 TECA를 활용한 마데카 크림을 비롯해 세럼과 앰플, 마스크팩 등으로 제품군을 넓혀왔으며, 대표 제품인 마데카 크림은 올해 7월 누적"
+   },
+   {
+    "name": "병풀",
+    "quote": "병풀 유래 성분인 TECA를 활용한 마데카 크림을 비롯해 세럼과 앰플, 마스크팩 등으로 제품군을 넓혀왔으며, 대표 제품인 마데카 크림은 올해 7월 누적"
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-11T21:31:25+00:00",
+ "had_body": false
+}

@@ -1,0 +1,65 @@
+{
+ "doc_id": "c4d46788bbfa666d",
+ "source": "cosmorning",
+ "source_name": "코스모닝",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.cosmorning.com/news/article.html?no=54168",
+ "title": "코리아나화장품, IVI국제백신연구소에 후원금 전달",
+ "summary": "코리아나화장품이 9일 UN 산하 국제기구 IVI국제백신연구소에 후원금을 전달했다. 이 회사는 2012년부터 ‘라비다 119 캠페인’의 일환으로 15년째 사회공헌 활동을 펼치고 있다. 119는 ‘라비다 파워셀 에센스’ 한(1)병을 구입하면 한(1)명의 어린이를 구(9)한다는 의미다. 코리아나화장품은 ‘라비다…",
+ "published_at": "2026-12-11T16:33:59+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "라비다"
+  ],
+  "companies": [
+   "코리아나화장품",
+   "IVI국제백신연구소"
+  ],
+  "keywords": [
+   "사회공헌",
+   "기부 캠페인"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "라비다 파워셀 에센스",
+    "brand": "라비다",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "라비다 파워셀 에센스 에스",
+    "brand": "라비다",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "코리아나화장품이 국제백신연구소에 후원금을 전달했다.",
+  "key_fact_quote": "코리아나화장품이 9일 UN 산하 국제기구 IVI국제백신연구소에 후원금을 전달했다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-11T21:31:25+00:00",
+ "had_body": true
+}

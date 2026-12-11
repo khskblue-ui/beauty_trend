@@ -1,0 +1,42 @@
+{
+ "doc_id": "53529a9ff8ae3a61",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.sentv.co.kr/article/view/sentv202612110131",
+ "title": "클립스스튜디오, AI 광고 제작 서비스 ‘모노브’ 마케팅 스튜디오 출시",
+ "summary": "업종별 구성을 보면 푸드 분야는 메뉴와 신제품 , 시즌 상품, 이벤트 홍보용 이미지 템플릿을 제공하며, 뷰티 분야는 화장품 과 스킨케어 제품의 특성을 반영한 연출 이미지와 제품 소개 콘텐츠 제작을 지원한다. 숏폼...",
+ "published_at": "2026-12-11T14:04:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": false,
+  "category": "other",
+  "event_type": "other",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "클립스스튜디오"
+  ],
+  "keywords": [
+   "AI 광고 제작"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "클립스스튜디오가 AI 광고 제작 서비스를 출시했다.",
+  "key_fact_quote": "클립스스튜디오, AI 광고 제작 서비스 ‘모노브’ 마케팅 스튜디오 출시",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-11T21:31:25+00:00",
+ "had_body": false
+}

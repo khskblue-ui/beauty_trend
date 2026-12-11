@@ -1,0 +1,45 @@
+{
+ "doc_id": "bbdb7fb44c0da23e",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=190&CONTENTS_NO=2&bbsGbn=254&bbsSn=254&pNttSn=245463",
+ "title": "우즈베키스탄 화장품 시장동향",
+ "summary": "특히 한국산 화장품은 다양한 제품군과 차별화된 성분 및 기능성, K - 뷰티 에 대한 긍정적인 인식을... 조회)] 한국의 대우즈베키스탄 화장품 수출 은 더욱 가파른 성장세를 보이고 있다. 한국무역협회( K -stat)에...",
+ "published_at": "2026-12-11T17:22:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "UZ",
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "한국무역협회"
+  ],
+  "keywords": [
+   "K-뷰티",
+   "화장품 수출",
+   "기능성 화장품"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "한국의 우즈베키스탄 화장품 수출이 가파른 성장세를 보이고 있다.",
+  "key_fact_quote": "한국의 대우즈베키스탄 화장품 수출 은 더욱 가파른 성장세를 보이고 있다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-11T21:31:25+00:00",
+ "had_body": false
+}

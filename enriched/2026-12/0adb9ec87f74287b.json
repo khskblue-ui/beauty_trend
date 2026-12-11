@@ -1,0 +1,61 @@
+{
+ "doc_id": "0adb9ec87f74287b",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.segye.com/newsView/20261211508618?OutUrl=naver",
+ "title": "쇼핑 넘어 휴식까지… 뷰티 업계, 체험형 공간·기능성 제품 강화 [트렌드...",
+ "summary": "에이피 뷰티 는 ‘프라임 리저브 리트리니티 오일 인 젤 클렌저’를 출시 한다고 밝혔다. 신제품 은 프라임 리저브 라인의 독자 성분인 ‘플라보노이드 228K™’와 스킨 컨디셔닝 성분을 90% 이상 함유했다. 젤에서 오일...",
+ "published_at": "2026-12-11T13:41:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "뷰티 신제품 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "에이피 뷰티"
+  ],
+  "companies": [
+   "에이피 뷰티"
+  ],
+  "keywords": [
+   "체험형 공간",
+   "기능성 제품",
+   "오일 인 젤 클렌저"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "프라임 리저브 리트리니티 오일 인 젤 클렌저",
+    "brand": "에이피 뷰티",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "에이피 뷰티 는 ‘프라임 리저브 리트리니티 오일 인 젤 클렌저’를 출시 한다고 밝혔다.",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "에이피 뷰티가 독자 성분을 담은 오일 인 젤 클렌저 신제품을 출시한다고 밝혔다.",
+  "key_fact_quote": "에이피 뷰티 는 ‘프라임 리저브 리트리니티 오일 인 젤 클렌저’를 출시 한다고 밝혔다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "플라보노이드 228K™",
+    "quote": "신제품 은 프라임 리저브 라인의 독자 성분인 ‘플라보노이드 228K™’와 스킨 컨디셔닝 성분을 90% 이상 함유했다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-11T21:31:25+00:00",
+ "had_body": false
+}

@@ -1,0 +1,49 @@
+{
+ "doc_id": "79eef7c5a9584119",
+ "source": "cosmeticsbusiness",
+ "source_name": "Cosmetics Business",
+ "group": "global_trade",
+ "lang": "en",
+ "url": "https://www.cosmeticsbusiness.com/asos-pop-up-kylie-cosmetics-loreal-paris-anua",
+ "title": "ASOS festive beauty pop-up to showcase Kylie Cosmetics, L’Oréal Paris and Anua",
+ "summary": "The Covent Garden, London, UK, pop-up will highlight the online retailer’s role as ‘The Stylist’, offering customers curated beauty edits and expert advice, and comes as ASOS Face + Body rebrands to ASOS Beauty",
+ "published_at": "2026-12-11T21:12:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "headline",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "event",
+  "countries": [
+   "GB"
+  ],
+  "brands": [
+   "Kylie Cosmetics",
+   "L’Oréal Paris",
+   "Anua",
+   "ASOS Beauty"
+  ],
+  "companies": [
+   "ASOS"
+  ],
+  "keywords": [
+   "팝업스토어",
+   "뷰티 큐레이션",
+   "리브랜딩"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "ASOS가 연말 뷰티 팝업에서 Kylie Cosmetics, L’Oréal Paris, Anua를 선보인다.",
+  "key_fact_quote": "ASOS festive beauty pop-up to showcase Kylie Cosmetics, L’Oréal Paris and Anua",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-11T21:31:25+00:00",
+ "had_body": false
+}

@@ -1,0 +1,61 @@
+{
+ "doc_id": "fa74509d419b834a",
+ "source": "cosinkorea",
+ "source_name": "코스인코리아",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "http://www.cosinkorea.com/news/article.html?no=58919",
+ "title": "섬·연안 생물소재 945점, 효능별로 분양…화장품 원료 발굴 지원",
+ "summary": "[코스인코리아닷컴 김민석 기자]화장품 기업이 미백·주름·모발 관련 원료 후보를 찾을 때 생물종 이름을 몰라도 연구 목적에 맞는 섬·연안 생물소재를 묶음으로 받아 비교할 수 있게 됐다. 기후에너지환경부 산하 국립호남권생물자원관(관장 박진영)은 ‘섬·연안 야생생물 기능성 소재은행’을 구축…",
+ "published_at": "2026-12-11T17:59:16+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "ingredient",
+  "event_type": "ingredient",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "국립호남권생물자원관"
+  ],
+  "keywords": [
+   "천연 생물소재",
+   "화장품 원료 발굴",
+   "효능별 소재 키트"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "국립호남권생물자원관이 섬과 연안 생물소재를 효능별 키트로 분양하기 시작했다.",
+  "key_fact_quote": "기후에너지환경부 산하 국립호남권생물자원관(관장 박진영)은 ‘섬·연안 야생생물 기능성 소재은행’을 구축하고 12월 10일부터 분양 신청을 받기 시작했다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "별꽃",
+    "quote": "대표 소재로는 별꽃, 해국, 갯개미자리 등이 있다."
+   },
+   {
+    "name": "해국",
+    "quote": "대표 소재로는 별꽃, 해국, 갯개미자리 등이 있다."
+   },
+   {
+    "name": "갯개미자리",
+    "quote": "대표 소재로는 별꽃, 해국, 갯개미자리 등이 있다."
+   },
+   {
+    "name": "펩타이드",
+    "quote": "분양 대상은 항산화, 항염, 항균, 식품 원료, 화장품 원료, 펩타이드 등 6개 분야 945점이다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-11T21:31:25+00:00",
+ "had_body": true
+}

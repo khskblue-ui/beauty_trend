@@ -1,0 +1,46 @@
+{
+ "doc_id": "732fe68a1276bd0d",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.bokuennews.com/news/article.html?no=288558",
+ "title": "신세계V, '뷰티 베스트 어워즈' 열고 연말 선물시장 공략",
+ "summary": "신세계V는 이번 어워즈를 통해 니치 향수 부터 프래그런스, 메이크업, 스킨·바디케어, 헤어케어 등 뷰티 전 카테고리에 걸쳐 올해의 인기 상품 순위를 공개했다. 올해 가장 많은 사랑을 받은 니치 향수 로는 ▲딥티크 '오 드...",
+ "published_at": "2026-12-11T16:04:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "니치 향수",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "fragrance",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "딥티크"
+  ],
+  "companies": [
+   "신세계V"
+  ],
+  "keywords": [
+   "니치 향수",
+   "연말 선물",
+   "뷰티 어워즈"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "신세계V가 뷰티 베스트 어워즈로 연말 선물 수요를 공략한다.",
+  "key_fact_quote": "신세계V는 이번 어워즈를 통해 니치 향수 부터 프래그런스, 메이크업, 스킨·바디케어, 헤어케어 등 뷰티 전 카테고리에 걸쳐 올해의 인기 상품 순위를 공개했다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-11T21:31:25+00:00",
+ "had_body": false
+}

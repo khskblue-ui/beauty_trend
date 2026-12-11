@@ -1,0 +1,49 @@
+{
+ "doc_id": "cc0b088d1451d2b5",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://it.donga.com/110115/",
+ "title": "라라로즈데이 “천연 아로마 오일로 만든 이너퍼퓸…Y존 케어 넘어 일상...",
+ "summary": "그는 천연 물질을 연구하며 연을 맺은 아로마 조향사 와 함께 Y존에 적합한 오일 8가지 이상을 엄선해 자체 배합법을 완성했다. 속옷에 한두 방울…이너퍼퓸부터 청결제까지 라라로즈데이의 대표 제품은 속옷이나...",
+ "published_at": "2026-12-11T13:56:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "조향사",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "fragrance",
+  "event_type": "other",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "라라로즈데이"
+  ],
+  "companies": [],
+  "keywords": [
+   "이너퍼퓸",
+   "Y존 케어",
+   "천연 아로마 오일"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "라라로즈데이가 아로마 조향사와 함께 Y존에 맞는 오일 배합법을 만들었다.",
+  "key_fact_quote": "그는 천연 물질을 연구하며 연을 맺은 아로마 조향사 와 함께 Y존에 적합한 오일 8가지 이상을 엄선해 자체 배합법을 완성했다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "천연 아로마 오일",
+    "quote": "라라로즈데이 “천연 아로마 오일로 만든 이너퍼퓸…Y존 케어 넘어 일상..."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-11T21:31:25+00:00",
+ "had_body": false
+}

@@ -1,0 +1,44 @@
+{
+ "doc_id": "21352c86d6d1249f",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://biz.heraldcorp.com/article/10966723?ref=naver",
+ "title": "“수년 내 한국 전용 뷰티제품 나올 것”",
+ "summary": "프랑스의 니치 브랜드 ‘오피신 유니버셀 불리(이하 불리)’의 수장 나탈리 엘바즈 최고경영자(CEO)가 2년... 1803년 파리에 문을 연 향수 ·화장품 상점 ‘장 뱅상 불리 파머시’에서 영감을 얻었다. 19세기 파리를...",
+ "published_at": "2026-12-11T11:34:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "니치 향수",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "fragrance",
+  "event_type": "business",
+  "countries": [
+   "FR",
+   "KR"
+  ],
+  "brands": [
+   "오피신 유니버셀 불리"
+  ],
+  "companies": [],
+  "keywords": [
+   "니치 브랜드",
+   "한국 전용 제품"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "불리 최고경영자가 수년 안에 한국 전용 뷰티 제품이 나올 것이라고 밝혔다.",
+  "key_fact_quote": "“수년 내 한국 전용 뷰티제품 나올 것”",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-11T21:31:25+00:00",
+ "had_body": false
+}

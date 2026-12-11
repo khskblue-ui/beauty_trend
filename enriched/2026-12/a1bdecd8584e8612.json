@@ -1,0 +1,91 @@
+{
+ "doc_id": "a1bdecd8584e8612",
+ "source": "jangup",
+ "source_name": "장업신문",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.jangup.com/news/articleView.html?idxno=100782",
+ "title": "세화피앤씨, 중부유럽 메인스트림 화장품 시장 집중 공략",
+ "summary": "세화피앤씨가 중부유럽 메인스트림 화장품 시장을 집중 공략한다.뷰티·헤어케어 코스닥기업 세화피앤씨(대표 이훈구)는 자사의 헤어케어 브랜드 모레모가 오는 2027년 3~4월경 유럽 최대 드럭스토어 체인 'DM'(dm-drogerie markt)의 슬로바키아 약 160개 오프라인 매장에 공식 입점한다고 10일 밝혔다.이번에 슬로바키아 DM 매장에 입점하는 품목은 글로벌 시장에서 제품력을 검증받은 모레모의 핵심 베스트셀러 라인업이다. 모레모 리페어샴푸 R(300ml)을 비롯해 모레모 앰플 워터트리트먼트 미라클 100(200m",
+ "published_at": "2026-12-11T10:18:22+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "hair",
+  "event_type": "business",
+  "countries": [
+   "KR",
+   "SK"
+  ],
+  "brands": [
+   "모레모"
+  ],
+  "companies": [
+   "세화피앤씨",
+   "DM",
+   "케이시스터즈"
+  ],
+  "keywords": [
+   "K헤어케어",
+   "유럽 드럭스토어",
+   "유럽 시장 진출"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "모레모 리페어샴푸 R",
+    "brand": "모레모",
+    "launch_date": null,
+    "launch_status": "upcoming",
+    "launch_quote": "모레모 리페어샴푸 R(300ml)을 비롯해 모레모 앰플 워터트리트먼트 미라클 100(200ml), 모레모 헤어에센스 딜라이트풀오일(70ml·150ml), 모레모 헤어트리트먼트 미라클 2X(180ml) 등 총 4개 제품군 5종을 먼저 론칭할 예정이다.",
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "모레모 앰플 워터트리트먼트 미라클 100",
+    "brand": "모레모",
+    "launch_date": null,
+    "launch_status": "upcoming",
+    "launch_quote": "모레모 리페어샴푸 R(300ml)을 비롯해 모레모 앰플 워터트리트먼트 미라클 100(200ml), 모레모 헤어에센스 딜라이트풀오일(70ml·150ml), 모레모 헤어트리트먼트 미라클 2X(180ml) 등 총 4개 제품군 5종을 먼저 론칭할 예정이다.",
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "모레모 헤어에센스 딜라이트풀오일",
+    "brand": "모레모",
+    "launch_date": null,
+    "launch_status": "upcoming",
+    "launch_quote": "모레모 리페어샴푸 R(300ml)을 비롯해 모레모 앰플 워터트리트먼트 미라클 100(200ml), 모레모 헤어에센스 딜라이트풀오일(70ml·150ml), 모레모 헤어트리트먼트 미라클 2X(180ml) 등 총 4개 제품군 5종을 먼저 론칭할 예정이다.",
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "모레모 헤어트리트먼트 미라클 2X",
+    "brand": "모레모",
+    "launch_date": null,
+    "launch_status": "upcoming",
+    "launch_quote": "모레모 리페어샴푸 R(300ml)을 비롯해 모레모 앰플 워터트리트먼트 미라클 100(200ml), 모레모 헤어에센스 딜라이트풀오일(70ml·150ml), 모레모 헤어트리트먼트 미라클 2X(180ml) 등 총 4개 제품군 5종을 먼저 론칭할 예정이다.",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "세화피앤씨의 헤어케어 브랜드 모레모가 슬로바키아 DM 매장에 공식 입점한다.",
+  "key_fact_quote": "뷰티·헤어케어 코스닥기업 세화피앤씨(대표 이훈구)는 자사의 헤어케어 브랜드 모레모가 오는 2027년 3~4월경 유럽 최대 드럭스토어 체인 'DM'(dm-drogerie markt)의 슬로바키아 약 160개 오프라인 매장에 공식 입점한다고 10일 밝혔다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "실리콘",
+    "quote": "모레모는 유럽연합(EU)의 엄격한 화장품 안전 기준인 CPNP 인증과 실리콘 규제 대응 처방을 완료해 유럽 현지 유통망 진입 장벽을 선제적으로 해소했다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-11T21:31:25+00:00",
+ "had_body": true
+}

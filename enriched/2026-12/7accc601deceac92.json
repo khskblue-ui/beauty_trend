@@ -1,0 +1,84 @@
+{
+ "doc_id": "7accc601deceac92",
+ "source": "thebk",
+ "source_name": "뷰티경제",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.thebk.co.kr/news/articleView.html?idxno=313369",
+ "title": "LG생활건강, '비만치료 후 안티에이징' 시장 가능성 탐색",
+ "summary": "LG생활건강이 비만치료제(GLP-1) 확산이 가져올 새로운 안티에이징 시장을 공략한다.그동안 화장품업계의 안티에이징 시장은 자연 노화(Aging), 광노화(Photo-aging), 피부 장벽 손상, 갱년기에 따른 피부 변화 관리에 초점이 맞춰져 있었다.그러나 최근 GLP-1 계열 비만치료제 사용이 늘면서 급격한 체중 감량 이후 나타나는 피부 탄력 저하와 얼굴 볼륨 감소가 새로운 과제로 부상하고 있다.LG생활건강의 프리미엄 화장품 브랜드 오휘(OHUI)는 GLP-1 계열 비만치료제 투여 후 피부 탄력 저하를 경험한 성인 30명을 대상",
+ "published_at": "2026-12-11T17:00:14+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "오휘"
+  ],
+  "companies": [
+   "LG생활건강",
+   "P&K피부임상연구센터"
+  ],
+  "keywords": [
+   "안티에이징",
+   "비만치료제",
+   "피부 탄력",
+   "인체적용시험"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "프라임 어드밴서 오리지널 에너지 100 앰플",
+    "brand": "오휘",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "프라임 어드밴서 디에이징 프로틴 크림",
+    "brand": "오휘",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "LG생활건강이 비만치료제 확산에 따른 새로운 안티에이징 시장을 공략한다.",
+  "key_fact_quote": "LG생활건강이 비만치료제(GLP-1) 확산이 가져올 새로운 안티에이징 시장을 공략한다.",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "PDRN",
+    "quote": "제품의 핵심 성분은 연어 유래 DNA 성분인 PDRN을 가수분해 공법으로 미세화한 'H-PDRN 90™'이다."
+   },
+   {
+    "name": "H-PDRN 90™",
+    "quote": "제품의 핵심 성분은 연어 유래 DNA 성분인 PDRN을 가수분해 공법으로 미세화한 'H-PDRN 90™'이다."
+   },
+   {
+    "name": "3D 코어 콜라겐™",
+    "quote": "여기에 피부 콜라겐과 유사한 입체 삼중 나선 구조의 '3D 코어 콜라겐™'을 배합해 탄력 케어 기능을 높였다."
+   },
+   {
+    "name": "식물성 단백질",
+    "quote": "또한 오리지널 에너지 100 앰플을 식물성 단백질 2%를 함유한 '프라임 어드밴서 디에이징 프로틴 크림'과 함께 사용했을 때는 앰플 단독 사용 대비 중안부 탄력이 3.8배, 수분 볼륨은 1.5배 더 개선된 것으로 나타났다."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-11T21:31:25+00:00",
+ "had_body": true
+}

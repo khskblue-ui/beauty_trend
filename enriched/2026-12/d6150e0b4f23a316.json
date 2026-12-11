@@ -1,0 +1,43 @@
+{
+ "doc_id": "d6150e0b4f23a316",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=180&CONTENTS_NO=1&bbsGbn=243&bbsSn=243&pNttSn=245638",
+ "title": "판이 바뀐 중국 화장품 시장, K-뷰티의 성공 조건은",
+ "summary": "중국 향료 향정화장품공업협회(中国香妆协会)는 2025년 전 채널 화장품 거래액을 1조 1,\\042억 위안으로... 중국 브랜드 점유율 57%, 한국 브랜드 4% 중국 향료 향정화장품공업협회에 따르면 중국 브랜드의...",
+ "published_at": "2026-12-11T10:09:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "향료",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "CN",
+   "KR"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "중국 화장품 시장",
+   "중국 로컬 브랜드",
+   "K뷰티"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "중국 화장품 시장에서 중국 브랜드 점유율이 한국 브랜드보다 크게 높다.",
+  "key_fact_quote": "중국 브랜드 점유율 57%, 한국 브랜드 4%",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-11T21:31:25+00:00",
+ "had_body": false
+}

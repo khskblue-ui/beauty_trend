@@ -1,0 +1,43 @@
+{
+ "doc_id": "ddd5ee7761029547",
+ "source": "cosinkorea",
+ "source_name": "코스인코리아",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "http://www.cosinkorea.com/news/article.html?no=58918",
+ "title": "핀터레스트, 2027년 뷰티 트렌드 공개... ‘버드 메이크업’부터 ‘사이버 그라임’까지",
+ "summary": "[코스인코리아닷컴 김세화 기자] 글로벌 뷰티 시장에서 획일적인 유행을 따르기보다 자신만의 개성과 취향을 표현하려는 소비 경향이 강해지고 있다. 새와 자연에서 영감을 얻은 메이크업부터 사이버 펑크 감성의 메탈릭 아이 메이크업, 판타지 무드의 글리터까지 독특하고 실험적인 뷰티 스타일이 2027…",
+ "published_at": "2026-12-11T15:29:57+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "makeup",
+  "event_type": "market_trend",
+  "countries": [],
+  "brands": [],
+  "companies": [
+   "핀터레스트"
+  ],
+  "keywords": [
+   "사이버 그라임",
+   "메탈릭 메이크업",
+   "글리터 메이크업",
+   "개성 표현"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "핀터레스트가 개성을 드러내는 메이크업을 내년 뷰티 트렌드로 제시했다.",
+  "key_fact_quote": "10일(현지 시각) 핀터레스트(Pinterest)는 연례 보고서 ‘Pinterest Predicts 2027’을 발표하고, 내년 주목할 21가지 트렌드를 공개했다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-11T21:31:25+00:00",
+ "had_body": true
+}

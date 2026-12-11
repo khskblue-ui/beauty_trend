@@ -1,0 +1,51 @@
+{
+ "doc_id": "8d6a7960fe15a080",
+ "source": "thebk",
+ "source_name": "뷰티경제",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.thebk.co.kr/news/articleView.html?idxno=313110",
+ "title": "China's K-Beauty Market Enters a New Phase as Functional Skincare Outpaces Traditional Categories",
+ "summary": "The latest sales data from China\\'s Tmall Korea Pavilion suggests that the K-Beauty market is undergoing a significant structural transformation rather than a simple market slowdown.Combined sales across the top 10 brands in eight major beauty categories reached 251,700 units in November 2026, down 7",
+ "published_at": "2026-12-11T10:15:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "market_trend",
+  "countries": [
+   "CN",
+   "KR"
+  ],
+  "brands": [
+   "Torriden",
+   "Dermafirm",
+   "Round Lab",
+   "SKIN1004",
+   "COSRX",
+   "Bioheal Boh"
+  ],
+  "companies": [],
+  "keywords": [
+   "기능성 스킨케어",
+   "효능 중심 소비",
+   "피부 장벽",
+   "K뷰티"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "중국 K-뷰티 시장의 소비가 품목 중심에서 효능 중심으로 옮겨 가고 있다.",
+  "key_fact_quote": "The results indicate that China's K-Beauty market is transitioning from category-led consumption toward efficacy-led consumption, reflecting broader changes in how consumers evaluate skincare and beauty products.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-11T21:31:25+00:00",
+ "had_body": true
+}

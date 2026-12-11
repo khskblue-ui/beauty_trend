@@ -1,0 +1,47 @@
+{
+ "doc_id": "49d7ecf7f023ff3e",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.srtimes.kr/news/articleView.html?idxno=220101",
+ "title": "신세계인터내셔날 신세계V, 연말결산 '뷰티 베스트 어워즈' 개최",
+ "summary": "올해 인기 니치 향수 로는 딥티크 '오 드 퍼퓸 플레르 드 뽀', 바이레도 '블랑쉬 오 드 퍼퓸', 로에베 퍼퓸 '아이레 수틸레사 오 드 뚜왈렛' 등이 꼽혔다. 프래그런스와 메이크업 부문에서는 각각 산타마리아노벨라 '왁스...",
+ "published_at": "2026-12-11T14:32:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "니치 향수",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "딥티크"
+  ],
+  "companies": [
+   "신세계V"
+  ],
+  "keywords": [
+   "니치 향수",
+   "프래그런스",
+   "연말 결산"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "events": [],
+  "ingredients": [],
+  "key_fact": null,
+  "key_fact_quote": null,
+  "dropped": []
+ },
+ "model": null,
+ "prompt_version": "enrich-v3",
+ "copied_from": "c090f820ecfc0583",
+ "enriched_at": "2026-12-11T21:31:25+00:00",
+ "had_body": false
+}

@@ -1,0 +1,77 @@
+{
+ "doc_id": "191be6f3ecb30ec3",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454301",
+ "title": "신세계인터내셔날 '뷰티 베스트 어워즈' 진행, 카테고리별 인기 상품 공...",
+ "summary": "니치 향수 부문에서는 딥디크의 '오 드 퍼퓸 플레르 드 뽀', 바이레도의 '오 드 퍼퓸 플레르 드 뽀', 로에베의 '아이레 수틸레사 오 드 뚜왈렛' 등이 순위에 이름을 올렸다. 프래그런스 부문에서는 산타마리아노벨라의...",
+ "published_at": "2026-12-11T18:06:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "니치 향수",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "retail",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "딥디크",
+   "바이레도",
+   "로에베",
+   "산타마리아노벨라"
+  ],
+  "companies": [
+   "신세계인터내셔날"
+  ],
+  "keywords": [
+   "니치 향수",
+   "프래그런스",
+   "연말 결산"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "오 드 퍼퓸 플레르 드 뽀",
+    "brand": "딥디크",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "오 드 퍼퓸 플레르 드 뽀",
+    "brand": "바이레도",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "아이레 수틸레사 오 드 뚜왈렛",
+    "brand": "로에베",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "신세계인터내셔날이 뷰티 베스트 어워즈에서 니치 향수 부문 인기 상품 순위를 공개했다.",
+  "key_fact_quote": "니치 향수 부문에서는 딥디크의 '오 드 퍼퓸 플레르 드 뽀', 바이레도의 '오 드 퍼퓸 플레르 드 뽀', 로에베의 '아이레 수틸레사 오 드 뚜왈렛' 등이 순위에 이름을 올렸다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-11T21:31:25+00:00",
+ "had_body": false
+}

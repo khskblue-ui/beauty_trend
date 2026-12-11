@@ -1,0 +1,41 @@
+{
+ "doc_id": "f5f3201b61c82925",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.whosaeng.com/176093",
+ "title": "바이오헬스 수출 388억 달러 전망… K - 뷰티 비중 50% 육박",
+ "summary": "국내 바이오헬스산업 수출 이 K - 뷰티 의 글로벌 시장 확대와 바이오의약품 공급 증가에 힘입어 성장세를 이어갈 전망이다. 2027년 바이오헬스산업 수출 액은 전년 대비 15.1% 증가한 388억 달러에 달할 것으로 예상되며...",
+ "published_at": "2026-12-11T08:56:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [],
+  "keywords": [
+   "K뷰티 수출",
+   "바이오헬스 수출"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "국내 바이오헬스산업 수출이 K-뷰티의 글로벌 시장 확대에 힘입어 성장세를 이어갈 전망이다.",
+  "key_fact_quote": "국내 바이오헬스산업 수출 이 K - 뷰티 의 글로벌 시장 확대와 바이오의약품 공급 증가에 힘입어 성장세를 이어갈 전망이다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-11T21:31:25+00:00",
+ "had_body": false
+}

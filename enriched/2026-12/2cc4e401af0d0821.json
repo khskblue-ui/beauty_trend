@@ -1,0 +1,78 @@
+{
+ "doc_id": "2cc4e401af0d0821",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101307.html",
+ "title": "[뷰티업계 이모저모] 원텍, 올리지오 모델로 카리나 발탁… 홈뷰티 시장...",
+ "summary": "기능성 화장품 ‘보엘브 가르디앙 샴푸’를 국내 출시했다. 제품은 두피 각질과 과잉 피지를 제거하고... 첫 방송에서는 신제품 ‘테카플러스포뮬러 리페어 농축 99앰플’을 공개했다. 고순도 연어 PDRN과 TECA, 펩타이드...",
+ "published_at": "2026-12-11T13:28:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "skincare",
+  "event_type": "product_launch",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "올리지오"
+  ],
+  "companies": [
+   "원텍"
+  ],
+  "keywords": [
+   "홈뷰티 기기",
+   "기능성 샴푸",
+   "PDRN 앰플"
+  ],
+  "is_press_release": false,
+  "products": [
+   {
+    "name": "보엘브 가르디앙 샴푸",
+    "brand": null,
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "기능성 화장품 ‘보엘브 가르디앙 샴푸’를 국내 출시했다.",
+    "notes": [],
+    "notes_quote": null
+   },
+   {
+    "name": "테카플러스포뮬러 리페어 농축 99앰플",
+    "brand": null,
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "첫 방송에서는 신제품 ‘테카플러스포뮬러 리페어 농축 99앰플’을 공개했다.",
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "원텍이 올리지오 모델로 카리나를 발탁했다.",
+  "key_fact_quote": "원텍, 올리지오 모델로 카리나 발탁",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "연어 PDRN",
+    "quote": "고순도 연어 PDRN과 TECA, 펩타이드..."
+   },
+   {
+    "name": "TECA",
+    "quote": "고순도 연어 PDRN과 TECA, 펩타이드..."
+   },
+   {
+    "name": "펩타이드",
+    "quote": "고순도 연어 PDRN과 TECA, 펩타이드..."
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-11T21:31:25+00:00",
+ "had_body": false
+}

@@ -1,0 +1,72 @@
+{
+ "doc_id": "72543e716dbaf325",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.mydaily.co.kr/page/view/2026121115250441368",
+ "title": "메종21G, '에밀리, 파리에 가다' 에밀리 마지막 여정 담은 협업 향수 공...",
+ "summary": "조향은 메종21G의 수석 조향사 이자 최고경영자(CEO)의 조안나 모나지가 맡았다. '라 크리에이션 랑데부 인 파리'는 30ml와 3ml 오 드 퍼퓸으로 구성됐다. 30ml 제품은 자스민, 바질, 그린 페어, 시더우드, 화이트...",
+ "published_at": "2026-12-11T15:26:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "조향사",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "fragrance",
+  "event_type": "product_launch",
+  "countries": [],
+  "brands": [
+   "메종21G"
+  ],
+  "companies": [
+   "메종21G"
+  ],
+  "keywords": [
+   "협업 향수",
+   "오 드 퍼퓸",
+   "콘텐츠 협업"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "라 크리에이션 랑데부 인 파리",
+    "brand": "메종21G",
+    "launch_date": null,
+    "launch_status": "launched",
+    "launch_quote": "메종21G, '에밀리, 파리에 가다' 에밀리 마지막 여정 담은 협업 향수 공",
+    "notes": [
+     "자스민",
+     "바질",
+     "그린 페어",
+     "시더우드"
+    ],
+    "notes_quote": "30ml 제품은 자스민, 바질, 그린 페어, 시더우드, 화이트"
+   }
+  ],
+  "key_fact": "'에밀리, 파리에 가다'의 마지막 여정을 담은 협업 향수가 공개됐다.",
+  "key_fact_quote": "메종21G, '에밀리, 파리에 가다' 에밀리 마지막 여정 담은 협업 향수 공",
+  "events": [],
+  "ingredients": [
+   {
+    "name": "자스민",
+    "quote": "30ml 제품은 자스민, 바질, 그린 페어, 시더우드, 화이트"
+   },
+   {
+    "name": "바질",
+    "quote": "30ml 제품은 자스민, 바질, 그린 페어, 시더우드, 화이트"
+   },
+   {
+    "name": "시더우드",
+    "quote": "30ml 제품은 자스민, 바질, 그린 페어, 시더우드, 화이트"
+   }
+  ],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-11T21:31:25+00:00",
+ "had_body": false
+}

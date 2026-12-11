@@ -1,0 +1,43 @@
+{
+ "doc_id": "e67d6064b2dca11e",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.beyondpost.co.kr/view.php?ud=20261211132212183937600e7ec7_30",
+ "title": "클립스스튜디오, 사진 기반 AI 광고 제작 서비스 'MONOV' 업종별 기능 확...",
+ "summary": "푸드 업종은 메뉴와 신제품 , 시즌 상품, 이벤트 등을 알리는 이미지 제작에 활용할 수 있으며, 뷰티 업종은 화장품 과 스킨케어 제품의 특성을 살린 연출 이미지 및 제품 소개 콘텐츠를 제작할 수 있다. 숏폼 영상...",
+ "published_at": "2026-12-11T13:26:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "화장품 신제품",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": false,
+  "category": "other",
+  "event_type": "other",
+  "countries": [
+   "KR"
+  ],
+  "brands": [],
+  "companies": [
+   "클립스스튜디오"
+  ],
+  "keywords": [
+   "AI 광고 제작",
+   "제품 연출 이미지"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "클립스스튜디오가 AI 광고 제작 서비스에 업종별 기능을 늘렸다.",
+  "key_fact_quote": "뷰티 업종은 화장품 과 스킨케어 제품의 특성을 살린 연출 이미지 및 제품 소개 콘텐츠를 제작할 수 있다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-11T21:31:25+00:00",
+ "had_body": false
+}

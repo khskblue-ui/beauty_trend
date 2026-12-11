@@ -1,0 +1,55 @@
+{
+ "doc_id": "678ed83ea7763a59",
+ "source": "premiumbeautynews",
+ "source_name": "Premium Beauty News",
+ "group": "global_trade",
+ "lang": "en",
+ "url": "https://www.premiumbeautynews.com/en/parfums-de-marly-unveils-a-hot-air,28679",
+ "title": "Parfums de Marly unveils a hot air balloon installation in Paris",
+ "summary": "For the holiday season, Parfums de Marly unveils L'Odyssée Céleste (The Celestial Odyssey), an installation inspired by the early aeronautical experiments of the Montgolfier brothers. Presented from December 9, 2026, to January 3, 2027, in the Palais-Royal Garden in Paris, this creation is part of a partnership with the French National Monuments. Drawing inspiration from the first hot air balloon flight organised by the Montgolfier brothers in 1783, the creation captures the spirit of... - Industry buzz",
+ "published_at": "2026-12-11T03:29:00+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "fragrance",
+  "event_type": "event",
+  "countries": [
+   "FR"
+  ],
+  "brands": [
+   "Parfums de Marly"
+  ],
+  "companies": [
+   "Puig"
+  ],
+  "keywords": [
+   "체험형 마케팅",
+   "문화유산 후원",
+   "연말 캠페인",
+   "향수 브랜드 설치 작품"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "Parfums de Marly가 파리 팔레루아얄 정원에 열기구 설치 작품을 선보였다.",
+  "key_fact_quote": "For the holiday season, Parfums de Marly unveils L’Odyssée Céleste (The Celestial Odyssey), an installation inspired by the early aeronautical experiments of the Montgolfier brothers.",
+  "events": [
+   {
+    "name": "L’Odyssée Céleste",
+    "start_date": "2026-12-09",
+    "end_date": "2027-01-03",
+    "place": "Palais-Royal Garden",
+    "quote": "The L’Odyssée Céleste is on display at the Palais-Royal Garden from December 9, 2026 to January 3, 2027, daily from 9:00 a.m. to 7:30 p.m."
+   }
+  ],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-11T21:31:25+00:00",
+ "had_body": true
+}

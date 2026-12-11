@@ -1,0 +1,45 @@
+{
+ "doc_id": "1532888634c31a41",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://www.stardailynews.co.kr/news/articleView.html?idxno=604407",
+ "title": "레이아에덴, 부산 해리단길서 첫 크리스마스 팝업 개최…11종 향수 시향...",
+ "summary": "방문객들은 홀리데이 콘셉트의 공간에서 향수 와 디퓨저 컬렉션을 살펴보고 브랜드 의 향과 디자인을 경험할 수 있다. 레이아에덴은 태초의 자연과 에덴의 정원에서 영감을 받아 탄생한 프래그런스 브랜드 다. 'Deep in...",
+ "published_at": "2026-12-11T14:26:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "향수 브랜드",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "fragrance",
+  "event_type": "event",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "레이아에덴"
+  ],
+  "companies": [],
+  "keywords": [
+   "팝업스토어",
+   "프래그런스 브랜드",
+   "디퓨저",
+   "홀리데이 시즌"
+  ],
+  "is_press_release": true,
+  "products": [],
+  "key_fact": "레이아에덴이 부산 해리단길에서 첫 크리스마스 팝업을 연다.",
+  "key_fact_quote": "레이아에덴, 부산 해리단길서 첫 크리스마스 팝업 개최…11종 향수 시향...",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-1",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-11T21:31:25+00:00",
+ "had_body": false
+}

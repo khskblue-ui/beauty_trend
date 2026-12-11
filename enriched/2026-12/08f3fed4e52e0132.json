@@ -1,0 +1,54 @@
+{
+ "doc_id": "08f3fed4e52e0132",
+ "source": "thebk",
+ "source_name": "뷰티경제",
+ "group": "kr_trade",
+ "lang": "ko",
+ "url": "https://www.thebk.co.kr/news/articleView.html?idxno=313368",
+ "title": "K-뷰티, 14억 인도 시장 공략 탄력… 전용 산단·경협 확대",
+ "summary": "K-뷰티가 14억 인구의 인도 시장에서 꾸준한 성장세를 이어가는 가운데, 현지 시장을 적극적으로 공략할 수 있는 우호적인 환경이 조성되고 있다.정부차원의 한·인도 경제협력이 확대되는 가운데 인도 내 한국기업 전용 산업단지 조성도 추진되면서 현지 생산과 유통 기반 구축에 대한 기대가 커지고 있기 대문이다.한국무역협회는 최근 산업통상자원부, 주한인도상공회의소(ICCK)와 공동으로 \\'2026 한·인도 비즈니스 포럼\\'을 개최하고 양국 간 경제협력 확대 방안을 논의했다.현재 한국과 인도의 교역 규모는 256억 달러 수준이다. 양국은 2030",
+ "published_at": "2026-12-11T13:59:04+09:00",
+ "date_source": "feed",
+ "evidence_grade": "article",
+ "query": null,
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "market_trend",
+  "countries": [
+   "KR",
+   "IN"
+  ],
+  "brands": [],
+  "companies": [
+   "한국무역협회",
+   "주한인도상공회의소"
+  ],
+  "keywords": [
+   "인도 시장",
+   "K-뷰티 수출",
+   "현지 생산 기반"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "한국과 인도의 경제협력 확대로 K-뷰티의 인도 진출 여건이 좋아지고 있다.",
+  "key_fact_quote": "K-뷰티가 14억 인구의 인도 시장에서 꾸준한 성장세를 이어가는 가운데, 현지 시장을 적극적으로 공략할 수 있는 우호적인 환경이 조성되고 있다.",
+  "events": [
+   {
+    "name": "2026 한·인도 비즈니스 포럼",
+    "start_date": "2026-12-10",
+    "end_date": null,
+    "place": "서울 삼성동 트레이드타워",
+    "quote": "한국무역협회가 10일 서울 삼성동 트레이드타워에서 산업통상부, 주한인도상공회의소와 공동으로 ‘2026 한·인도 비즈니스 포럼’을 개최하고 한국기업 전용 산업단지 조성 방안을 논의했다."
+   }
+  ],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-4",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-11T21:31:25+00:00",
+ "had_body": true
+}

@@ -1,0 +1,56 @@
+{
+ "doc_id": "7c8150376fe7a57d",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "http://www.e2news.com/news/articleView.html?idxno=337031",
+ "title": "쿤달, '리치 퍼퓸 스타일 업 픽싱카라' 다이소몰 연말결산 1위 기록",
+ "summary": "해당 제품은 출시 직후 초도 물량이 전량 소진됐다. 리치 퍼퓸 스타일 업 픽싱카라는 별도의 스타일링 도구 없이 사용할 수 있으며, 휴대하기 편리한 크기로 제작된 것이 특징이다. 쿤달 관계자는 \" 출시 직후 초도 물량...",
+ "published_at": "2026-12-11T14:00:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "퍼퓸 출시",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "hair",
+  "event_type": "market_trend",
+  "countries": [
+   "KR"
+  ],
+  "brands": [
+   "쿤달"
+  ],
+  "companies": [
+   "다이소몰"
+  ],
+  "keywords": [
+   "헤어 스타일링",
+   "퍼퓸 헤어케어",
+   "연말결산 인기 상품"
+  ],
+  "is_press_release": true,
+  "products": [
+   {
+    "name": "리치 퍼퓸 스타일 업 픽싱카라",
+    "brand": "쿤달",
+    "launch_date": null,
+    "launch_status": "unknown",
+    "launch_quote": null,
+    "notes": [],
+    "notes_quote": null
+   }
+  ],
+  "key_fact": "쿤달 리치 퍼퓸 스타일 업 픽싱카라가 다이소몰 연말결산 1위에 올랐다.",
+  "key_fact_quote": "해당 제품은 출시 직후 초도 물량이 전량 소진됐다.",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-3",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-11T21:31:25+00:00",
+ "had_body": false
+}

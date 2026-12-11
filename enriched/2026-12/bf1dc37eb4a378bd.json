@@ -1,0 +1,48 @@
+{
+ "doc_id": "bf1dc37eb4a378bd",
+ "source": "naver_news",
+ "source_name": "네이버 뉴스 검색",
+ "group": "kr_news",
+ "lang": "ko",
+ "url": "https://dealsite.co.kr/articles/174434",
+ "title": "주식병합 마친 나우IB… K - 뷰티 삐아 7배 수익 목전",
+ "summary": "최근 K - 뷰티 수출 호조와 중국 한한령(한류 제한령) 완화 기대감에 상당한 수익을 올릴 것으로 기대된다. 10일 벤처캐피탈(VC) 업계에 따르면 나우IB는 내년 4월 보후예수가 풀리는 삐아의 엑시트 방안을 검토하고...",
+ "published_at": "2026-12-11T08:02:00+09:00",
+ "date_source": "api",
+ "evidence_grade": "article",
+ "query": "K뷰티 수출",
+ "doc_type": null,
+ "celex": null,
+ "extraction": {
+  "relevant": true,
+  "category": "business",
+  "event_type": "business",
+  "countries": [
+   "KR",
+   "CN"
+  ],
+  "brands": [
+   "삐아"
+  ],
+  "companies": [
+   "나우IB",
+   "삐아"
+  ],
+  "keywords": [
+   "K-뷰티 수출",
+   "벤처 투자",
+   "한한령 완화"
+  ],
+  "is_press_release": false,
+  "products": [],
+  "key_fact": "나우IB가 K-뷰티 기업 삐아 투자금의 회수 방안을 검토하고 있다.",
+  "key_fact_quote": "10일 벤처캐피탈(VC) 업계에 따르면 나우IB는 내년 4월 보후예수가 풀리는 삐아의 엑시트 방안을 검토하고",
+  "events": [],
+  "ingredients": [],
+  "dropped": []
+ },
+ "model": "claude-session:enricher-2",
+ "prompt_version": "enrich-v3",
+ "enriched_at": "2026-12-11T21:31:25+00:00",
+ "had_body": false
+}
